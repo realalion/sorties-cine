@@ -442,7 +442,7 @@
   },
   "1000008280": {
    "created": "20261123T161812Z",
-   "modified": "20261127T150554Z",
+   "modified": "20261129T071536Z",
    "sequence": 0,
    "fields": {
     "title": "In A Violent Nature 2",
@@ -452,10 +452,11 @@
     ],
     "duration": "1h29min",
     "directors": [
-     "Nathaniel Wilson"
+     "Nathaniel Wilson",
+     "Chris Nash"
     ],
     "cast": [],
-    "synopsis": "Johnny est de retour, plus déterminé que jamais à semer la mort sur son passage. Cette fois, sa soif de sang va le mener jusqu'à un camp de vacances isolé, où une bande de jeunes s’apprête à célébrer la traditionnelle fête de fin de saison. Les festivités vont rapidement…",
+    "synopsis": "Johnny, plus déterminé que jamais à tuer, s’attaque à un camp de vacances isolé où une bande de jeunes célèbrent la fin de l’été. La fête vire vite au carnage.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008280.html"
    },
    "inFeed": true
@@ -525,7 +526,7 @@
   },
   "1000009119": {
    "created": "20261123T161812Z",
-   "modified": "20261128T141258Z",
+   "modified": "20261129T071536Z",
    "sequence": 0,
    "fields": {
     "title": "Le Prix et la Valeur",
@@ -533,7 +534,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "2h09min",
     "directors": [
      "Visar Morina"
     ],
@@ -4507,7 +4508,7 @@
   },
   "1000034898": {
    "created": "20261123T161812Z",
-   "modified": "20261128T141258Z",
+   "modified": "20261129T071536Z",
    "sequence": 0,
    "fields": {
     "title": "Feels Like Home",
@@ -4515,7 +4516,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": null,
+    "duration": "2h05min",
     "directors": [
      "Gábor Holtai"
     ],
@@ -5019,7 +5020,7 @@
   },
   "1000037484": {
    "created": "20261123T161812Z",
-   "modified": "20261128T141258Z",
+   "modified": "20261129T071536Z",
    "sequence": 0,
    "fields": {
     "title": "Elsinore",
@@ -5028,7 +5029,7 @@
      "Biopic",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h51min",
     "directors": [
      "Simon Stone"
     ],
@@ -5997,7 +5998,7 @@
   },
   "1000044052": {
    "created": "20261119T071407Z",
-   "modified": "20261128T141258Z",
+   "modified": "20261129T071536Z",
    "sequence": 1,
    "fields": {
     "title": "Deux Vies, Trois Morts",
@@ -6005,7 +6006,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h43min",
     "directors": [
      "Karim Lakzadeh"
     ],
@@ -7456,6 +7457,27 @@
     "cast": [],
     "synopsis": "160 000 enfants victimes d’abus sexuels chaque année. Devant ce chiffre dramatique et l’absence totale de prévention, une femme décide d’ouvrir un lieu d’accueil pour pédophiles.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052544.html"
+   },
+   "inFeed": true
+  },
+  "1000052762": {
+   "created": "20261129T071536Z",
+   "modified": "20261129T071536Z",
+   "sequence": 0,
+   "fields": {
+    "title": "S’aimer sur Mars",
+    "releaseDate": "2027-11-10",
+    "genres": [
+     "Comédie",
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Cédric Klapisch"
+    ],
+    "cast": [],
+    "synopsis": "Jeanne a 36 ans. Elle est la productrice d’une série romantique et vit avec Julien, acteur dans sa série, mais qui rêve de théâtre et de cinéma d’auteur. L’équilibre de leur couple vacille et est menacé lorsque démarre la deuxième saison de cette série.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052762.html"
    },
    "inFeed": true
   },

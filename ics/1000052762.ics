@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000052762-2027-11-10@realalion.github.io
+DTSTAMP:20261129T071536Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:🎬 S’aimer sur Mars — sortie ciné
+DESCRIPTION:Comédie\, Drame\n\nJeanne a 36 ans. Elle est la productrice d
+ ’une série romantique et vit avec Julien\, acteur dans sa série\, mai
+ s qui rêve de théâtre et de cinéma d’auteur. L’équilibre de leur
+  couple vacille et est menacé lorsque démarre la deuxième saison de ce
+ tte série.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=100005276
+ 2.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052762.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
