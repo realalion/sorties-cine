@@ -4556,20 +4556,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000034898@realalion.github.io
-DTSTAMP:20261129T071536Z
+DTSTAMP:20261129T141531Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261129T071536Z
+LAST-MODIFIED:20261129T141531Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Feels Like Home
-DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
-  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
- trainte d’accepter ce rôle\, tout en cherchant désespérément à s
- ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
- t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
- fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
- ma en France.
+DESCRIPTION:Thriller\n\nDe Gábor Holtai\n\nSéquestrée par une famille pr
+ étendant qu’elle est leur fille disparue\, Rita se voit contrainte d
+ ’accepter ce rôle\, tout en cherchant désespérément à s’échappe
+ r. C’est alors qu’elle ne tarde pas à découvrir le secret qui unit 
+ cette étrange famille…\n\nAlloCiné : https://www.allocine.fr/film/fic
+ hefilm_gen_cfilm=1000034898.html\n\nSortie officielle au cinéma en Franc
+ e.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
  tml
 CATEGORIES:Thriller
@@ -4642,20 +4642,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000009119@realalion.github.io
-DTSTAMP:20261129T071536Z
+DTSTAMP:20261129T141531Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261129T071536Z
+LAST-MODIFIED:20261129T141531Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Le Prix et la Valeur
-DESCRIPTION:Drame · 2h09min\n\nDe Visar Morina\n\nLes difficultés financi
- ères s’accumulent pour la famille de Shaban\, obligée de quitter la c
- ampagne kosovare pour la capitale\, Pristina. Sur place\, Shaban peine à
-  trouver un emploi stable et doit composer avec l’aide écrasante de so
- n entourage. Dans cette grande ville qui ne…\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000009119.html\n\nSortie officiell
- e au cinéma en France.
+DESCRIPTION:Drame\n\nDe Visar Morina\n\nLes difficultés financières s’a
+ ccumulent pour la famille de Shaban\, obligée de quitter la campagne kos
+ ovare pour la capitale\, Pristina. Sur place\, Shaban peine à trouver un
+  emploi stable et doit composer avec l’aide écrasante de son entourage
+ . Dans cette grande ville qui ne…\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000009119.html\n\nSortie officielle au ciném
+ a en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000009119.h
  tml
 CATEGORIES:Drame
@@ -4708,20 +4708,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-318141@realalion.github.io
-DTSTAMP:20261126T072129Z
+DTSTAMP:20261129T141531Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261126T072129Z
+LAST-MODIFIED:20261129T141531Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Prima della guerra
-DESCRIPTION:Drame · 1h23min\n\nDe Tommaso Usberti\n\nGuido\, âgé d'une v
- ingtaine d'années\, vit dans une petite ville du nord de l'Italie. Dans 
- le milieu raciste et machiste où il a grandi\, il s'est imposé par la v
- iolence. Mais quand il rencontre Sonia\, une immigrée kosovare\, quelque
-  chose bascule. Guido se retrouve tiraillé…\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=318141.html\n\nSortie officielle au
-  cinéma en France.
+DESCRIPTION:Drame\n\nDe Tommaso Usberti\n\nGuido\, âgé d'une vingtaine d'
+ années\, vit dans une petite ville du nord de l'Italie. Dans le milieu r
+ aciste et machiste où il a grandi\, il s'est imposé par la violence. Ma
+ is quand il rencontre Sonia\, une immigrée kosovare\, quelque chose basc
+ ule. Guido se retrouve tiraillé…\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=318141.html\n\nSortie officielle au cinéma en
+  France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=318141.html
 CATEGORIES:Drame
 TRANSP:TRANSPARENT
@@ -4786,18 +4786,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037484@realalion.github.io
-DTSTAMP:20261129T071536Z
+DTSTAMP:20261129T141531Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261129T071536Z
+LAST-MODIFIED:20261129T141531Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Elsinore
-DESCRIPTION:Biopic\, Drame · 1h51min\n\nDe Simon Stone\n\nLa vie de l’ac
- teur écossais Ian Charleson (1949-1990)\, révélé par son interprétat
- ion d’Eric Liddell dans Les Chariots de feu.\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000037484.html\n\nSortie officiell
- e au cinéma en France.
+DESCRIPTION:Biopic\, Drame\n\nDe Simon Stone\n\nLa vie de l’acteur écoss
+ ais Ian Charleson (1949-1990)\, révélé par son interprétation d’Eri
+ c Liddell dans Les Chariots de feu.\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000037484.html\n\nSortie officielle au ciném
+ a en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037484.h
  tml
 CATEGORIES:Biopic,Drame

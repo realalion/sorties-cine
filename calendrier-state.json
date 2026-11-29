@@ -526,7 +526,7 @@
   },
   "1000009119": {
    "created": "20261123T161812Z",
-   "modified": "20261129T071536Z",
+   "modified": "20261129T141531Z",
    "sequence": 0,
    "fields": {
     "title": "Le Prix et la Valeur",
@@ -534,7 +534,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "2h09min",
+    "duration": null,
     "directors": [
      "Visar Morina"
     ],
@@ -4508,7 +4508,7 @@
   },
   "1000034898": {
    "created": "20261123T161812Z",
-   "modified": "20261129T071536Z",
+   "modified": "20261129T141531Z",
    "sequence": 0,
    "fields": {
     "title": "Feels Like Home",
@@ -4516,7 +4516,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": "2h05min",
+    "duration": null,
     "directors": [
      "Gábor Holtai"
     ],
@@ -5020,7 +5020,7 @@
   },
   "1000037484": {
    "created": "20261123T161812Z",
-   "modified": "20261129T071536Z",
+   "modified": "20261129T141531Z",
    "sequence": 0,
    "fields": {
     "title": "Elsinore",
@@ -5029,7 +5029,7 @@
      "Biopic",
      "Drame"
     ],
-    "duration": "1h51min",
+    "duration": null,
     "directors": [
      "Simon Stone"
     ],
@@ -9937,7 +9937,7 @@
   },
   "318141": {
    "created": "20261123T161812Z",
-   "modified": "20261126T072129Z",
+   "modified": "20261129T141531Z",
    "sequence": 0,
    "fields": {
     "title": "Prima della guerra",
@@ -9945,7 +9945,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h23min",
+    "duration": null,
     "directors": [
      "Tommaso Usberti"
     ],
