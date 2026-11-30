@@ -526,7 +526,7 @@
   },
   "1000009119": {
    "created": "20261123T161812Z",
-   "modified": "20261129T141531Z",
+   "modified": "20261130T071702Z",
    "sequence": 0,
    "fields": {
     "title": "Le Prix et la Valeur",
@@ -534,7 +534,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "2h09min",
     "directors": [
      "Visar Morina"
     ],
@@ -9937,7 +9937,7 @@
   },
   "318141": {
    "created": "20261123T161812Z",
-   "modified": "20261129T141531Z",
+   "modified": "20261130T071702Z",
    "sequence": 0,
    "fields": {
     "title": "Prima della guerra",
@@ -9945,7 +9945,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h23min",
     "directors": [
      "Tommaso Usberti"
     ],
