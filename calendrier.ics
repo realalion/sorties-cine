@@ -4556,20 +4556,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000034898@realalion.github.io
-DTSTAMP:20261129T141531Z
+DTSTAMP:20261130T165640Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261129T141531Z
+LAST-MODIFIED:20261130T165640Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Feels Like Home
-DESCRIPTION:Thriller\n\nDe Gábor Holtai\n\nSéquestrée par une famille pr
- étendant qu’elle est leur fille disparue\, Rita se voit contrainte d
- ’accepter ce rôle\, tout en cherchant désespérément à s’échappe
- r. C’est alors qu’elle ne tarde pas à découvrir le secret qui unit 
- cette étrange famille…\n\nAlloCiné : https://www.allocine.fr/film/fic
- hefilm_gen_cfilm=1000034898.html\n\nSortie officielle au cinéma en Franc
- e.
+DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
+  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
+ trainte d’accepter ce rôle\, tout en cherchant désespérément à s
+ ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
+ t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
+ fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
+ ma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
  tml
 CATEGORIES:Thriller
@@ -4786,18 +4786,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037484@realalion.github.io
-DTSTAMP:20261129T141531Z
+DTSTAMP:20261130T165640Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261129T141531Z
+LAST-MODIFIED:20261130T165640Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Elsinore
-DESCRIPTION:Biopic\, Drame\n\nDe Simon Stone\n\nLa vie de l’acteur écoss
- ais Ian Charleson (1949-1990)\, révélé par son interprétation d’Eri
- c Liddell dans Les Chariots de feu.\n\nAlloCiné : https://www.allocine.f
- r/film/fichefilm_gen_cfilm=1000037484.html\n\nSortie officielle au ciném
- a en France.
+DESCRIPTION:Biopic\, Drame · 1h51min\n\nDe Simon Stone\n\nLa vie de l’ac
+ teur écossais Ian Charleson (1949-1990)\, révélé par son interprétat
+ ion d’Eric Liddell dans Les Chariots de feu.\n\nAlloCiné : https://www
+ .allocine.fr/film/fichefilm_gen_cfilm=1000037484.html\n\nSortie officiell
+ e au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037484.h
  tml
 CATEGORIES:Biopic,Drame

@@ -4508,7 +4508,7 @@
   },
   "1000034898": {
    "created": "20261123T161812Z",
-   "modified": "20261129T141531Z",
+   "modified": "20261130T165640Z",
    "sequence": 0,
    "fields": {
     "title": "Feels Like Home",
@@ -4516,7 +4516,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": null,
+    "duration": "2h05min",
     "directors": [
      "Gábor Holtai"
     ],
@@ -5020,7 +5020,7 @@
   },
   "1000037484": {
    "created": "20261123T161812Z",
-   "modified": "20261129T141531Z",
+   "modified": "20261130T165640Z",
    "sequence": 0,
    "fields": {
     "title": "Elsinore",
@@ -5029,7 +5029,7 @@
      "Biopic",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h51min",
     "directors": [
      "Simon Stone"
     ],
