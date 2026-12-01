@@ -4004,27 +4004,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-247961@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:🎬 Le Chant du rossignol – Deux sœurs face à la guerre
-DESCRIPTION:Drame\, Guerre\, Historique\n\nDe Michael Morris\n\nVianne et I
- sabelle\, deux soeurs fraîchement majeures\, voient leur quoditien boule
- versé avec l'entrée en guerre de la France contre le régime nazi. Sous
-  l'occupation allemande\, elles rentrent dans un réseau de résistantes 
- qui\, avec des aviateurs alliés\, cachent des enfants juifs.\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html\n\nSort
- ie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html
-CATEGORIES:Drame,Guerre,Historique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000044110@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261008T064216Z
@@ -5410,6 +5389,27 @@ DESCRIPTION:Comédie\n\nDe Anaïs Aidoud\n\nJosèphe\, 35 ans\, célibatair
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047506.h
  tml
 CATEGORIES:Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-247961@realalion.github.io
+DTSTAMP:20261201T072244Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261201T072244Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 Le Chant du rossignol – Deux sœurs face à la guerre
+DESCRIPTION:Drame\, Guerre\, Historique\n\nDe Michael Morris\n\nVianne et I
+ sabelle\, deux soeurs fraîchement majeures\, voient leur quoditien boule
+ versé avec l'entrée en guerre de la France contre le régime nazi. Sous
+  l'occupation allemande\, elles rentrent dans un réseau de résistantes 
+ qui\, avec des aviateurs alliés\, cachent des enfants juifs.\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html\n\nSort
+ ie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html
+CATEGORIES:Drame,Guerre,Historique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7109,6 +7109,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-299163@realalion.github.io
+DTSTAMP:20261201T072244Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261201T072244Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🎬 Spider-Man: Beyond The Spider-Verse
+DESCRIPTION:Action\, Animation\, Fantastique\n\nDe Justin Thompson\, Bob Pe
+ rsichetti\n\nTroisième volet des aventures de l'homme-araignée dans le 
+ multivers.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfil
+ m=299163.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=299163.html
+CATEGORIES:Action,Animation,Fantastique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000056185@realalion.github.io
 DTSTAMP:20261127T071909Z
 CREATED:20261127T071909Z
@@ -7146,24 +7164,6 @@ DESCRIPTION:Action\, Comédie\, Thriller\n\nDe Bradley Cooper\n\nPrequel de
  ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=304749.html
 CATEGORIES:Action,Comédie,Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-299163@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
-SUMMARY:🎬 Spider-Man: Beyond The Spider-Verse
-DESCRIPTION:Action\, Animation\, Fantastique\n\nDe Justin Thompson\, Bob Pe
- rsichetti\n\nTroisième volet des aventures de l'homme-araignée dans le 
- multivers.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfil
- m=299163.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=299163.html
-CATEGORIES:Action,Animation,Fantastique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -8727,20 +8727,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000012644@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261201T072244Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261201T072244Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20280920
 DTEND;VALUE=DATE:20280921
 SUMMARY:🎬 Dynamic Duo
-DESCRIPTION:Action\, Animation\, Aventure\n\nDe Arthur Mintz\n\nLes débuts
-  de Dick Grayson et Jason Todd\, alias les Robin.\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.html\n\nSortie offici
- elle au cinéma en France.
+DESCRIPTION:Action\, Animation\, Aventure\, Fantastique\n\nDe Arthur Mintz\
+ n\nLes débuts de Dick Grayson et Jason Todd\, alias les Robin.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.h
  tml
-CATEGORIES:Action,Animation,Aventure
+CATEGORIES:Action,Animation,Aventure,Fantastique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

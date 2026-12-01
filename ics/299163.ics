@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-299163-2027-06-23@realalion.github.io
-DTSTAMP:20261130T165640Z
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270624
+UID:sortie-cine-299163-2027-06-16@realalion.github.io
+DTSTAMP:20261201T072244Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
 SUMMARY:🎬 Spider-Man: Beyond The Spider-Verse — sortie ciné
 DESCRIPTION:Action\, Animation\, Fantastique\n\nTroisième volet des aventu
  res de l'homme-araignée dans le multivers.\n\nhttps://www.allocine.fr/fi

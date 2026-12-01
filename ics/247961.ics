@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-247961-2027-02-10@realalion.github.io
-DTSTAMP:20261130T165640Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+UID:sortie-cine-247961-2027-03-17@realalion.github.io
+DTSTAMP:20261201T072244Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Le Chant du rossignol – Deux sœurs face à la guerre — so
  rtie ciné
 DESCRIPTION:Drame\, Guerre\, Historique\n\nVianne et Isabelle\, deux soeurs

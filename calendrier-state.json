@@ -753,7 +753,7 @@
   },
   "1000012644": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261201T072244Z",
    "sequence": 0,
    "fields": {
     "title": "Dynamic Duo",
@@ -761,7 +761,8 @@
     "genres": [
      "Action",
      "Animation",
-     "Aventure"
+     "Aventure",
+     "Fantastique"
     ],
     "duration": null,
     "directors": [
@@ -8386,11 +8387,11 @@
   },
   "247961": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261201T072244Z",
+   "sequence": 1,
    "fields": {
     "title": "Le Chant du rossignol – Deux sœurs face à la guerre",
-    "releaseDate": "2027-02-10",
+    "releaseDate": "2027-03-17",
     "genres": [
      "Drame",
      "Guerre",
@@ -9013,11 +9014,11 @@
   },
   "299163": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261201T072244Z",
+   "sequence": 1,
    "fields": {
     "title": "Spider-Man: Beyond The Spider-Verse",
-    "releaseDate": "2027-06-23",
+    "releaseDate": "2027-06-16",
     "genres": [
      "Action",
      "Animation",

@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000012644-2028-09-20@realalion.github.io
-DTSTAMP:20261130T165640Z
+DTSTAMP:20261201T072244Z
 DTSTART;VALUE=DATE:20280920
 DTEND;VALUE=DATE:20280921
 SUMMARY:🎬 Dynamic Duo — sortie ciné
-DESCRIPTION:Action\, Animation\, Aventure\n\nLes débuts de Dick Grayson et
-  Jason Todd\, alias les Robin.\n\nhttps://www.allocine.fr/film/fichefilm_
- gen_cfilm=1000012644.html
+DESCRIPTION:Action\, Animation\, Aventure\, Fantastique\n\nLes débuts de D
+ ick Grayson et Jason Todd\, alias les Robin.\n\nhttps://www.allocine.fr/f
+ ilm/fichefilm_gen_cfilm=1000012644.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
