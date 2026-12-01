@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-274235-2027-01-27@realalion.github.io
+DTSTAMP:20261201T235345Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🎬 Not a Pretty Picture — sortie ciné
+DESCRIPTION:Documentaire · 1h22min\n\nEn 1976\, la cinéaste américaine M
+ artha Coolidge signe son premier film\, consacré à un traumatisme majeu
+ r de son adolescence. En mettant en scène avec des comédiens le viol qu
+ ’elle a subi à seize ans et en échangeant avec eux sur cette reconsti
+ tution\, elle éclaire de manière…\n\nhttps://www.allocine.fr/film/fic
+ hefilm_gen_cfilm=274235.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=274235.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

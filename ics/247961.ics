@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-247961-2027-03-17@realalion.github.io
-DTSTAMP:20261201T072244Z
+DTSTAMP:20261201T235345Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Le Chant du rossignol – Deux sœurs face à la guerre — so
  rtie ciné
-DESCRIPTION:Drame\, Guerre\, Historique\n\nVianne et Isabelle\, deux soeurs
-  fraîchement majeures\, voient leur quoditien bouleversé avec l'entrée
-  en guerre de la France contre le régime nazi. Sous l'occupation alleman
- de\, elles rentrent dans un réseau de résistantes qui\, avec des aviate
- urs alliés\, cachent des enfants juifs.\n\nhttps://www.allocine.fr/film/
- fichefilm_gen_cfilm=247961.html
+DESCRIPTION:Drame\, Guerre\, Historique\n\nInspiré du bestseller de Kristi
+ n Hannah\, LE CHANT DU ROSSIGNOL – DEUX SŒURS FACE À LA GUERRE réuni
+ t pour la première fois à l’écran les sœurs Elle et Dakota Fanning.
+ Ce récit puissant et bouleversant suit deux sœurs que la Seconde Guerre
+  mondiale va contraindre à emprunter des…\n\nhttps://www.allocine.fr/f
+ ilm/fichefilm_gen_cfilm=247961.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

@@ -1011,20 +1011,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000024935@realalion.github.io
-DTSTAMP:20261031T055016Z
+DTSTAMP:20261201T235345Z
 CREATED:20261008T064216Z
-LAST-MODIFIED:20261031T055016Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🎬 Opération tramway
-DESCRIPTION:Documentaire · 1h23min\n\nDe Mehdi Benallal\n\nAnnées 1980 : 
- en Seine-Saint-Denis\, c'est le grand retour du tramway !« L'Antenne est
-  à nous »\, une émission de télévision locale financée par le Dépa
- rtement\, sonde l'opinion publique... quitte à la fabriquer.Quarante ans
-  plus tard\, plongée dans les rushes de l'émission à la…\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024935.html\n\n
- Sortie officielle au cinéma en France.
+DESCRIPTION:Documentaire · 1h23min\n\nDe Mehdi Benallal\n\nAnnées 1990 : 
+ en Seine-Saint-Denis\, c'est le grand retour du tramway ! « L'Antenne es
+ t à nous »\, une émission de télévision locale financée par le Dép
+ artement\, sonde l'opinion publique... quitte à la fabriquer. Quarante a
+ ns plus tard\, plongée dans les rushes de l'émission à…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024935.html\n\nSo
+ rtie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024935.h
  tml
 CATEGORIES:Documentaire
@@ -2260,6 +2260,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000022734@realalion.github.io
+DTSTAMP:20261201T235345Z
+CREATED:20261028T055256Z
+LAST-MODIFIED:20261201T235345Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🎬 Mouse
+DESCRIPTION:Comédie\, Drame · 2h00min\n\nDe Alex Thompson\, Kelly O'Sulli
+ van\n\nDeux meilleures amies Minnie et Callie voient leur relation être 
+ bouleversée à la veille de leur dernière année d'études.\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html\n\n
+ Sortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.h
+ tml
+CATEGORIES:Comédie,Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000021762@realalion.github.io
 DTSTAMP:20261125T072036Z
 CREATED:20261008T064216Z
@@ -2326,19 +2346,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000018715@realalion.github.io
-DTSTAMP:20261111T071954Z
+DTSTAMP:20261201T235345Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261111T071954Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 Werwulf : La Bête Maudite
 DESCRIPTION:Epouvante-horreur\, Historique · 2h00min\n\nDe Robert Eggers\n
- \nUne plongée sombre et envoûtante dans un univers où la dévotion se 
- heurte à la damnation\, et où les ténèbres qui habitent les hommes fi
- nissent par se révéler.\n\nAlloCiné : https://www.allocine.fr/film/fic
- hefilm_gen_cfilm=1000018715.html\n\nSortie officielle au cinéma en Franc
- e.
+ \nLe film raconte l’histoire terrifiante d’un homme tourmenté qui lu
+ tte contre une malédiction se manifestant à chaque pleine lune. Tout co
+ mmence dans la campagne anglaise\, en 1305\, alors qu’un prédateur que
+  personne n’a vu sème la destruction dans un village.\n\nAlloCiné : h
+ ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000018715.html\n\nSortie
+  officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018715.h
  tml
 CATEGORIES:Epouvante-horreur,Historique
@@ -2471,39 +2492,21 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000034569@realalion.github.io
-DTSTAMP:20261112T072128Z
-CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🎬 De ce feu là
-DESCRIPTION:Documentaire · 1h21min\n\nDe Laetitia Jacquart\, Corinne Sulli
- van\n\nSans logement à San Francisco\, Dawn et Tony trouvent du réconfo
- rt auprès de Miss Terry qui\, après une vie dans la rue\, anime des gro
- upes de soutien à l'église Glide.\n\nAlloCiné : https://www.allocine.f
- r/film/fichefilm_gen_cfilm=1000034569.html\n\nSortie officielle au ciném
- a en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034569.h
- tml
-CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000049433@realalion.github.io
-DTSTAMP:20261112T072128Z
+DTSTAMP:20261201T235345Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Everest: The Other Side
 DESCRIPTION:Documentaire · 1h55min\n\nDe Jimmy Chin (III)\, Elizabeth Chai
-  Vasarhelyi\n\nL'ascension de l'Everest.\n\nAlloCiné : https://www.alloc
- ine.fr/film/fichefilm_gen_cfilm=1000049433.html\n\nSortie officielle au c
- inéma en France.
+  Vasarhelyi\n\nLes skieurs-alpinistes de haut niveau Jim Morrison et Hila
+ ree Nelson sont tombés profondément amoureux alors qu’ils s’imposai
+ ent au sommet de leur discipline. Leur ambition s’est muée en un rêve
+  commun : gravir la face nord de l’Everest puis la redescendre à ski.\
+ n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100004943
+ 3.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049433.h
  tml
 CATEGORIES:Documentaire
@@ -2869,6 +2872,27 @@ DESCRIPTION:Documentaire\n\nDe Gilles Balbastre\n\nAu soir de la présidenc
  u cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=311446.html
 CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000031768@realalion.github.io
+DTSTAMP:20261201T235345Z
+CREATED:20261201T235345Z
+LAST-MODIFIED:20261201T235345Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🎬 L'Invitée
+DESCRIPTION:Comédie dramatique · 1h39min\n\nDe Mads Mengel\n\nKarl célè
+ bre le baptême de son nouveau né dans un hôtel de luxe sur la côte\, 
+ voit soudain débarquer sa mère qui n’était pas conviée et dont la p
+ résence va venir troubler la fête.\n\nAlloCiné : https://www.allocine.
+ fr/film/fichefilm_gen_cfilm=1000031768.html\n\nSortie officielle au ciné
+ ma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031768.h
+ tml
+CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3366,18 +3390,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-314259@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 Maserati: The Brothers
-DESCRIPTION:Biopic\n\nDe Bobby Moresco\n\nRetour sur l'origine de la marque
-  de voitures italiennes de luxe\, Maserati\, fondée en 1914 à Bologne p
- ar trois frères : Alfieri\, Ettore et Ernesto.\n\nAlloCiné : https://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=314259.html\n\nSortie officielle a
- u cinéma en France.
+DESCRIPTION:Biopic · 1h32min\n\nDe Bobby Moresco\n\nRetour sur l'origine d
+ e la marque de voitures italiennes de luxe\, Maserati\, fondée en 1914 
+ à Bologne par trois frères : Alfieri\, Ettore et Ernesto.\n\nAlloCiné 
+ : https://www.allocine.fr/film/fichefilm_gen_cfilm=314259.html\n\nSortie 
+ officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=314259.html
 CATEGORIES:Biopic
 TRANSP:TRANSPARENT
@@ -3400,6 +3424,27 @@ DESCRIPTION:Documentaire\n\nDe Jacques Maillot\n\nNos Réparations est une
  =1000007344.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000007344.h
  tml
+CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-274235@realalion.github.io
+DTSTAMP:20261201T235345Z
+CREATED:20261201T235345Z
+LAST-MODIFIED:20261201T235345Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🎬 Not a Pretty Picture
+DESCRIPTION:Documentaire · 1h22min\n\nDe Martha Coolidge\n\nEn 1976\, la c
+ inéaste américaine Martha Coolidge signe son premier film\, consacré 
+ à un traumatisme majeur de son adolescence. En mettant en scène avec de
+ s comédiens le viol qu’elle a subi à seize ans et en échangeant avec
+  eux sur cette reconstitution\, elle éclaire de manière…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=274235.html\n\nSortie
+  officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=274235.html
 CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -4259,6 +4304,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000034569@realalion.github.io
+DTSTAMP:20261201T235345Z
+CREATED:20261112T072128Z
+LAST-MODIFIED:20261201T235345Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🎬 De ce feu là
+DESCRIPTION:Documentaire · 1h21min\n\nDe Laetitia Jacquart\, Corinne Sulli
+ van\n\nSans logement à San Francisco\, Dawn et Tony trouvent du réconfo
+ rt auprès de Miss Terry qui\, après une vie dans la rue\, anime des gro
+ upes de soutien à l'église Glide.\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000034569.html\n\nSortie officielle au ciném
+ a en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034569.h
+ tml
+CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-285136@realalion.github.io
 DTSTAMP:20261126T072129Z
 CREATED:20261123T161812Z
@@ -4535,20 +4601,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000034898@realalion.github.io
-DTSTAMP:20261130T165640Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261130T165640Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Feels Like Home
-DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
-  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
- trainte d’accepter ce rôle\, tout en cherchant désespérément à s
- ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
- t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
- fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
- ma en France.
+DESCRIPTION:Thriller\n\nDe Gábor Holtai\n\nSéquestrée par une famille pr
+ étendant qu’elle est leur fille disparue\, Rita se voit contrainte d
+ ’accepter ce rôle\, tout en cherchant désespérément à s’échappe
+ r. C’est alors qu’elle ne tarde pas à découvrir le secret qui unit 
+ cette étrange famille…\n\nAlloCiné : https://www.allocine.fr/film/fic
+ hefilm_gen_cfilm=1000034898.html\n\nSortie officielle au cinéma en Franc
+ e.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
  tml
 CATEGORIES:Thriller
@@ -4621,20 +4687,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000009119@realalion.github.io
-DTSTAMP:20261130T071702Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261130T071702Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Le Prix et la Valeur
-DESCRIPTION:Drame · 2h09min\n\nDe Visar Morina\n\nLes difficultés financi
- ères s’accumulent pour la famille de Shaban\, obligée de quitter la c
- ampagne kosovare pour la capitale\, Pristina. Sur place\, Shaban peine à
-  trouver un emploi stable et doit composer avec l’aide écrasante de so
- n entourage. Dans cette grande ville qui ne…\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000009119.html\n\nSortie officiell
- e au cinéma en France.
+DESCRIPTION:Drame\n\nDe Visar Morina\n\nLes difficultés financières s’a
+ ccumulent pour la famille de Shaban\, obligée de quitter la campagne kos
+ ovare pour la capitale\, Pristina. Sur place\, Shaban peine à trouver un
+  emploi stable et doit composer avec l’aide écrasante de son entourage
+ . Dans cette grande ville qui ne…\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000009119.html\n\nSortie officielle au ciném
+ a en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000009119.h
  tml
 CATEGORIES:Drame
@@ -4765,18 +4831,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037484@realalion.github.io
-DTSTAMP:20261130T165640Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261130T165640Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Elsinore
-DESCRIPTION:Biopic\, Drame · 1h51min\n\nDe Simon Stone\n\nLa vie de l’ac
- teur écossais Ian Charleson (1949-1990)\, révélé par son interprétat
- ion d’Eric Liddell dans Les Chariots de feu.\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000037484.html\n\nSortie officiell
- e au cinéma en France.
+DESCRIPTION:Biopic\, Drame\n\nDe Simon Stone\n\nLa vie de l’acteur écoss
+ ais Ian Charleson (1949-1990)\, révélé par son interprétation d’Eri
+ c Liddell dans Les Chariots de feu.\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000037484.html\n\nSortie officielle au ciném
+ a en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037484.h
  tml
 CATEGORIES:Biopic,Drame
@@ -5394,20 +5460,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-247961@realalion.github.io
-DTSTAMP:20261201T072244Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261201T072244Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Le Chant du rossignol – Deux sœurs face à la guerre
-DESCRIPTION:Drame\, Guerre\, Historique\n\nDe Michael Morris\n\nVianne et I
- sabelle\, deux soeurs fraîchement majeures\, voient leur quoditien boule
- versé avec l'entrée en guerre de la France contre le régime nazi. Sous
-  l'occupation allemande\, elles rentrent dans un réseau de résistantes 
- qui\, avec des aviateurs alliés\, cachent des enfants juifs.\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html\n\nSort
- ie officielle au cinéma en France.
+DESCRIPTION:Drame\, Guerre\, Historique\n\nDe Michael Morris\n\nInspiré du
+  bestseller de Kristin Hannah\, LE CHANT DU ROSSIGNOL – DEUX SŒURS FAC
+ E À LA GUERRE réunit pour la première fois à l’écran les sœurs El
+ le et Dakota Fanning.Ce récit puissant et bouleversant suit deux sœurs 
+ que la Seconde Guerre mondiale va contraindre à emprunter des…\n\nAllo
+ Ciné : https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html\n\nS
+ ortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html
 CATEGORIES:Drame,Guerre,Historique
 TRANSP:TRANSPARENT
@@ -6860,13 +6926,13 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-317063@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-SUMMARY:🎬 Bad Fairies
+SUMMARY:🎬 Les Fées rebelles
 DESCRIPTION:Animation\, Aventure\, Comédie musicale\n\nDe Megan Nicole Don
  g\, Olivier Staphylas\n\nA Londres\, une bande de fées enfreignent toute
  s les règles.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_
@@ -7105,24 +7171,6 @@ DESCRIPTION:Animation\, Famille\n\nDe Priscilla Kellen\n\nUne minuscule gra
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033113.h
  tml
 CATEGORIES:Animation,Famille
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-299163@realalion.github.io
-DTSTAMP:20261201T072244Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261201T072244Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
-SUMMARY:🎬 Spider-Man: Beyond The Spider-Verse
-DESCRIPTION:Action\, Animation\, Fantastique\n\nDe Justin Thompson\, Bob Pe
- rsichetti\n\nTroisième volet des aventures de l'homme-araignée dans le 
- multivers.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfil
- m=299163.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=299163.html
-CATEGORIES:Action,Animation,Fantastique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7383,13 +7431,13 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000033017@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
-SUMMARY:🎬 A Minecraft Movie Squared
+SUMMARY:🎬 Minecraft\, le film au carré
 DESCRIPTION:Aventure\, Comédie\n\nDe Jared Hess\n\nSuite de Minecraft Movi
  e\, le film (2025).\n\nAlloCiné : https://www.allocine.fr/film/fichefilm
  _gen_cfilm=1000033017.html\n\nSortie officielle au cinéma en France.
@@ -8727,20 +8775,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000012644@realalion.github.io
-DTSTAMP:20261201T072244Z
+DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261201T072244Z
+LAST-MODIFIED:20261201T235345Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20280920
 DTEND;VALUE=DATE:20280921
 SUMMARY:🎬 Dynamic Duo
-DESCRIPTION:Action\, Animation\, Aventure\, Fantastique\n\nDe Arthur Mintz\
- n\nLes débuts de Dick Grayson et Jason Todd\, alias les Robin.\n\nAlloCi
- né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.html\n\
- nSortie officielle au cinéma en France.
+DESCRIPTION:Action\, Animation\, Aventure\n\nDe Arthur Mintz\n\nLes débuts
+  de Dick Grayson et Jason Todd\, alias les Robin.\n\nAlloCiné : https://
+ www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.html\n\nSortie offici
+ elle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.h
  tml
-CATEGORIES:Action,Animation,Aventure,Fantastique
+CATEGORIES:Action,Animation,Aventure
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
