@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000013602-2027-03-10@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261203T050255Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Criature — sortie ciné
-DESCRIPTION:Drame\n\nUn travailleur social se consacre à la réinsertion d
- ’enfants qui ont abandonné l’école dans les rues de Naples grâce a
- ux arts du cirque.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=10
- 00013602.html
+DESCRIPTION:Drame · 1h41min\n\nUn travailleur social se consacre à la ré
+ insertion d’enfants qui ont abandonné l’école dans les rues de Napl
+ es grâce aux arts du cirque.\n\nhttps://www.allocine.fr/film/fichefilm_g
+ en_cfilm=1000013602.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

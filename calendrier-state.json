@@ -146,10 +146,10 @@
   },
   "1000003283": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
-    "title": "The Great Beyond",
+    "title": "Le Grand ailleurs",
     "releaseDate": "2027-09-29",
     "genres": [
      "Aventure",
@@ -250,7 +250,8 @@
     "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004528.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000004736": {
    "created": "20261123T161812Z",
@@ -526,7 +527,7 @@
   },
   "1000009119": {
    "created": "20261123T161812Z",
-   "modified": "20261201T235345Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Le Prix et la Valeur",
@@ -534,7 +535,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "2h09min",
     "directors": [
      "Visar Morina"
     ],
@@ -602,7 +603,8 @@
     "synopsis": "Enfant, Dai ne voyait pas la différence : avec ses parents sourds, tout était simple, empli d’amour et de complicité. Mais en grandissant, il découvre le poids du regard des autres et la force des mots – ceux qui échappent à son père et sa mère.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010370.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000011453": {
    "created": "20261123T161812Z",
@@ -816,7 +818,7 @@
   },
   "1000013602": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Criature",
@@ -824,7 +826,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Cécile Allegra"
     ],
@@ -878,10 +880,10 @@
   },
   "1000013823": {
    "created": "20261123T161812Z",
-   "modified": "20261125T180401Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
-    "title": "Dumas - diable noir",
+    "title": "Le Diable noir",
     "releaseDate": "2027-10-13",
     "genres": [
      "Action",
@@ -893,7 +895,7 @@
      "Ladj Ly"
     ],
     "cast": [],
-    "synopsis": "L’histoire extraordinaire et peu connue de Thomas Alexandre Davy de La Pailleterie Dumas, esclave né en 1762 dans les Caraïbes qui, contre toute attente, est devenu Général de l’armée française sous la Révolution et dont le fils est l’un des écrivains les plus célèbres au…",
+    "synopsis": "Né esclave, rien ne prédestinait Thomas Alexandre Dumas à entrer dans l’Histoire. Pourtant, il deviendra l’un des plus grands généraux de la Révolution française. Héros de guerre au destin exceptionnel, il marquera son époque avant de sombrer dans l’oubli. Son histoire…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.html"
    },
    "inFeed": true
@@ -1355,7 +1357,8 @@
     "synopsis": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017168.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000017186": {
    "created": "20261123T161812Z",
@@ -1582,7 +1585,8 @@
     "synopsis": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : du bidonville de Nanterre jusqu’aux plus grandes scènes de l’Opéra. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018671.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000018715": {
    "created": "20261105T061113Z",
@@ -1771,7 +1775,8 @@
     "synopsis": "Malheureuse dans son mariage, Eva rencontre en France Liliane, une femme indépendante vivant en communauté et dont elle tombe amoureuse. À son retour aux Pays-Bas, elle décide de quitter son mari tout en souhaitant conserver la garde de ses deux enfants.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020268.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000020289": {
    "created": "20261008T064216Z",
@@ -2002,7 +2007,8 @@
     "synopsis": "Un village côtier au bord du déclin, se prépare à célébrer le dieu de la mer.Un jeune homme, qui était parti à la capitale, revient au village, surjouant sa réussite. Il retrouve son père, ostréiculteur obstiné resté fidèle à sa terre, ainsi que son ami d’enfance, qui envie…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021751.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000021762": {
    "created": "20261008T064216Z",
@@ -2124,7 +2130,8 @@
     "synopsis": "Arsa a environ dix-huit ans. Belle, introvertie et sauvage, elle vit seule dans une cabane délabrée qui surplombe la mer, quelque part à l’extrémité d’une île. Elle évolue avec assurance dans ce paysage, où elle s’est construit un monde suspendu. Les roseaux marquent la…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022255.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000022350": {
    "created": "20261123T161812Z",
@@ -2253,7 +2260,7 @@
   },
   "1000022994": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Les Princes",
@@ -2261,7 +2268,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h27min",
     "directors": [
      "Antoine Giorgini"
     ],
@@ -2290,7 +2297,8 @@
     "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022995.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000023042": {
    "created": "20261008T064216Z",
@@ -2900,7 +2908,7 @@
   },
   "1000026045": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Nero, chat noir",
@@ -2908,7 +2916,8 @@
     "genres": [
      "Animation",
      "Aventure",
-     "Comédie"
+     "Comédie",
+     "Famille"
     ],
     "duration": null,
     "directors": [
@@ -3420,7 +3429,8 @@
     "synopsis": "Au Japon, des morts inexpliquées frappent des personnes sans lien apparent. Chargée de l’enquête, l’inspectrice Domoto assemble peu à peu les pièces d’un puzzle qui semble mener à un tueur en série aux multiples visages. Mais comment traquer un homme dont l’identité ne cesse…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000028341": {
    "created": "20261105T061113Z",
@@ -3480,7 +3490,8 @@
     "synopsis": "Pour fêter le Nouvel An, quatre potes se retrouvent dans une grange au fin fond de la campagne néo-zélandaise. La soirée parfaite, grâce à un pot de weed volé au fermier du coin. Jusqu'à ce qu'ils découvrent que cette herbe provoque une irrésistible envie de chair humaine...",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028451.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000028480": {
    "created": "20261008T064216Z",
@@ -3500,7 +3511,8 @@
     "synopsis": "Lettonie, 1964. Ulya, une adolescente mesurant près de deux mètres, grandit dans une ferme isolée. Sa taille hors norme inquiète sa famille. Elle est envoyée à Riga pour intégrer une équipe renommée de basket-ball. Confrontée à sa taille et à des questionnements sur son…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028480.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000028959": {
    "created": "20261105T061113Z",
@@ -3544,11 +3556,11 @@
   },
   "1000029139": {
    "created": "20261112T072128Z",
-   "modified": "20261112T072128Z",
-   "sequence": 0,
+   "modified": "20261203T050255Z",
+   "sequence": 1,
    "fields": {
     "title": "Viva",
-    "releaseDate": "2027-01-13",
+    "releaseDate": "2027-02-10",
     "genres": [
      "Comédie dramatique"
     ],
@@ -3602,11 +3614,11 @@
   },
   "1000029689": {
    "created": "20261012T073847Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261203T050255Z",
+   "sequence": 1,
    "fields": {
     "title": "Sleepover",
-    "releaseDate": "2027-10-06",
+    "releaseDate": "2027-10-27",
     "genres": [
      "Epouvante-horreur"
     ],
@@ -3926,7 +3938,7 @@
   },
   "1000031546": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Hidden Hills",
@@ -3934,7 +3946,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h18min",
     "directors": [
      "Virgil Vernier"
     ],
@@ -4043,7 +4055,8 @@
     "synopsis": "La fièvre de l’or s’est emparée du Nord du Niger. En quête du métal précieux et malgré les risques, une armée de chercheurs d'or a pris d’assaut les sites d’intérêt. Tandis que les camps s’installent et se démantèlent au gré des rumeurs de nouvelles pistes, Moussa et ses…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032333.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000032383": {
    "created": "20261123T161812Z",
@@ -4527,7 +4540,7 @@
   },
   "1000034898": {
    "created": "20261123T161812Z",
-   "modified": "20261201T235345Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Feels Like Home",
@@ -4535,7 +4548,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": null,
+    "duration": "2h05min",
     "directors": [
      "Gábor Holtai"
     ],
@@ -4650,11 +4663,11 @@
   },
   "1000035793": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261203T050255Z",
+   "sequence": 1,
    "fields": {
     "title": "Luna, petit chat courageux",
-    "releaseDate": "2027-03-31",
+    "releaseDate": "2027-05-05",
     "genres": [
      "Animation",
      "Aventure",
@@ -5039,7 +5052,7 @@
   },
   "1000037484": {
    "created": "20261123T161812Z",
-   "modified": "20261201T235345Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Elsinore",
@@ -5048,7 +5061,7 @@
      "Biopic",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h51min",
     "directors": [
      "Simon Stone"
     ],
@@ -5594,7 +5607,8 @@
     "synopsis": "Meeting The Buddha est un documentaire sur la vie de Rangjung Rigpé Dorjé (XVIe Karmapa) et de son élève Ole Nydahl devenu lama, ayant perpétué la transmission vivante de la lignée Karma Kagyu et la création de 600 centres bouddhistes tibétains en occident.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040428.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000040446": {
    "created": "20261008T064216Z",
@@ -6260,11 +6274,11 @@
   },
   "1000044861": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261203T050255Z",
+   "sequence": 1,
    "fields": {
     "title": "Julian et le grand carnaval",
-    "releaseDate": "2027-05-05",
+    "releaseDate": "2027-03-31",
     "genres": [
      "Animation"
     ],
@@ -6379,6 +6393,26 @@
    },
    "inFeed": true
   },
+  "1000045552": {
+   "created": "20261203T050255Z",
+   "modified": "20261203T050255Z",
+   "sequence": 0,
+   "fields": {
+    "title": "14 juillet",
+    "releaseDate": "2027-03-17",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Nicolas Boukhrief"
+    ],
+    "cast": [],
+    "synopsis": "Alice Becker est la maire dévouée d'une petite ville de l'Est. Elle a été agressée le soir de la fête nationale. Et le pitch d’interroger : \"Qui a commis cet acte criminel ?\". Au cours des trois jours précédents, elle n'économise pourtant pas son énergie pour régler les mille…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045552.html"
+   },
+   "inFeed": true
+  },
   "1000046138": {
    "created": "20261123T161812Z",
    "modified": "20261123T161812Z",
@@ -6480,7 +6514,8 @@
     "synopsis": "Un programme de 3 courts-métrages d’animation.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046705.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000046828": {
    "created": "20261008T064216Z",
@@ -6849,7 +6884,8 @@
     "synopsis": "Nabil, un ingénieur ambitieux, a un projet totalitaire de métamorphoser la ville de Beyrouth. Il veut tout détruire pour la reconstruire et cela en implantant des bombes IA vitalistes dans les corps humains. Mais les choses ne se déroulent pas comme prévu lorsqu’il croise le…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048844.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000048882": {
    "created": "20261123T161812Z",
@@ -7147,7 +7183,7 @@
   },
   "1000051317": {
    "created": "20261008T064216Z",
-   "modified": "20261029T055410Z",
+   "modified": "20261203T050255Z",
    "sequence": 1,
    "fields": {
     "title": "Ardèche",
@@ -7161,7 +7197,7 @@
      "John Dauvin"
     ],
     "cast": [],
-    "synopsis": "Nés au Brésil et en Inde mais devenus Ardéchois de cœur, John et Gabriel parcourent les routes du département à la rencontre de celles et ceux qui l’habitent, autour d’une question aussi intime qu’universelle : qu’est-ce qui fait qu’un endroit devient chez soi ?",
+    "synopsis": "L'Ardèche se dévoile dans ses pierres, ses vallées encaissées, ses villages et ses gorges spectaculaires. Sur les routes de ce département montagneux, John et Gabriel partent à la rencontre de celles et ceux qui entretiennent un lien particulier avec cette terre.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051317.html"
    },
    "inFeed": true
@@ -7205,7 +7241,8 @@
     "synopsis": "Après plusieurs épisodes au cinéma, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler, dans une ultime série de courts, plusieurs facettes de son personnage et, notamment, l’origine du curieux pouvoir de son nez magique.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051654.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000051707": {
    "created": "20261029T055410Z",
@@ -7477,7 +7514,8 @@
     "synopsis": "160 000 enfants victimes d’abus sexuels chaque année. Devant ce chiffre dramatique et l’absence totale de prévention, une femme décide d’ouvrir un lieu d’accueil pour pédophiles.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052544.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000052762": {
    "created": "20261129T071536Z",
@@ -7605,7 +7643,7 @@
   },
   "1000053992": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Élégie pour les Lilas",
@@ -7613,7 +7651,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h46min",
     "directors": [
      "Alain Kassanda"
     ],
@@ -7909,7 +7947,8 @@
     "synopsis": "Pourchasser par des hommes à qui, il doit de l'argent, Ryad dans sa course, demande sa route à un inconnu. Mais est-ce vraiment le bon chemin ?",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055601.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "1000055612": {
    "created": "20261119T071407Z",
@@ -8081,7 +8120,7 @@
   },
   "123695": {
    "created": "20261126T151820Z",
-   "modified": "20261126T151820Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Winnie et ses amis",
@@ -8090,7 +8129,7 @@
      "Animation",
      "Famille"
     ],
-    "duration": null,
+    "duration": "42min",
     "directors": [
      "Fyodor Khitruk"
     ],
@@ -8469,7 +8508,7 @@
   },
   "255111": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Le Royaume d'Orïsha",
@@ -8479,7 +8518,7 @@
      "Aventure",
      "Fantastique"
     ],
-    "duration": null,
+    "duration": "2h26min",
     "directors": [
      "Gina Prince-Bythewood"
     ],
@@ -9048,12 +9087,13 @@
     "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=298873.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "299163": {
    "created": "20261123T161812Z",
-   "modified": "20261201T072244Z",
-   "sequence": 1,
+   "modified": "20261203T050255Z",
+   "sequence": 2,
    "fields": {
     "title": "Spider-Man: Beyond The Spider-Verse",
     "releaseDate": "2027-06-16",
@@ -9071,8 +9111,7 @@
     "synopsis": "Troisième volet des aventures de l'homme-araignée dans le multivers.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=299163.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-01"
+   "inFeed": true
   },
   "300592": {
    "created": "20261123T161812Z",
@@ -9655,10 +9694,10 @@
   },
   "313770": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
-    "title": "The Lord Of The Rings: The Hunt For Gollum",
+    "title": "Le Seigneur des anneaux : la traque de Gollum",
     "releaseDate": "2027-12-15",
     "genres": [
      "Aventure",
@@ -9866,7 +9905,8 @@
     "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=316136.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   },
   "316140": {
    "created": "20261123T161812Z",
@@ -10276,7 +10316,7 @@
   },
   "324508": {
    "created": "20261015T054330Z",
-   "modified": "20261124T071838Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
     "title": "Dune : Troisième partie",
@@ -10286,7 +10326,7 @@
      "Aventure",
      "Science Fiction"
     ],
-    "duration": "2h30min",
+    "duration": "2h31min",
     "directors": [
      "Denis Villeneuve"
     ],
@@ -10544,10 +10584,10 @@
   },
   "326985": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261203T050255Z",
    "sequence": 0,
    "fields": {
-    "title": "Panic Carefully",
+    "title": "Paniquez calmement",
     "releaseDate": "2027-04-07",
     "genres": [
      "Drame",
@@ -10960,7 +11000,8 @@
     "synopsis": "Dans un royaume imaginaire d’Europe, la Reine Régina, cruelle et impitoyable, doit épouser le Prince Wolfram, noceur et libertin notoire. Un jour, à la tête de son régiment, le prince croise un groupe de jeunes nonnes qui s’en retournent au pensionnat. Il remarque…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=780.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-03"
   }
  }
 }

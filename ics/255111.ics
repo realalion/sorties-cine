@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-255111-2027-01-27@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261203T050255Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 Le Royaume d'Orïsha — sortie ciné
-DESCRIPTION:Action\, Aventure\, Fantastique\n\nLe Royaume d’Orïsha nous 
- plonge dans le monde épique et fantastique d'Orïsha\, une jeune femme q
- ui se lance dans une quête pour rendre à son peuple la magie qui lui a 
- été violemment arrachée. Avec son frère\, elle s'allie à la fille et
-  au fils du roi afin de lutter contre son…\n\nhttps://www.allocine.fr/f
- ilm/fichefilm_gen_cfilm=255111.html
+DESCRIPTION:Action\, Aventure\, Fantastique · 2h26min\n\nLe Royaume d’Or
+ ïsha nous plonge dans le monde épique et fantastique d'Orïsha\, une je
+ une femme qui se lance dans une quête pour rendre à son peuple la magie
+  qui lui a été violemment arrachée. Avec son frère\, elle s'allie à 
+ la fille et au fils du roi afin de lutter contre son…\n\nhttps://www.al
+ locine.fr/film/fichefilm_gen_cfilm=255111.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=255111.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000045552-2027-03-17@realalion.github.io
+DTSTAMP:20261203T050255Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 14 juillet — sortie ciné
+DESCRIPTION:Drame\n\nAlice Becker est la maire dévouée d'une petite ville
+  de l'Est. Elle a été agressée le soir de la fête nationale. Et le pi
+ tch d’interroger : "Qui a commis cet acte criminel ?". Au cours des tro
+ is jours précédents\, elle n'économise pourtant pas son énergie pour 
+ régler les mille…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=
+ 1000045552.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045552.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

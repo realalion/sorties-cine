@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000044861-2027-05-05@realalion.github.io
-DTSTAMP:20261201T235345Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
+UID:sortie-cine-1000044861-2027-03-31@realalion.github.io
+DTSTAMP:20261203T050255Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
 SUMMARY:🎬 Julian et le grand carnaval — sortie ciné
 DESCRIPTION:Animation\n\nUn garçon de 7 ans passe l'été chez sa grand-m
  ère à Brooklyn. Inspiré par ses récits magiques et par le monde qui l

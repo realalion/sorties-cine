@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000022994-2027-03-03@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261203T050255Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Les Princes — sortie ciné
-DESCRIPTION:Comédie\n\nLors d’un chantier\, trois jeunes maçons\, Enzo\
- , Pierrot et Sully\, découvrent un coffre rempli de Louis d’or. Ils sa
- vent qu’ils doivent le partager avec le propriétaire des lieux\, mais 
- décident de garder le silence pour empocher le plus d’argent possible.
-  Ils s’imaginent déjà…\n\nhttps://www.allocine.fr/film/fichefilm_ge
- n_cfilm=1000022994.html
+DESCRIPTION:Comédie · 1h27min\n\nLors d’un chantier\, trois jeunes maç
+ ons\, Enzo\, Pierrot et Sully\, découvrent un coffre rempli de Louis d
+ ’or. Ils savent qu’ils doivent le partager avec le propriétaire des 
+ lieux\, mais décident de garder le silence pour empocher le plus d’arg
+ ent possible. Ils s’imaginent déjà…\n\nhttps://www.allocine.fr/film
+ /fichefilm_gen_cfilm=1000022994.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

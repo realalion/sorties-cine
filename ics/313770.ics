@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-313770-2027-12-15@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261203T050255Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
-SUMMARY:🎬 The Lord Of The Rings: The Hunt For Gollum — sortie ciné
+SUMMARY:🎬 Le Seigneur des anneaux : la traque de Gollum — sortie ciné
 DESCRIPTION:Aventure\, Fantastique\n\nUne nouvelle vision du Seigneur des a
  nneaux par New Line Cinema et Warner Bros Pictures.\n\nhttps://www.alloci
  ne.fr/film/fichefilm_gen_cfilm=313770.html

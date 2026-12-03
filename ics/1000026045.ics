@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000026045-2027-03-03@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261203T050255Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Nero\, chat noir — sortie ciné
-DESCRIPTION:Animation\, Aventure\, Comédie\n\nVenise\, ses canaux\, ses su
- perstitions. Après avoir arpenté pendant des années les rues de la Cit
- é des Doges\, Nero\, un chat noir au passé bien rempli\, commence à se
-  demander s’il a vraiment mené les bonnes vies. Endetté comme jamais 
- auprès de Rocco - le parrain de la pègre…\n\nhttps://www.allocine.fr/
- film/fichefilm_gen_cfilm=1000026045.html
+DESCRIPTION:Animation\, Aventure\, Comédie\, Famille\n\nVenise\, ses canau
+ x\, ses superstitions. Après avoir arpenté pendant des années les rues
+  de la Cité des Doges\, Nero\, un chat noir au passé bien rempli\, comm
+ ence à se demander s’il a vraiment mené les bonnes vies. Endetté com
+ me jamais auprès de Rocco - le parrain de la pègre…\n\nhttps://www.al
+ locine.fr/film/fichefilm_gen_cfilm=1000026045.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026045.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
