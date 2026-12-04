@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-709-2027-02-10@realalion.github.io
+DTSTAMP:20261204T055802Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🎬 La Légende du grand judo — sortie ciné
+DESCRIPTION:Action\, Aventure\, Drame · 1h31min\n\nEn 1882\, Sanshiro Suga
+ ta débarque dans un port japonais pour apprendre le jiu-jitsu auprès du
+  maître Momma. Mais c'est finalement le judo\, par l'intermédiaire d'un
+  autre grand maître\, qu'il choisira. Entre les deux écoles\, l'affront
+ ement sera sévère.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=
+ 709.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=709.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

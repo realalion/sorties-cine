@@ -818,7 +818,7 @@
   },
   "1000013602": {
    "created": "20261123T161812Z",
-   "modified": "20261203T050255Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "Criature",
@@ -826,7 +826,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h41min",
+    "duration": null,
     "directors": [
      "Cécile Allegra"
     ],
@@ -1507,7 +1507,7 @@
   },
   "1000018371": {
    "created": "20261008T064216Z",
-   "modified": "20261105T061113Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "Changer l'eau des fleurs",
@@ -1515,7 +1515,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "2h12min",
+    "duration": "2h18min",
     "directors": [
      "Jean-Pierre Jeunet"
     ],
@@ -3411,11 +3411,11 @@
   },
   "1000028340": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261204T055802Z",
+   "sequence": 1,
    "fields": {
     "title": "Disaster",
-    "releaseDate": "2027-03-31",
+    "releaseDate": "2027-03-24",
     "genres": [
      "Drame",
      "Policier"
@@ -3429,8 +3429,7 @@
     "synopsis": "Au Japon, des morts inexpliquées frappent des personnes sans lien apparent. Chargée de l’enquête, l’inspectrice Domoto assemble peu à peu les pièces d’un puzzle qui semble mener à un tueur en série aux multiples visages. Mais comment traquer un homme dont l’identité ne cesse…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-03"
+   "inFeed": true
   },
   "1000028341": {
    "created": "20261105T061113Z",
@@ -3836,7 +3835,7 @@
   },
   "1000031017": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "Maudits Français",
@@ -3844,7 +3843,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h45min",
     "directors": [
      "Emile Gaudreault"
     ],
@@ -4373,7 +4372,7 @@
   },
   "1000034048": {
    "created": "20261119T071407Z",
-   "modified": "20261119T071407Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "7h40 ce matin-là",
@@ -4381,7 +4380,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h55min",
     "directors": [
      "Nicole Garcia"
     ],
@@ -5052,7 +5051,7 @@
   },
   "1000037484": {
    "created": "20261123T161812Z",
-   "modified": "20261203T050255Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "Elsinore",
@@ -5061,7 +5060,7 @@
      "Biopic",
      "Drame"
     ],
-    "duration": "1h51min",
+    "duration": "1h52min",
     "directors": [
      "Simon Stone"
     ],
@@ -5424,7 +5423,7 @@
   },
   "1000039576": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "De l'autre côté du monde",
@@ -5437,7 +5436,7 @@
      "Yûsuke Hirota"
     ],
     "cast": [],
-    "synopsis": "Lorsque Lubicchi tombe malencontreusement dans une fontaine, il est loin d’imaginer le grand voyage qui l’attend. À son réveil, le jeune ramoneur dérive sur un radeau de fortune aux côtés de Fluffy, un chat au caractère bien trempé. Leur traversée les mène jusqu’à un étrange…",
+    "synopsis": "Lorsque Lubicchi tombe malencontreusement dans une fontaine, il est loin d’imaginer le grand voyage qui l’attend. À son réveil, le jeune ramoneur dérive sur un radeau de fortune aux côtés de Touffu, un chat au caractère bien trempé. Leur traversée les mène jusqu’à un étrange…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.html"
    },
    "inFeed": true
@@ -6395,7 +6394,7 @@
   },
   "1000045552": {
    "created": "20261203T050255Z",
-   "modified": "20261203T050255Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "14 juillet",
@@ -6408,8 +6407,28 @@
      "Nicolas Boukhrief"
     ],
     "cast": [],
-    "synopsis": "Alice Becker est la maire dévouée d'une petite ville de l'Est. Elle a été agressée le soir de la fête nationale. Et le pitch d’interroger : \"Qui a commis cet acte criminel ?\". Au cours des trois jours précédents, elle n'économise pourtant pas son énergie pour régler les mille…",
+    "synopsis": "Le soir du 14 juillet, Alice Becker, maire dévouée d’une petite ville de l’Est de la France, est victime d’une agression.Durant les trois jours qui précèdent le drame, Alice se consacre sans relâche à ses administrés, alors qu’elle est elle-même confrontée à un dilemme intime…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045552.html"
+   },
+   "inFeed": true
+  },
+  "1000046021": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Tinimbang",
+    "releaseDate": "2027-06-16",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Lino Brocka"
+    ],
+    "cast": [],
+    "synopsis": "Kuala a perdu la raison, après avoir été contrainte à avorter par son amant, un homme marié nommé Cesar. Depuis, elle erre sans but à travers le village, subissant les moqueries de ses habitants. Junior, contrairement à son père, le fameux Cesar, qui n’a jamais cessé de…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046021.html"
    },
    "inFeed": true
   },
@@ -6455,11 +6474,11 @@
   },
   "1000046527": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261204T055802Z",
+   "sequence": 1,
    "fields": {
     "title": "Boccia le Magnifique",
-    "releaseDate": "2027-01-27",
+    "releaseDate": "2027-02-03",
     "genres": [
      "Comédie"
     ],
@@ -6555,6 +6574,26 @@
     "cast": [],
     "synopsis": "Tomek, 13 ans, tient seul la petite épicerie de son village. Un soir, une jeune fille du nom d'Hannah lui demande s’il vend de l’eau de la mystérieuse rivière Qjar, une eau qui empêcherait de mourir. Pour Tomek, c'est le début d'un périple extraordinaire.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047034.html"
+   },
+   "inFeed": true
+  },
+  "1000047137": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Les SEGPA 3",
+    "releaseDate": "2027-04-14",
+    "genres": [
+     "Comédie"
+    ],
+    "duration": null,
+    "directors": [
+     "Hakim Bougheraba"
+    ],
+    "cast": [],
+    "synopsis": "Après avoir pris des chemins totalement différents, les anciens SEGPA de Marseille ont grandi...enfin presque. Ichem, devenu professeur remplaçant, est muté dans un collège du Nord de la France que tout le monde semble avoir abandonné. Loin de sa femme enceinte, il découvre…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047137.html"
    },
    "inFeed": true
   },
@@ -6764,6 +6803,27 @@
    },
    "inFeed": true
   },
+  "1000047942": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Dans les pas des animateurs",
+    "releaseDate": "2027-02-24",
+    "genres": [
+     "Documentaire"
+    ],
+    "duration": "1h44min",
+    "directors": [
+     "Alexandre Poncet",
+     "Gilles Penso"
+    ],
+    "cast": [],
+    "synopsis": "Gilles Penso et Alexandre Poncet dévoilent dans ce documentaire les coulisses de l'animation à travers plus de cinquante entretiens exclusifs. En immersion totale dans les studios, ils capturent la richesse et la diversité d'un art en perpétuelle évolution, croisant les…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html"
+   },
+   "inFeed": true
+  },
   "1000048020": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",
@@ -6949,6 +7009,26 @@
    },
    "inFeed": false,
    "removedOn": "2026-10-29"
+  },
+  "1000048981": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Nulle part où poser mes yeux",
+    "releaseDate": "2027-03-17",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Hong Sang-soo"
+    ],
+    "cast": [],
+    "synopsis": "Sang-hee rend visite à sa mère avec son jeune frère, installé sur l'île de Jeju avec son beau-père.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048981.html"
+   },
+   "inFeed": true
   },
   "1000049221": {
    "created": "20261123T161812Z",
@@ -7330,13 +7410,13 @@
   },
   "1000051801": {
    "created": "20261112T072128Z",
-   "modified": "20261112T072128Z",
+   "modified": "20261204T055802Z",
    "sequence": 0,
    "fields": {
     "title": "Autostop",
     "releaseDate": "2027-01-13",
     "genres": [
-     "Comédie dramatique",
+     "Comédie",
      "Documentaire"
     ],
     "duration": "1h01min",
@@ -8055,6 +8135,24 @@
    },
    "inFeed": true
   },
+  "1000056319": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Nico Bravo",
+    "releaseDate": "2027-10-20",
+    "genres": [
+     "Divers"
+    ],
+    "duration": null,
+    "directors": [],
+    "cast": [],
+    "synopsis": "",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056319.html"
+   },
+   "inFeed": true
+  },
   "112405": {
    "created": "20261124T155356Z",
    "modified": "20261124T155356Z",
@@ -8205,6 +8303,46 @@
    "inFeed": false,
    "removedOn": "2026-10-27"
   },
+  "183189": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "The Catch",
+    "releaseDate": "2027-06-09",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Shinji Sōmai"
+    ],
+    "cast": [],
+    "synopsis": "Un jeune homme veut gagner l’estime du père de sa copine, un pêcheur solitaire. Celui-ci l’initie aux secrets de la pêche au thon, affrontant l’âpreté de la mer et les risques du métier.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html"
+   },
+   "inFeed": true
+  },
+  "194030": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Jaguar",
+    "releaseDate": "2027-06-16",
+    "genres": [
+     "Divers"
+    ],
+    "duration": null,
+    "directors": [
+     "Lino Brocka"
+    ],
+    "cast": [],
+    "synopsis": "",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=194030.html"
+   },
+   "inFeed": true
+  },
   "201106": {
    "created": "20261123T161812Z",
    "modified": "20261123T161812Z",
@@ -8309,6 +8447,46 @@
     "cast": [],
     "synopsis": "1961, peu avant la construction du Mur de Berlin, Rita, jeune étudiante, et Manfred, chimiste, vivent une histoire d’amour. Manfred décide de s’installer à Berlin-Ouest, Rita refuse de le suivre...",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=21247.html"
+   },
+   "inFeed": true
+  },
+  "216679": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Tokyo Heaven",
+    "releaseDate": "2027-06-09",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Shinji Sōmai"
+    ],
+    "cast": [],
+    "synopsis": "Une jeune mannequin adulée meurt dans un accident de la route. L’occasion lui est donnée de retourner sur terre, où elle se rapproche du publiciste qui œuvre à maquiller sa mort.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html"
+   },
+   "inFeed": true
+  },
+  "216899": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Wait and see",
+    "releaseDate": "2027-06-09",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Shinji Sōmai"
+    ],
+    "cast": [],
+    "synopsis": "En rentrant chez lui, un père de famille reçoit la visite de son propre père, qu’il croyait mort. Il accueille ce dernier dans sa maison, où sa femme, son fils et sa belle-mère vivent ensemble. Le vieil homme, excentrique et alcoolique, prend ses aises et devient vite…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html"
    },
    "inFeed": true
   },
@@ -8741,6 +8919,26 @@
     "cast": [],
     "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Darya, il se…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275256.html"
+   },
+   "inFeed": true
+  },
+  "2767": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Désir Meurtrier",
+    "releaseDate": "2027-05-05",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Shôhei Imamura"
+    ],
+    "cast": [],
+    "synopsis": "Après avoir accompagné son mari à la gare, Sadako est suivie jusque chez elle par un jeune homme, Hiraoka. Celui-ci force la porte de sa maison et la viole. Quelques jours plus tard, Hiraoka, revient et lui explique que malade du cœur, il ne lui reste que peu de temps à…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2767.html"
    },
    "inFeed": true
   },
@@ -9237,7 +9435,8 @@
     "synopsis": "Anatole Latuile, le roi des bêtises et star incontestée des cours de récréation arrive pour la première fois au cinéma ! Anatole Latuile est un jeune garçon débordant d’imagination qui enchaine les bêtises, pour le plus grand bonheur de ses copains. Son quotidien se retrouve…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-04"
   },
   "303907": {
    "created": "20261123T161812Z",
@@ -9370,6 +9569,26 @@
    },
    "inFeed": false,
    "removedOn": "2026-10-18"
+  },
+  "3082": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Yam Daabo, le choix",
+    "releaseDate": "2027-03-03",
+    "genres": [
+     "Comédie dramatique"
+    ],
+    "duration": null,
+    "directors": [
+     "Idrissa Ouedraogo"
+    ],
+    "cast": [],
+    "synopsis": "Une famille d'un village mossi, quelque part aux confins du Sahel, choisit de partir vers l'interieur du pays, plus riche, plutot que d'attendre avec soumission l'aide internationale. \"Je deplore que l'image du tiers monde et de l'Afrique en particulier, vehiculee au cinema,…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html"
+   },
+   "inFeed": true
   },
   "308363": {
    "created": "20261123T161812Z",
@@ -10920,6 +11139,26 @@
    },
    "inFeed": true
   },
+  "44130": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Lunettes rouges",
+    "releaseDate": "2027-03-17",
+    "genres": [
+     "Divers"
+    ],
+    "duration": null,
+    "directors": [
+     "Mamoru Oshii"
+    ],
+    "cast": [],
+    "synopsis": "Fin du 20e siècle. La Police Métropolitaine perd le contrôle de la ville : le crime augmente et les citoyens ne sont plus en sécurité. La solution : la mise en place de l'Unité Spéciale d'Investigation Armée Anti-Criminalité. Composée d'hommes et de femmes extrêmement…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=44130.html"
+   },
+   "inFeed": true
+  },
   "51579": {
    "created": "20261123T161812Z",
    "modified": "20261123T161812Z",
@@ -10981,6 +11220,48 @@
    },
    "inFeed": false,
    "removedOn": "2026-11-26"
+  },
+  "6211": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Tilaï",
+    "releaseDate": "2027-03-03",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Idrissa Ouedraogo"
+    ],
+    "cast": [],
+    "synopsis": "Quand Saga rentre au village après une longue absence, il découvre que son père a épousé Nogma, sa fiancée. Selon les coutumes, cette union n’a rien d’anormal. Saga aurait dû l’accepter et il n’y aurait pas eu de drame. Or il refuse cette situation, car son amour pour Nogma…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html"
+   },
+   "inFeed": true
+  },
+  "709": {
+   "created": "20261204T055802Z",
+   "modified": "20261204T055802Z",
+   "sequence": 0,
+   "fields": {
+    "title": "La Légende du grand judo",
+    "releaseDate": "2027-02-10",
+    "genres": [
+     "Action",
+     "Aventure",
+     "Drame"
+    ],
+    "duration": "1h31min",
+    "directors": [
+     "Akira Kurosawa"
+    ],
+    "cast": [],
+    "synopsis": "En 1882, Sanshiro Sugata débarque dans un port japonais pour apprendre le jiu-jitsu auprès du maître Momma. Mais c'est finalement le judo, par l'intermédiaire d'un autre grand maître, qu'il choisira. Entre les deux écoles, l'affrontement sera sévère.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=709.html"
+   },
+   "inFeed": true
   },
   "780": {
    "created": "20261008T064216Z",

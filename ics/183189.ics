@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-183189-2027-06-09@realalion.github.io
+DTSTAMP:20261204T055802Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 The Catch — sortie ciné
+DESCRIPTION:Drame\n\nUn jeune homme veut gagner l’estime du père de sa c
+ opine\, un pêcheur solitaire. Celui-ci l’initie aux secrets de la pêc
+ he au thon\, affrontant l’âpreté de la mer et les risques du métier.
+ \n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-216899-2027-06-09@realalion.github.io
+DTSTAMP:20261204T055802Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 Wait and see — sortie ciné
+DESCRIPTION:Drame\n\nEn rentrant chez lui\, un père de famille reçoit la 
+ visite de son propre père\, qu’il croyait mort. Il accueille ce dernie
+ r dans sa maison\, où sa femme\, son fils et sa belle-mère vivent ensem
+ ble. Le vieil homme\, excentrique et alcoolique\, prend ses aises et devi
+ ent vite…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=216899.ht
+ ml
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

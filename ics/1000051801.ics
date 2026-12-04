@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000051801-2027-01-13@realalion.github.io
-DTSTAMP:20261203T050255Z
+DTSTAMP:20261204T055802Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Autostop — sortie ciné
-DESCRIPTION:Comédie dramatique\, Documentaire · 1h01min\n\nFloriane rejou
- e avec deux comédiens ses rencontres en autostop\, enregistrées au fil 
- des ans. Entre documentaire et fiction.\n\nhttps://www.allocine.fr/film/f
- ichefilm_gen_cfilm=1000051801.html
+DESCRIPTION:Comédie\, Documentaire · 1h01min\n\nFloriane rejoue avec deux
+  comédiens ses rencontres en autostop\, enregistrées au fil des ans. En
+ tre documentaire et fiction.\n\nhttps://www.allocine.fr/film/fichefilm_ge
+ n_cfilm=1000051801.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051801.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

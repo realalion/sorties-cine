@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000048981-2027-03-17@realalion.github.io
+DTSTAMP:20261204T055802Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 Nulle part où poser mes yeux — sortie ciné
+DESCRIPTION:Drame\n\nSang-hee rend visite à sa mère avec son jeune frère
+ \, installé sur l'île de Jeju avec son beau-père.\n\nhttps://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000048981.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048981.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

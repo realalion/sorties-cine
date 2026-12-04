@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000047942-2027-02-24@realalion.github.io
+DTSTAMP:20261204T055802Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Dans les pas des animateurs — sortie ciné
+DESCRIPTION:Documentaire · 1h44min\n\nGilles Penso et Alexandre Poncet dé
+ voilent dans ce documentaire les coulisses de l'animation à travers plus
+  de cinquante entretiens exclusifs. En immersion totale dans les studios\
+ , ils capturent la richesse et la diversité d'un art en perpétuelle év
+ olution\, croisant les…\n\nhttps://www.allocine.fr/film/fichefilm_gen_c
+ film=1000047942.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

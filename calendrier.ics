@@ -733,14 +733,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000018371@realalion.github.io
-DTSTAMP:20261105T061113Z
+DTSTAMP:20261204T055802Z
 CREATED:20261008T064216Z
-LAST-MODIFIED:20261105T061113Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🎬 Changer l'eau des fleurs
-DESCRIPTION:Drame · 2h12min\n\nDe Jean-Pierre Jeunet\n\nViolette\, la quar
+DESCRIPTION:Drame · 2h18min\n\nDe Jean-Pierre Jeunet\n\nViolette\, la quar
  antaine\, est garde-cimetière dans une petite ville de Bourgogne. Son qu
  otidien est rythmé par les confidences des personnes de passage ou habit
  ués du lieu\, qui viennent trouver un peu de réconfort dans sa loge. Un
@@ -1984,21 +1984,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000051801@realalion.github.io
-DTSTAMP:20261112T072128Z
+DTSTAMP:20261204T055802Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Autostop
-DESCRIPTION:Comédie dramatique\, Documentaire · 1h01min\n\nDe Roman Hübe
- n\n\nFloriane rejoue avec deux comédiens ses rencontres en autostop\, en
- registrées au fil des ans. Entre documentaire et fiction.\n\nAlloCiné :
-  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051801.html\n\nSort
- ie officielle au cinéma en France.
+DESCRIPTION:Comédie\, Documentaire · 1h01min\n\nDe Roman Hüben\n\nFloria
+ ne rejoue avec deux comédiens ses rencontres en autostop\, enregistrées
+  au fil des ans. Entre documentaire et fiction.\n\nAlloCiné : https://ww
+ w.allocine.fr/film/fichefilm_gen_cfilm=1000051801.html\n\nSortie officiel
+ le au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051801.h
  tml
-CATEGORIES:Comédie dramatique,Documentaire
+CATEGORIES:Comédie,Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2322,20 +2322,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000034048@realalion.github.io
-DTSTAMP:20261119T071407Z
+DTSTAMP:20261204T055802Z
 CREATED:20261119T071407Z
-LAST-MODIFIED:20261119T071407Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎬 7h40 ce matin-là
-DESCRIPTION:Comédie dramatique\n\nDe Nicole Garcia\n\nAutomne 2011. Un mat
- in\, une femme arrive en lisière d’une ville de la Drôme. Un centre c
- ommercial\, un garage\, une cafétéria où elle se fait engager comme se
- rveuse. Alice a passé vingt ans au Québec\, c’est ce qu’elle dit. D
- ans un garage voisin\, elle se lie avec un jeune mécano…\n\nAlloCiné 
- : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034048.html\n\nSor
- tie officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h55min\n\nDe Nicole Garcia\n\nAutomne 2
+ 011. Un matin\, une femme arrive en lisière d’une ville de la Drôme. 
+ Un centre commercial\, un garage\, une cafétéria où elle se fait engag
+ er comme serveuse. Alice a passé vingt ans au Québec\, c’est ce qu’
+ elle dit. Dans un garage voisin\, elle se lie avec un jeune mécano…\n\
+ nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034048.
+ html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034048.h
  tml
 CATEGORIES:Comédie dramatique
@@ -2726,27 +2726,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000046527@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:🎬 Boccia le Magnifique
-DESCRIPTION:Comédie · 1h26min\n\nDe Karen Di Porto\n\nRoma\, Cinecittà\,
-  1964. Fellini\, Antonioni et Visconti tournent leurs chefs-d’œuvre. T
- anio Boccia\, lui\, fait des miracles. Il se lance dans un pari insensé 
- dans les mythiques studios de Cinecittà : tourner quatre films en même 
- temps.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10
- 00046527.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046527.h
- tml
-CATEGORIES:Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000023874@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -3126,6 +3105,27 @@ DESCRIPTION:Animation\, Comédie · 1h22min\n\nDe Dimitri Planchon\, Jean-P
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041526.h
  tml
 CATEGORIES:Animation,Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000046527@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🎬 Boccia le Magnifique
+DESCRIPTION:Comédie · 1h26min\n\nDe Karen Di Porto\n\nRoma\, Cinecittà\,
+  1964. Fellini\, Antonioni et Visconti tournent leurs chefs-d’œuvre. T
+ anio Boccia\, lui\, fait des miracles. Il se lance dans un pari insensé 
+ dans les mythiques studios de Cinecittà : tourner quatre films en même 
+ temps.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10
+ 00046527.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046527.h
+ tml
+CATEGORIES:Comédie
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3516,9 +3516,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000039576@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261204T055802Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
@@ -3526,7 +3526,7 @@ SUMMARY:🎬 De l'autre côté du monde
 DESCRIPTION:Animation · 1h38min\n\nDe Yûsuke Hirota\n\nLorsque Lubicchi t
  ombe malencontreusement dans une fontaine\, il est loin d’imaginer le g
  rand voyage qui l’attend. À son réveil\, le jeune ramoneur dérive su
- r un radeau de fortune aux côtés de Fluffy\, un chat au caractère bien
+ r un radeau de fortune aux côtés de Touffu\, un chat au caractère bien
   trempé. Leur traversée les mène jusqu’à un étrange…\n\nAlloCin
  é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.html\n\n
  Sortie officielle au cinéma en France.
@@ -3576,6 +3576,27 @@ DESCRIPTION:Action\, Policier\, Thriller\n\nDe Frédéric Tellier\n\nParis\
  l\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=146592.html
 CATEGORIES:Action,Policier,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-709@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🎬 La Légende du grand judo
+DESCRIPTION:Action\, Aventure\, Drame · 1h31min\n\nDe Akira Kurosawa\n\nEn
+  1882\, Sanshiro Sugata débarque dans un port japonais pour apprendre le
+  jiu-jitsu auprès du maître Momma. Mais c'est finalement le judo\, par 
+ l'intermédiaire d'un autre grand maître\, qu'il choisira. Entre les deu
+ x écoles\, l'affrontement sera sévère.\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=709.html\n\nSortie officielle au cinéma
+  en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=709.html
+CATEGORIES:Action,Aventure,Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4152,6 +4173,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000047942@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Dans les pas des animateurs
+DESCRIPTION:Documentaire · 1h44min\n\nDe Alexandre Poncet\, Gilles Penso\n
+ \nGilles Penso et Alexandre Poncet dévoilent dans ce documentaire les co
+ ulisses de l'animation à travers plus de cinquante entretiens exclusifs.
+  En immersion totale dans les studios\, ils capturent la richesse et la d
+ iversité d'un art en perpétuelle évolution\, croisant les…\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html\n\
+ nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.h
+ tml
+CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000044052@realalion.github.io
 DTSTAMP:20261129T071536Z
 CREATED:20261119T071407Z
@@ -4283,20 +4326,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000031017@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261204T055802Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Maudits Français
-DESCRIPTION:Comédie\n\nDe Emile Gaudreault\n\nQuand deux familles que tout
-  oppose se retrouvent autour d’un mariage\, les étincelles ne tardent 
- pas à jaillir. D’un côté\, une famille française\, aristocratique\,
-  râleuse et conservatrice. De l’autre\, une famille québécoise\, aux
-  allures bienveillantes\, optimistes et un brin…\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000031017.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Comédie · 1h45min\n\nDe Emile Gaudreault\n\nQuand deux famill
+ es que tout oppose se retrouvent autour d’un mariage\, les étincelles 
+ ne tardent pas à jaillir. D’un côté\, une famille française\, arist
+ ocratique\, râleuse et conservatrice. De l’autre\, une famille québé
+ coise\, aux allures bienveillantes\, optimistes et un brin…\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031017.html\n\n
+ Sortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031017.h
  tml
 CATEGORIES:Comédie
@@ -4405,14 +4448,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037484@realalion.github.io
-DTSTAMP:20261203T050255Z
+DTSTAMP:20261204T055802Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261203T050255Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Elsinore
-DESCRIPTION:Biopic\, Drame · 1h51min\n\nDe Simon Stone\n\nLa vie de l’ac
+DESCRIPTION:Biopic\, Drame · 1h52min\n\nDe Simon Stone\n\nLa vie de l’ac
  teur écossais Ian Charleson (1949-1990)\, révélé par son interprétat
  ion d’Eric Liddell dans Les Chariots de feu.\n\nAlloCiné : https://www
  .allocine.fr/film/fichefilm_gen_cfilm=1000037484.html\n\nSortie officiell
@@ -4615,6 +4658,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-6211@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎬 Tilaï
+DESCRIPTION:Drame\n\nDe Idrissa Ouedraogo\n\nQuand Saga rentre au village a
+ près une longue absence\, il découvre que son père a épousé Nogma\, 
+ sa fiancée. Selon les coutumes\, cette union n’a rien d’anormal. Sag
+ a aurait dû l’accepter et il n’y aurait pas eu de drame. Or il refus
+ e cette situation\, car son amour pour Nogma…\n\nAlloCiné : https://ww
+ w.allocine.fr/film/fichefilm_gen_cfilm=6211.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-123695@realalion.github.io
 DTSTAMP:20261203T050255Z
 CREATED:20261126T151820Z
@@ -4632,6 +4696,27 @@ DESCRIPTION:Animation\, Famille · 42min\n\nDe Fyodor Khitruk\n\nWinnie l
  ma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=123695.html
 CATEGORIES:Animation,Famille
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-3082@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎬 Yam Daabo\, le choix
+DESCRIPTION:Comédie dramatique\n\nDe Idrissa Ouedraogo\n\nUne famille d'un
+  village mossi\, quelque part aux confins du Sahel\, choisit de partir ve
+ rs l'interieur du pays\, plus riche\, plutot que d'attendre avec soumissi
+ on l'aide internationale. "Je deplore que l'image du tiers monde et de l'
+ Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné : https://
+ www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie officielle a
+ u cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html
+CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4703,18 +4788,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013602@realalion.github.io
-DTSTAMP:20261203T050255Z
+DTSTAMP:20261204T055802Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261203T050255Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Criature
-DESCRIPTION:Drame · 1h41min\n\nDe Cécile Allegra\n\nUn travailleur social
-  se consacre à la réinsertion d’enfants qui ont abandonné l’école
-  dans les rues de Naples grâce aux arts du cirque.\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.html\n\nSortie offi
- cielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Cécile Allegra\n\nUn travailleur social se consacr
+ e à la réinsertion d’enfants qui ont abandonné l’école dans les r
+ ues de Naples grâce aux arts du cirque.\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000013602.html\n\nSortie officielle au c
+ inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.h
  tml
 CATEGORIES:Drame
@@ -4953,20 +5038,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000045552@realalion.github.io
-DTSTAMP:20261203T050255Z
+DTSTAMP:20261204T055802Z
 CREATED:20261203T050255Z
-LAST-MODIFIED:20261203T050255Z
+LAST-MODIFIED:20261204T055802Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 14 juillet
-DESCRIPTION:Drame\n\nDe Nicolas Boukhrief\n\nAlice Becker est la maire dév
- ouée d'une petite ville de l'Est. Elle a été agressée le soir de la f
- ête nationale. Et le pitch d’interroger : "Qui a commis cet acte crimi
- nel ?". Au cours des trois jours précédents\, elle n'économise pourtan
- t pas son énergie pour régler les mille…\n\nAlloCiné : https://www.a
- llocine.fr/film/fichefilm_gen_cfilm=1000045552.html\n\nSortie officielle 
- au cinéma en France.
+DESCRIPTION:Drame\n\nDe Nicolas Boukhrief\n\nLe soir du 14 juillet\, Alice 
+ Becker\, maire dévouée d’une petite ville de l’Est de la France\, e
+ st victime d’une agression.Durant les trois jours qui précèdent le dr
+ ame\, Alice se consacre sans relâche à ses administrés\, alors qu’el
+ le est elle-même confrontée à un dilemme intime…\n\nAlloCiné : http
+ s://www.allocine.fr/film/fichefilm_gen_cfilm=1000045552.html\n\nSortie of
+ ficielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045552.h
  tml
 CATEGORIES:Drame
@@ -5163,6 +5248,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-44130@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 Lunettes rouges
+DESCRIPTION:Divers\n\nDe Mamoru Oshii\n\nFin du 20e siècle. La Police Mét
+ ropolitaine perd le contrôle de la ville : le crime augmente et les cito
+ yens ne sont plus en sécurité. La solution : la mise en place de l'Unit
+ é Spéciale d'Investigation Armée Anti-Criminalité. Composée d'hommes
+  et de femmes extrêmement…\n\nAlloCiné : https://www.allocine.fr/film
+ /fichefilm_gen_cfilm=44130.html\n\nSortie officielle au cinéma en France
+ .
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=44130.html
+CATEGORIES:Divers
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000054824@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -5200,6 +5306,25 @@ DESCRIPTION:Fantastique\, Policier\n\nDe Jérémy Laval\n\nRendu sourd par
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053446.h
  tml
 CATEGORIES:Fantastique,Policier
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000048981@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 Nulle part où poser mes yeux
+DESCRIPTION:Drame\n\nDe Hong Sang-soo\n\nSang-hee rend visite à sa mère a
+ vec son jeune frère\, installé sur l'île de Jeju avec son beau-père.\
+ n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100004898
+ 1.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048981.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5321,6 +5446,28 @@ DESCRIPTION:Documentaire\n\nDe Eric Baudelaire\n\nÀ Paris\, des élèves d
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.h
  tml
 CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000028340@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:🎬 Disaster
+DESCRIPTION:Drame\, Policier\n\nDe Yutaro Seki\, Hirase Kentaro\n\nAu Japon
+ \, des morts inexpliquées frappent des personnes sans lien apparent. Cha
+ rgée de l’enquête\, l’inspectrice Domoto assemble peu à peu les pi
+ èces d’un puzzle qui semble mener à un tueur en série aux multiples 
+ visages. Mais comment traquer un homme dont l’identité ne cesse…\n\n
+ AlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.h
+ tml\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.h
+ tml
+CATEGORIES:Drame,Policier
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6137,6 +6284,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000047137@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🎬 Les SEGPA 3
+DESCRIPTION:Comédie\n\nDe Hakim Bougheraba\n\nAprès avoir pris des chemin
+ s totalement différents\, les anciens SEGPA de Marseille ont grandi...en
+ fin presque. Ichem\, devenu professeur remplaçant\, est muté dans un co
+ llège du Nord de la France que tout le monde semble avoir abandonné. Lo
+ in de sa femme enceinte\, il découvre…\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000047137.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047137.h
+ tml
+CATEGORIES:Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-305524@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261105T061113Z
@@ -6392,6 +6561,27 @@ DESCRIPTION:Animation\n\nDe Cherifa Bakhti\n\nDudley\, une grenouille adole
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044866.h
  tml
 CATEGORIES:Animation
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-2767@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 Désir Meurtrier
+DESCRIPTION:Drame\n\nDe Shôhei Imamura\n\nAprès avoir accompagné son mar
+ i à la gare\, Sadako est suivie jusque chez elle par un jeune homme\, Hi
+ raoka. Celui-ci force la porte de sa maison et la viole. Quelques jours p
+ lus tard\, Hiraoka\, revient et lui explique que malade du cœur\, il ne 
+ lui reste que peu de temps à…\n\nAlloCiné : https://www.allocine.fr/f
+ ilm/fichefilm_gen_cfilm=2767.html\n\nSortie officielle au cinéma en Fran
+ ce.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=2767.html
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6672,6 +6862,65 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-183189@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 The Catch
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUn jeune homme veut gagner l’est
+ ime du père de sa copine\, un pêcheur solitaire. Celui-ci l’initie au
+ x secrets de la pêche au thon\, affrontant l’âpreté de la mer et les
+  risques du métier.\n\nAlloCiné : https://www.allocine.fr/film/fichefil
+ m_gen_cfilm=183189.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-216679@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 Tokyo Heaven
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUne jeune mannequin adulée meurt 
+ dans un accident de la route. L’occasion lui est donnée de retourner s
+ ur terre\, où elle se rapproche du publiciste qui œuvre à maquiller sa
+  mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=21
+ 6679.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-216899@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 Wait and see
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nEn rentrant chez lui\, un père de
+  famille reçoit la visite de son propre père\, qu’il croyait mort. Il
+  accueille ce dernier dans sa maison\, où sa femme\, son fils et sa bell
+ e-mère vivent ensemble. Le vieil homme\, excentrique et alcoolique\, pre
+ nd ses aises et devient vite…\n\nAlloCiné : https://www.allocine.fr/fi
+ lm/fichefilm_gen_cfilm=216899.html\n\nSortie officielle au cinéma en Fra
+ nce.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000034931@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6689,6 +6938,23 @@ DESCRIPTION:Drame\n\nDe Florin Serban\n\nMarius est médecin-chef dans l'h
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034931.h
  tml
 CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-194030@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🎬 Jaguar
+DESCRIPTION:Divers\n\nDe Lino Brocka\n\nAlloCiné : https://www.allocine.fr
+ /film/fichefilm_gen_cfilm=194030.html\n\nSortie officielle au cinéma en 
+ France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=194030.html
+CATEGORIES:Divers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6763,6 +7029,28 @@ DESCRIPTION:Action\, Animation\, Fantastique\n\nDe Justin Thompson\, Bob Pe
  m=299163.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=299163.html
 CATEGORIES:Action,Animation,Fantastique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000046021@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🎬 Tinimbang
+DESCRIPTION:Drame\n\nDe Lino Brocka\n\nKuala a perdu la raison\, après avo
+ ir été contrainte à avorter par son amant\, un homme marié nommé Ces
+ ar. Depuis\, elle erre sans but à travers le village\, subissant les moq
+ ueries de ses habitants. Junior\, contrairement à son père\, le fameux 
+ Cesar\, qui n’a jamais cessé de…\n\nAlloCiné : https://www.allocine
+ .fr/film/fichefilm_gen_cfilm=1000046021.html\n\nSortie officielle au cin
+ éma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046021.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7054,27 +7342,6 @@ DESCRIPTION:Epouvante-horreur\, Science Fiction\n\nDe John Krasinski\n\nTro
  inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=300948.html
 CATEGORIES:Epouvante-horreur,Science Fiction
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-303625@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270804
-DTEND;VALUE=DATE:20270805
-SUMMARY:🎬 Anatole Latuile
-DESCRIPTION:Comédie\, Famille\n\nDe François Descraques\n\nAnatole Latuil
- e\, le roi des bêtises et star incontestée des cours de récréation ar
- rive pour la première fois au cinéma ! Anatole Latuile est un jeune gar
- çon débordant d’imagination qui enchaine les bêtises\, pour le plus 
- grand bonheur de ses copains. Son quotidien se retrouve…\n\nAlloCiné :
-  https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html\n\nSortie o
- fficielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html
-CATEGORIES:Comédie,Famille
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7410,6 +7677,23 @@ DESCRIPTION:Aventure\, Comédie\, Famille\n\nDe Christophe Barratier\n\n194
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044740.h
  tml
 CATEGORIES:Aventure,Comédie,Famille
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000056319@realalion.github.io
+DTSTAMP:20261204T055802Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261204T055802Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:🎬 Nico Bravo
+DESCRIPTION:Divers\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_ge
+ n_cfilm=1000056319.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056319.h
+ tml
+CATEGORIES:Divers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

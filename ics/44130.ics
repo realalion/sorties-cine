@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-44130-2027-03-17@realalion.github.io
+DTSTAMP:20261204T055802Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 Lunettes rouges — sortie ciné
+DESCRIPTION:Divers\n\nFin du 20e siècle. La Police Métropolitaine perd le
+  contrôle de la ville : le crime augmente et les citoyens ne sont plus e
+ n sécurité. La solution : la mise en place de l'Unité Spéciale d'Inve
+ stigation Armée Anti-Criminalité. Composée d'hommes et de femmes extr
+ êmement…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=44130.htm
+ l
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=44130.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

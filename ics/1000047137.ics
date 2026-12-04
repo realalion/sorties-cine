@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000047137-2027-04-14@realalion.github.io
+DTSTAMP:20261204T055802Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🎬 Les SEGPA 3 — sortie ciné
+DESCRIPTION:Comédie\n\nAprès avoir pris des chemins totalement différent
+ s\, les anciens SEGPA de Marseille ont grandi...enfin presque. Ichem\, de
+ venu professeur remplaçant\, est muté dans un collège du Nord de la Fr
+ ance que tout le monde semble avoir abandonné. Loin de sa femme enceinte
+ \, il découvre…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=10
+ 00047137.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047137.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
