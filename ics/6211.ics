@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-6211-2027-03-03@realalion.github.io
-DTSTAMP:20261204T055802Z
+DTSTAMP:20261205T071635Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Tilaï — sortie ciné
-DESCRIPTION:Drame\n\nQuand Saga rentre au village après une longue absence
- \, il découvre que son père a épousé Nogma\, sa fiancée. Selon les c
- outumes\, cette union n’a rien d’anormal. Saga aurait dû l’accepte
- r et il n’y aurait pas eu de drame. Or il refuse cette situation\, car 
- son amour pour Nogma…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfi
- lm=6211.html
+DESCRIPTION:Drame · 1h23min\n\nQuand Saga rentre au village après une lon
+ gue absence\, il découvre que son père a épousé Nogma\, sa fiancée. 
+ Selon les coutumes\, cette union n’a rien d’anormal. Saga aurait dû 
+ l’accepter et il n’y aurait pas eu de drame. Or il refuse cette situa
+ tion\, car son amour pour Nogma…\n\nhttps://www.allocine.fr/film/fichef
+ ilm_gen_cfilm=6211.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

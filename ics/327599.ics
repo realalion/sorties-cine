@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-327599-2027-05-19@realalion.github.io
+DTSTAMP:20261205T071635Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🎬 Histoires de Breizh — sortie ciné
+DESCRIPTION:Comédie\, Historique\n\nAu XIXème siècle en Bretagne\, les o
+ ppositions sont vives entre les conservateurs et les républicains. Les a
+ ntagonismes se manifestent de façon violente\, lors de l’ouverture des
+  écoles de la république laïque. Corentin\, un farouche républicain p
+ rend fait et cause pour sa…\n\nhttps://www.allocine.fr/film/fichefilm_g
+ en_cfilm=327599.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=327599.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

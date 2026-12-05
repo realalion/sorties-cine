@@ -820,19 +820,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-204864@realalion.github.io
-DTSTAMP:20261021T054336Z
+DTSTAMP:20261205T071635Z
 CREATED:20261008T064216Z
-LAST-MODIFIED:20261021T054336Z
+LAST-MODIFIED:20261205T071635Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🎬 Le Chat chapeauté
-DESCRIPTION:Animation\, Aventure\, Comédie · 1h54min\n\nDe Alessandro Car
- loni\, Erica Rivinoja\n\nLe Chat se voit confier sa mission la plus diffi
- cile jusqu'à présent... aider deux frères et sœurs qui ont du mal à 
- s'installer dans une nouvelle ville.\n\nAlloCiné : https://www.allocine.
- fr/film/fichefilm_gen_cfilm=204864.html\n\nSortie officielle au cinéma e
- n France.
+DESCRIPTION:Animation\, Aventure\, Comédie · 1h47min\n\nDe Alessandro Car
+ loni\, Erica Rivinoja\n\nLe Chat Chapeauté s’embarque pour sa mission 
+ la plus délicate de sa carrière : redonner le sourire à Gabby et Sebas
+ tian\, tous deux frère et sœur\, qui ont beaucoup de mal à s’adapter
+  à leur nouvelle vie depuis qu’ils ont déménagé.\n\nAlloCiné : htt
+ ps://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html
 CATEGORIES:Animation,Aventure,Comédie
 TRANSP:TRANSPARENT
@@ -1258,19 +1259,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-274111@realalion.github.io
-DTSTAMP:20261022T054313Z
+DTSTAMP:20261205T071635Z
 CREATED:20261022T054313Z
-LAST-MODIFIED:20261022T054313Z
+LAST-MODIFIED:20261205T071635Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 Jumanji : Bienvenue dans notre monde
-DESCRIPTION:Action\, Aventure\, Comédie\n\nDe Jake Kasdan\n\nNos héros pe
- nsaient avoir définitivement laissés derrière eux les jungles imprévi
- sibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de
-  sa console pour envahir le monde réel\, semant le chaos sur son passage
- .\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=274111.
- html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Action\, Aventure\, Comédie · 2h00min\n\nDe Jake Kasdan\n\nNo
+ s héros pensaient avoir définitivement laissés derrière eux les jungl
+ es imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit d
+ ésormais de sa console pour envahir le monde réel\, semant le chaos sur
+  son passage.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_c
+ film=274111.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=274111.html
 CATEGORIES:Action,Aventure,Comédie
 TRANSP:TRANSPARENT
@@ -1920,14 +1921,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000018715@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261205T071635Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261201T235345Z
+LAST-MODIFIED:20261205T071635Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 Werwulf : La Bête Maudite
-DESCRIPTION:Epouvante-horreur\, Historique · 2h00min\n\nDe Robert Eggers\n
+DESCRIPTION:Epouvante-horreur\, Historique · 2h01min\n\nDe Robert Eggers\n
  \nLe film raconte l’histoire terrifiante d’un homme tourmenté qui lu
  tte contre une malédiction se manifestant à chaque pleine lune. Tout co
  mmence dans la campagne anglaise\, en 1305\, alors qu’un prédateur que
@@ -2024,9 +2025,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-315018@realalion.github.io
-DTSTAMP:20261112T072128Z
+DTSTAMP:20261205T071635Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
+LAST-MODIFIED:20261205T071635Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -2035,9 +2036,9 @@ DESCRIPTION:Drame · 1h49min\n\nDe Aurélien Peilloux\n\nAgathe\, 23 ans\,
  chimiste brillante et passionnée\, rejoint un prestigieux laboratoire pa
  risien pour sa thèse. Son rêve de devenir une grande chercheuse est en 
  passe de devenir réalité mais elle va devoir composer avec une directri
- ce de thèse toxique et des collègues hostiles.…\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=315018.html\n\nSortie officiel
- le au cinéma en France.
+ ce de thèse autoritaire et des collègues…\n\nAlloCiné : https://www.
+ allocine.fr/film/fichefilm_gen_cfilm=315018.html\n\nSortie officielle au 
+ cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=315018.html
 CATEGORIES:Drame
 TRANSP:TRANSPARENT
@@ -4025,20 +4026,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000004480@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261205T071635Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261205T071635Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 Le Clan des Fairbank
-DESCRIPTION:Thriller\n\nDe Guy Ritchie\n\nDévorés par l’avidité\, les 
- Fairbank et leur entourage se livrent une guerre de succession impitoyabl
- e.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100000
- 4480.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie\, Thriller\n\nDe Guy Ritchie\n\nDévorés par l’avid
+ ité\, les Fairbank et leur entourage se livrent une guerre de succession
+  impitoyable.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_c
+ film=1000004480.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004480.h
  tml
-CATEGORIES:Thriller
+CATEGORIES:Comédie,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4659,20 +4660,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-6211@realalion.github.io
-DTSTAMP:20261204T055802Z
+DTSTAMP:20261205T071635Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
+LAST-MODIFIED:20261205T071635Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Tilaï
-DESCRIPTION:Drame\n\nDe Idrissa Ouedraogo\n\nQuand Saga rentre au village a
- près une longue absence\, il découvre que son père a épousé Nogma\, 
- sa fiancée. Selon les coutumes\, cette union n’a rien d’anormal. Sag
- a aurait dû l’accepter et il n’y aurait pas eu de drame. Or il refus
- e cette situation\, car son amour pour Nogma…\n\nAlloCiné : https://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=6211.html\n\nSortie officielle au 
- cinéma en France.
+DESCRIPTION:Drame · 1h23min\n\nDe Idrissa Ouedraogo\n\nQuand Saga rentre a
+ u village après une longue absence\, il découvre que son père a épous
+ é Nogma\, sa fiancée. Selon les coutumes\, cette union n’a rien d’a
+ normal. Saga aurait dû l’accepter et il n’y aurait pas eu de drame. 
+ Or il refuse cette situation\, car son amour pour Nogma…\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html\n\nSortie off
+ icielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html
 CATEGORIES:Drame
 TRANSP:TRANSPARENT
@@ -5094,6 +5095,25 @@ DESCRIPTION:Documentaire\n\nDe Roland Nurier\n\nFilm-hommage à Mohammad Ba
  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052461.html\n\nSor
  tie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052461.h
+ tml
+CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000056548@realalion.github.io
+DTSTAMP:20261205T071635Z
+CREATED:20261205T071635Z
+LAST-MODIFIED:20261205T071635Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 Démocratie maintenant !
+DESCRIPTION:Documentaire\n\nDe Paloma Moritz\, Cyril Dion\n\nReprenons le p
+ ouvoir\, réinventons nos démocraties !\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000056548.html\n\nSortie officielle au c
+ inéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056548.h
  tml
 CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
@@ -6689,6 +6709,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-327599@realalion.github.io
+DTSTAMP:20261205T071635Z
+CREATED:20261205T071635Z
+LAST-MODIFIED:20261205T071635Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🎬 Histoires de Breizh
+DESCRIPTION:Comédie\, Historique\n\nDe François Le Roux (II)\n\nAu XIXèm
+ e siècle en Bretagne\, les oppositions sont vives entre les conservateur
+ s et les républicains. Les antagonismes se manifestent de façon violent
+ e\, lors de l’ouverture des écoles de la république laïque. Corentin
+ \, un farouche républicain prend fait et cause pour sa…\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=327599.html\n\nSortie o
+ fficielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=327599.html
+CATEGORIES:Comédie,Historique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-317063@realalion.github.io
 DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
@@ -7324,6 +7365,27 @@ DESCRIPTION:Aventure\, Comédie\n\nDe Jared Hess\n\nSuite de Minecraft Movi
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033017.h
  tml
 CATEGORIES:Aventure,Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-303625@realalion.github.io
+DTSTAMP:20261205T071635Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261205T071635Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:🎬 Anatole Latuile
+DESCRIPTION:Comédie\, Famille\n\nDe François Descraques\n\nAnatole Latuil
+ e\, le roi des bêtises et star incontestée des cours de récréation ar
+ rive pour la première fois au cinéma ! Anatole Latuile est un jeune gar
+ çon débordant d’imagination qui enchaine les bêtises\, pour le plus 
+ grand bonheur de ses copains. Son quotidien se retrouve…\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html\n\nSortie o
+ fficielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html
+CATEGORIES:Comédie,Famille
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

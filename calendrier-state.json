@@ -188,12 +188,13 @@
   },
   "1000004480": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261205T071635Z",
    "sequence": 0,
    "fields": {
     "title": "Le Clan des Fairbank",
     "releaseDate": "2027-02-17",
     "genres": [
+     "Comédie",
      "Thriller"
     ],
     "duration": null,
@@ -1590,7 +1591,7 @@
   },
   "1000018715": {
    "created": "20261105T061113Z",
-   "modified": "20261201T235345Z",
+   "modified": "20261205T071635Z",
    "sequence": 0,
    "fields": {
     "title": "Werwulf : La Bête Maudite",
@@ -1599,7 +1600,7 @@
      "Epouvante-horreur",
      "Historique"
     ],
-    "duration": "2h00min",
+    "duration": "2h01min",
     "directors": [
      "Robert Eggers"
     ],
@@ -8153,6 +8154,27 @@
    },
    "inFeed": true
   },
+  "1000056548": {
+   "created": "20261205T071635Z",
+   "modified": "20261205T071635Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Démocratie maintenant !",
+    "releaseDate": "2027-03-17",
+    "genres": [
+     "Documentaire"
+    ],
+    "duration": null,
+    "directors": [
+     "Paloma Moritz",
+     "Cyril Dion"
+    ],
+    "cast": [],
+    "synopsis": "Reprenons le pouvoir, réinventons nos démocraties !",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056548.html"
+   },
+   "inFeed": true
+  },
   "112405": {
    "created": "20261124T155356Z",
    "modified": "20261124T155356Z",
@@ -8388,7 +8410,7 @@
   },
   "204864": {
    "created": "20261008T064216Z",
-   "modified": "20261021T054336Z",
+   "modified": "20261205T071635Z",
    "sequence": 0,
    "fields": {
     "title": "Le Chat chapeauté",
@@ -8398,13 +8420,13 @@
      "Aventure",
      "Comédie"
     ],
-    "duration": "1h54min",
+    "duration": "1h47min",
     "directors": [
      "Alessandro Carloni",
      "Erica Rivinoja"
     ],
     "cast": [],
-    "synopsis": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.",
+    "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html"
    },
    "inFeed": true
@@ -8859,7 +8881,7 @@
   },
   "274111": {
    "created": "20261022T054313Z",
-   "modified": "20261022T054313Z",
+   "modified": "20261205T071635Z",
    "sequence": 0,
    "fields": {
     "title": "Jumanji : Bienvenue dans notre monde",
@@ -8869,7 +8891,7 @@
      "Aventure",
      "Comédie"
     ],
-    "duration": null,
+    "duration": "2h00min",
     "directors": [
      "Jake Kasdan"
     ],
@@ -9418,11 +9440,11 @@
   },
   "303625": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261205T071635Z",
+   "sequence": 1,
    "fields": {
     "title": "Anatole Latuile",
-    "releaseDate": "2027-08-04",
+    "releaseDate": "2027-07-28",
     "genres": [
      "Comédie",
      "Famille"
@@ -9435,8 +9457,7 @@
     "synopsis": "Anatole Latuile, le roi des bêtises et star incontestée des cours de récréation arrive pour la première fois au cinéma ! Anatole Latuile est un jeune garçon débordant d’imagination qui enchaine les bêtises, pour le plus grand bonheur de ses copains. Son quotidien se retrouve…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-04"
+   "inFeed": true
   },
   "303907": {
    "created": "20261123T161812Z",
@@ -10019,7 +10040,7 @@
   },
   "315018": {
    "created": "20261112T072128Z",
-   "modified": "20261112T072128Z",
+   "modified": "20261205T071635Z",
    "sequence": 0,
    "fields": {
     "title": "Chercheurs",
@@ -10032,7 +10053,7 @@
      "Aurélien Peilloux"
     ],
     "cast": [],
-    "synopsis": "Agathe, 23 ans, chimiste brillante et passionnée, rejoint un prestigieux laboratoire parisien pour sa thèse. Son rêve de devenir une grande chercheuse est en passe de devenir réalité mais elle va devoir composer avec une directrice de thèse toxique et des collègues hostiles.…",
+    "synopsis": "Agathe, 23 ans, chimiste brillante et passionnée, rejoint un prestigieux laboratoire parisien pour sa thèse. Son rêve de devenir une grande chercheuse est en passe de devenir réalité mais elle va devoir composer avec une directrice de thèse autoritaire et des collègues…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=315018.html"
    },
    "inFeed": true
@@ -10952,6 +10973,27 @@
    },
    "inFeed": true
   },
+  "327599": {
+   "created": "20261205T071635Z",
+   "modified": "20261205T071635Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Histoires de Breizh",
+    "releaseDate": "2027-05-19",
+    "genres": [
+     "Comédie",
+     "Historique"
+    ],
+    "duration": null,
+    "directors": [
+     "François Le Roux (II)"
+    ],
+    "cast": [],
+    "synopsis": "Au XIXème siècle en Bretagne, les oppositions sont vives entre les conservateurs et les républicains. Les antagonismes se manifestent de façon violente, lors de l’ouverture des écoles de la république laïque. Corentin, un farouche républicain prend fait et cause pour sa…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=327599.html"
+   },
+   "inFeed": true
+  },
   "327810": {
    "created": "20261112T072128Z",
    "modified": "20261112T072128Z",
@@ -11223,7 +11265,7 @@
   },
   "6211": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261205T071635Z",
    "sequence": 0,
    "fields": {
     "title": "Tilaï",
@@ -11231,7 +11273,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h23min",
     "directors": [
      "Idrissa Ouedraogo"
     ],
