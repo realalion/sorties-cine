@@ -4643,7 +4643,7 @@
   },
   "1000035548": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261205T142337Z",
    "sequence": 0,
    "fields": {
     "title": "Badinter",
@@ -4656,7 +4656,7 @@
      "Pierre Godeau"
     ],
     "cast": [],
-    "synopsis": "En 1972, la vie de Robert Badinter bascule lorsqu’il accepte de défendre un homme condamné à mort pour un meurtre qu’il n’a pas commis. Malgré une plaidoirie implacable, son client est guillotiné.",
+    "synopsis": "En 1972, Robert Badinter voit sa vie basculer lorsqu'il accepte de défendre un homme qui risque la guillotine pour un meurtre qu'il n'a pas commis. Il entame un combat historique qui fera de lui l'homme qui abolira la peine de mort en France.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035548.html"
    },
    "inFeed": true
@@ -6806,7 +6806,7 @@
   },
   "1000047942": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261205T142337Z",
    "sequence": 0,
    "fields": {
     "title": "Dans les pas des animateurs",
@@ -6814,7 +6814,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "1h44min",
+    "duration": null,
     "directors": [
      "Alexandre Poncet",
      "Gilles Penso"

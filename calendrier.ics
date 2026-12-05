@@ -4175,20 +4175,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000047942@realalion.github.io
-DTSTAMP:20261204T055802Z
+DTSTAMP:20261205T142337Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
+LAST-MODIFIED:20261205T142337Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Dans les pas des animateurs
-DESCRIPTION:Documentaire · 1h44min\n\nDe Alexandre Poncet\, Gilles Penso\n
- \nGilles Penso et Alexandre Poncet dévoilent dans ce documentaire les co
- ulisses de l'animation à travers plus de cinquante entretiens exclusifs.
-  En immersion totale dans les studios\, ils capturent la richesse et la d
- iversité d'un art en perpétuelle évolution\, croisant les…\n\nAlloCi
- né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html\n\
- nSortie officielle au cinéma en France.
+DESCRIPTION:Documentaire\n\nDe Alexandre Poncet\, Gilles Penso\n\nGilles Pe
+ nso et Alexandre Poncet dévoilent dans ce documentaire les coulisses de 
+ l'animation à travers plus de cinquante entretiens exclusifs. En immersi
+ on totale dans les studios\, ils capturent la richesse et la diversité d
+ 'un art en perpétuelle évolution\, croisant les…\n\nAlloCiné : https
+ ://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html\n\nSortie off
+ icielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.h
  tml
 CATEGORIES:Documentaire
@@ -4411,19 +4411,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000035548@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261205T142337Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261205T142337Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Badinter
-DESCRIPTION:Drame\n\nDe Pierre Godeau\n\nEn 1972\, la vie de Robert Badinte
- r bascule lorsqu’il accepte de défendre un homme condamné à mort pou
- r un meurtre qu’il n’a pas commis. Malgré une plaidoirie implacable\
- , son client est guillotiné.\n\nAlloCiné : https://www.allocine.fr/film
- /fichefilm_gen_cfilm=1000035548.html\n\nSortie officielle au cinéma en F
- rance.
+DESCRIPTION:Drame\n\nDe Pierre Godeau\n\nEn 1972\, Robert Badinter voit sa 
+ vie basculer lorsqu'il accepte de défendre un homme qui risque la guillo
+ tine pour un meurtre qu'il n'a pas commis. Il entame un combat historique
+  qui fera de lui l'homme qui abolira la peine de mort en France.\n\nAlloC
+ iné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035548.html\n
+ \nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035548.h
  tml
 CATEGORIES:Drame

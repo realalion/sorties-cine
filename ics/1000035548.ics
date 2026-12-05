@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000035548-2027-03-03@realalion.github.io
-DTSTAMP:20261205T071635Z
+DTSTAMP:20261205T142337Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Badinter — sortie ciné
-DESCRIPTION:Drame\n\nEn 1972\, la vie de Robert Badinter bascule lorsqu’i
- l accepte de défendre un homme condamné à mort pour un meurtre qu’il
-  n’a pas commis. Malgré une plaidoirie implacable\, son client est gui
- llotiné.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000035548.
- html
+DESCRIPTION:Drame\n\nEn 1972\, Robert Badinter voit sa vie basculer lorsqu'
+ il accepte de défendre un homme qui risque la guillotine pour un meurtre
+  qu'il n'a pas commis. Il entame un combat historique qui fera de lui l'h
+ omme qui abolira la peine de mort en France.\n\nhttps://www.allocine.fr/f
+ ilm/fichefilm_gen_cfilm=1000035548.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035548.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
