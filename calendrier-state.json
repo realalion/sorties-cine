@@ -3242,6 +3242,26 @@
    },
    "inFeed": true
   },
+  "1000027476": {
+   "created": "20261206T142641Z",
+   "modified": "20261206T142641Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Montjoie",
+    "releaseDate": "2027-06-23",
+    "genres": [
+     "Epouvante-horreur"
+    ],
+    "duration": null,
+    "directors": [
+     "Noé Debré"
+    ],
+    "cast": [],
+    "synopsis": "Hicham, comédien en galère, accepte un job improbable : incarner le sultan vaincu par Charles Martel lors de la bataille de Poitiers en 732 dans le nouveau parc à thème immersif de Montjoie.Son charismatique fondateur entraîne sa légion de bénévoles sous emprise vers une…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027476.html"
+   },
+   "inFeed": true
+  },
   "1000027620": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",

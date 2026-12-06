@@ -7139,6 +7139,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000027476@realalion.github.io
+DTSTAMP:20261206T142641Z
+CREATED:20261206T142641Z
+LAST-MODIFIED:20261206T142641Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:🎬 Montjoie
+DESCRIPTION:Epouvante-horreur\n\nDe Noé Debré\n\nHicham\, comédien en ga
+ lère\, accepte un job improbable : incarner le sultan vaincu par Charles
+  Martel lors de la bataille de Poitiers en 732 dans le nouveau parc à th
+ ème immersif de Montjoie.Son charismatique fondateur entraîne sa légio
+ n de bénévoles sous emprise vers une…\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000027476.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027476.h
+ tml
+CATEGORIES:Epouvante-horreur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-304749@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
