@@ -4175,20 +4175,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000047942@realalion.github.io
-DTSTAMP:20261205T142337Z
+DTSTAMP:20261206T071750Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261205T142337Z
+LAST-MODIFIED:20261206T071750Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎬 Dans les pas des animateurs
-DESCRIPTION:Documentaire\n\nDe Alexandre Poncet\, Gilles Penso\n\nGilles Pe
- nso et Alexandre Poncet dévoilent dans ce documentaire les coulisses de 
- l'animation à travers plus de cinquante entretiens exclusifs. En immersi
- on totale dans les studios\, ils capturent la richesse et la diversité d
- 'un art en perpétuelle évolution\, croisant les…\n\nAlloCiné : https
- ://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html\n\nSortie off
- icielle au cinéma en France.
+DESCRIPTION:Documentaire · 1h44min\n\nDe Alexandre Poncet\, Gilles Penso\n
+ \nGilles Penso et Alexandre Poncet dévoilent dans ce documentaire les co
+ ulisses de l'animation à travers plus de cinquante entretiens exclusifs.
+  En immersion totale dans les studios\, ils capturent la richesse et la d
+ iversité d'un art en perpétuelle évolution\, croisant les…\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.h
  tml
 CATEGORIES:Documentaire
@@ -6388,6 +6388,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000049614@realalion.github.io
+DTSTAMP:20261206T071750Z
+CREATED:20261206T071750Z
+LAST-MODIFIED:20261206T071750Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🎬 Un rayon de lumière
+DESCRIPTION:Drame\n\nDe Ali Asgari\n\nUn médecin\, arrêté pour avoir soi
+ gné clandestinement des manifestants\, décide de mettre fin à ses jour
+ s. Il consacre sa dernière journée à ses proches — jusqu’à ce que
+  ses certitudes vacillent.\n\nAlloCiné : https://www.allocine.fr/film/fi
+ chefilm_gen_cfilm=1000049614.html\n\nSortie officielle au cinéma en Fran
+ ce.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049614.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-308363@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7230,6 +7251,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000042796@realalion.github.io
+DTSTAMP:20261206T071750Z
+CREATED:20261206T071750Z
+LAST-MODIFIED:20261206T071750Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:🎬 Puma
+DESCRIPTION:Drame\, Thriller\n\nDe Marcela Said\n\nAu cœur de la Patagonie
+ \, Ema\, Borja et Alex\, des amis de toujours\, partent en expédition su
+ r les traces d’un puma. Plongés dans une nature hostile\, la traque r
+ éveille tensions et blessures du passé\, menaçant leur survie.\n\nAllo
+ Ciné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042796.html\
+ n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042796.h
+ tml
+CATEGORIES:Drame,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000004736@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7695,28 +7737,6 @@ DESCRIPTION:Action\, Aventure\n\nDe Matt Bettinelli-Olpin\, Tyler Gillett\n
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034767.h
  tml
 CATEGORIES:Action,Aventure
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000013823@realalion.github.io
-DTSTAMP:20261203T050255Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261203T050255Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271013
-DTEND;VALUE=DATE:20271014
-SUMMARY:🎬 Le Diable noir
-DESCRIPTION:Action\, Aventure\, Historique\n\nDe Ladj Ly\n\nNé esclave\, r
- ien ne prédestinait Thomas Alexandre Dumas à entrer dans l’Histoire. 
- Pourtant\, il deviendra l’un des plus grands généraux de la Révoluti
- on française. Héros de guerre au destin exceptionnel\, il marquera son 
- époque avant de sombrer dans l’oubli. Son histoire…\n\nAlloCiné : h
- ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.html\n\nSortie
-  officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.h
- tml
-CATEGORIES:Action,Aventure,Historique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

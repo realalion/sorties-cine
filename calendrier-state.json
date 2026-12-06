@@ -899,7 +899,8 @@
     "synopsis": "Né esclave, rien ne prédestinait Thomas Alexandre Dumas à entrer dans l’Histoire. Pourtant, il deviendra l’un des plus grands généraux de la Révolution française. Héros de guerre au destin exceptionnel, il marquera son époque avant de sombrer dans l’oubli. Son histoire…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-06"
   },
   "1000014166": {
    "created": "20261008T064216Z",
@@ -5827,6 +5828,27 @@
    },
    "inFeed": true
   },
+  "1000042796": {
+   "created": "20261206T071750Z",
+   "modified": "20261206T071750Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Puma",
+    "releaseDate": "2027-07-07",
+    "genres": [
+     "Drame",
+     "Thriller"
+    ],
+    "duration": null,
+    "directors": [
+     "Marcela Said"
+    ],
+    "cast": [],
+    "synopsis": "Au cœur de la Patagonie, Ema, Borja et Alex, des amis de toujours, partent en expédition sur les traces d’un puma. Plongés dans une nature hostile, la traque réveille tensions et blessures du passé, menaçant leur survie.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042796.html"
+   },
+   "inFeed": true
+  },
   "1000043220": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",
@@ -6806,7 +6828,7 @@
   },
   "1000047942": {
    "created": "20261204T055802Z",
-   "modified": "20261205T142337Z",
+   "modified": "20261206T071750Z",
    "sequence": 0,
    "fields": {
     "title": "Dans les pas des animateurs",
@@ -6814,7 +6836,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h44min",
     "directors": [
      "Alexandre Poncet",
      "Gilles Penso"
@@ -7117,6 +7139,26 @@
    },
    "inFeed": false,
    "removedOn": "2026-11-19"
+  },
+  "1000049614": {
+   "created": "20261206T071750Z",
+   "modified": "20261206T071750Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Un rayon de lumière",
+    "releaseDate": "2027-04-14",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Ali Asgari"
+    ],
+    "cast": [],
+    "synopsis": "Un médecin, arrêté pour avoir soigné clandestinement des manifestants, décide de mettre fin à ses jours. Il consacre sa dernière journée à ses proches — jusqu’à ce que ses certitudes vacillent.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049614.html"
+   },
+   "inFeed": true
   },
   "1000049635": {
    "created": "20261123T161812Z",
