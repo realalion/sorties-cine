@@ -9655,7 +9655,7 @@
   },
   "3082": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261207T072150Z",
    "sequence": 0,
    "fields": {
     "title": "Yam Daabo, le choix",
@@ -9663,7 +9663,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h20min",
     "directors": [
      "Idrissa Ouedraogo"
     ],

@@ -4702,20 +4702,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-3082@realalion.github.io
-DTSTAMP:20261204T055802Z
+DTSTAMP:20261207T072150Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
+LAST-MODIFIED:20261207T072150Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Yam Daabo\, le choix
-DESCRIPTION:Comédie dramatique\n\nDe Idrissa Ouedraogo\n\nUne famille d'un
-  village mossi\, quelque part aux confins du Sahel\, choisit de partir ve
- rs l'interieur du pays\, plus riche\, plutot que d'attendre avec soumissi
- on l'aide internationale. "Je deplore que l'image du tiers monde et de l'
- Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie officielle a
- u cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h20min\n\nDe Idrissa Ouedraogo\n\nUne f
+ amille d'un village mossi\, quelque part aux confins du Sahel\, choisit d
+ e partir vers l'interieur du pays\, plus riche\, plutot que d'attendre av
+ ec soumission l'aide internationale. "Je deplore que l'image du tiers mon
+ de et de l'Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie o
+ fficielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html
 CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
