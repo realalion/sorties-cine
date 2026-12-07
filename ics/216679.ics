@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-216679-2027-06-09@realalion.github.io
-DTSTAMP:20261207T072150Z
+DTSTAMP:20261207T170032Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:🎬 Tokyo Heaven — sortie ciné
-DESCRIPTION:Drame\n\nUne jeune mannequin adulée meurt dans un accident de 
- la route. L’occasion lui est donnée de retourner sur terre\, où elle 
- se rapproche du publiciste qui œuvre à maquiller sa mort.\n\nhttps://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=216679.html
+DESCRIPTION:Drame · 1h49min\n\nUne jeune mannequin adulée meurt dans un a
+ ccident de la route. L’occasion lui est donnée de retourner sur terre\
+ , où elle se rapproche du publiciste qui œuvre à maquiller sa mort.\n\
+ nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

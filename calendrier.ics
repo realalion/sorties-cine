@@ -1259,14 +1259,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-274111@realalion.github.io
-DTSTAMP:20261205T071635Z
+DTSTAMP:20261207T170032Z
 CREATED:20261022T054313Z
-LAST-MODIFIED:20261205T071635Z
+LAST-MODIFIED:20261207T170032Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 Jumanji : Bienvenue dans notre monde
-DESCRIPTION:Action\, Aventure\, Comédie · 2h00min\n\nDe Jake Kasdan\n\nNo
+DESCRIPTION:Action\, Aventure\, Comédie · 2h01min\n\nDe Jake Kasdan\n\nNo
  s héros pensaient avoir définitivement laissés derrière eux les jungl
  es imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit d
  ésormais de sa console pour envahir le monde réel\, semant le chaos sur
@@ -4681,20 +4681,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-123695@realalion.github.io
-DTSTAMP:20261203T050255Z
+DTSTAMP:20261207T170032Z
 CREATED:20261126T151820Z
-LAST-MODIFIED:20261203T050255Z
+LAST-MODIFIED:20261207T170032Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Winnie et ses amis
-DESCRIPTION:Animation\, Famille · 42min\n\nDe Fyodor Khitruk\n\nWinnie l
- ’Ourson aime les petits plaisirs de la vie\, le miel et chanter à tue-
- tête ! Et souvent\, il a faim. Et même très très faim. A la recherche
-  de miel\, il décide de voler jusqu’à un nid\, en s’accrochant à u
- n ballon prêté par son ami Porcinet...\n\nAlloCiné : https://www.alloc
- ine.fr/film/fichefilm_gen_cfilm=123695.html\n\nSortie officielle au ciné
- ma en France.
+DESCRIPTION:Animation\, Famille\n\nDe Fyodor Khitruk\n\nWinnie l’Ourson a
+ ime les petits plaisirs de la vie\, le miel et chanter à tue-tête ! Et 
+ souvent\, il a faim. Et même très très faim. A la recherche de miel\, 
+ il décide de voler jusqu’à un nid\, en s’accrochant à un ballon pr
+ êté par son ami Porcinet...\n\nAlloCiné : https://www.allocine.fr/film
+ /fichefilm_gen_cfilm=123695.html\n\nSortie officielle au cinéma en Franc
+ e.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=123695.html
 CATEGORIES:Animation,Famille
 TRANSP:TRANSPARENT
@@ -4702,20 +4702,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-3082@realalion.github.io
-DTSTAMP:20261207T072150Z
+DTSTAMP:20261207T170032Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261207T072150Z
+LAST-MODIFIED:20261207T170032Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Yam Daabo\, le choix
-DESCRIPTION:Comédie dramatique · 1h20min\n\nDe Idrissa Ouedraogo\n\nUne f
- amille d'un village mossi\, quelque part aux confins du Sahel\, choisit d
- e partir vers l'interieur du pays\, plus riche\, plutot que d'attendre av
- ec soumission l'aide internationale. "Je deplore que l'image du tiers mon
- de et de l'Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie o
- fficielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\n\nDe Idrissa Ouedraogo\n\nUne famille d'un
+  village mossi\, quelque part aux confins du Sahel\, choisit de partir ve
+ rs l'interieur du pays\, plus riche\, plutot que d'attendre avec soumissi
+ on l'aide internationale. "Je deplore que l'image du tiers monde et de l'
+ Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné : https://
+ www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie officielle a
+ u cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html
 CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
@@ -5290,18 +5290,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000054824@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261207T170032Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261207T170032Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Marianne
-DESCRIPTION:Comédie dramatique\n\nDe Bruno François-Boucher\n\nDans la Fr
- ance rurale du XIX ème siècle\, une jeune femme devient le centre d’u
- n jeu de passions\, de jalousies et de désirs inavoués.\n\nAlloCiné : 
- https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.html\n\nSorti
- e officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h25min\n\nDe Bruno François-Boucher\n\
+ nDans la France rurale du XIX ème siècle\, une jeune femme devient le c
+ entre d’un jeu de passions\, de jalousies et de désirs inavoués.\n\nA
+ lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.ht
+ ml\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.h
  tml
 CATEGORIES:Comédie dramatique
@@ -6944,18 +6944,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-216679@realalion.github.io
-DTSTAMP:20261204T055802Z
+DTSTAMP:20261207T170032Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
+LAST-MODIFIED:20261207T170032Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:🎬 Tokyo Heaven
-DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUne jeune mannequin adulée meurt 
- dans un accident de la route. L’occasion lui est donnée de retourner s
- ur terre\, où elle se rapproche du publiciste qui œuvre à maquiller sa
-  mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=21
- 6679.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame · 1h49min\n\nDe Shinji Sōmai\n\nUne jeune mannequin adu
+ lée meurt dans un accident de la route. L’occasion lui est donnée de 
+ retourner sur terre\, où elle se rapproche du publiciste qui œuvre à m
+ aquiller sa mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_g
+ en_cfilm=216679.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
 CATEGORIES:Drame
 TRANSP:TRANSPARENT

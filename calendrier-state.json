@@ -7952,7 +7952,7 @@
   },
   "1000054824": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261207T170032Z",
    "sequence": 0,
    "fields": {
     "title": "Marianne",
@@ -7960,7 +7960,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h25min",
     "directors": [
      "Bruno François-Boucher"
     ],
@@ -8302,7 +8302,7 @@
   },
   "123695": {
    "created": "20261126T151820Z",
-   "modified": "20261203T050255Z",
+   "modified": "20261207T170032Z",
    "sequence": 0,
    "fields": {
     "title": "Winnie et ses amis",
@@ -8311,7 +8311,7 @@
      "Animation",
      "Famille"
     ],
-    "duration": "42min",
+    "duration": null,
     "directors": [
      "Fyodor Khitruk"
     ],
@@ -8536,7 +8536,7 @@
   },
   "216679": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261207T170032Z",
    "sequence": 0,
    "fields": {
     "title": "Tokyo Heaven",
@@ -8544,7 +8544,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h49min",
     "directors": [
      "Shinji Sōmai"
     ],
@@ -8943,7 +8943,7 @@
   },
   "274111": {
    "created": "20261022T054313Z",
-   "modified": "20261205T071635Z",
+   "modified": "20261207T170032Z",
    "sequence": 0,
    "fields": {
     "title": "Jumanji : Bienvenue dans notre monde",
@@ -8953,7 +8953,7 @@
      "Aventure",
      "Comédie"
     ],
-    "duration": "2h00min",
+    "duration": "2h01min",
     "directors": [
      "Jake Kasdan"
     ],
@@ -9655,7 +9655,7 @@
   },
   "3082": {
    "created": "20261204T055802Z",
-   "modified": "20261207T072150Z",
+   "modified": "20261207T170032Z",
    "sequence": 0,
    "fields": {
     "title": "Yam Daabo, le choix",
@@ -9663,7 +9663,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": "1h20min",
+    "duration": null,
     "directors": [
      "Idrissa Ouedraogo"
     ],
