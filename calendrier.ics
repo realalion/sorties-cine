@@ -4681,20 +4681,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-123695@realalion.github.io
-DTSTAMP:20261207T170032Z
+DTSTAMP:20261208T072352Z
 CREATED:20261126T151820Z
-LAST-MODIFIED:20261207T170032Z
+LAST-MODIFIED:20261208T072352Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Winnie et ses amis
-DESCRIPTION:Animation\, Famille\n\nDe Fyodor Khitruk\n\nWinnie l’Ourson a
- ime les petits plaisirs de la vie\, le miel et chanter à tue-tête ! Et 
- souvent\, il a faim. Et même très très faim. A la recherche de miel\, 
- il décide de voler jusqu’à un nid\, en s’accrochant à un ballon pr
- êté par son ami Porcinet...\n\nAlloCiné : https://www.allocine.fr/film
- /fichefilm_gen_cfilm=123695.html\n\nSortie officielle au cinéma en Franc
- e.
+DESCRIPTION:Animation\, Famille · 42min\n\nDe Fyodor Khitruk\n\nWinnie l
+ ’Ourson aime les petits plaisirs de la vie\, le miel et chanter à tue-
+ tête ! Et souvent\, il a faim. Et même très très faim. A la recherche
+  de miel\, il décide de voler jusqu’à un nid\, en s’accrochant à u
+ n ballon prêté par son ami Porcinet...\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=123695.html\n\nSortie officielle au ciné
+ ma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=123695.html
 CATEGORIES:Animation,Famille
 TRANSP:TRANSPARENT
@@ -5290,18 +5290,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000054824@realalion.github.io
-DTSTAMP:20261207T170032Z
+DTSTAMP:20261208T072352Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261207T170032Z
+LAST-MODIFIED:20261208T072352Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Marianne
-DESCRIPTION:Comédie dramatique · 1h25min\n\nDe Bruno François-Boucher\n\
- nDans la France rurale du XIX ème siècle\, une jeune femme devient le c
- entre d’un jeu de passions\, de jalousies et de désirs inavoués.\n\nA
- lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.ht
- ml\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\n\nDe Bruno François-Boucher\n\nDans la Fr
+ ance rurale du XIX ème siècle\, une jeune femme devient le centre d’u
+ n jeu de passions\, de jalousies et de désirs inavoués.\n\nAlloCiné : 
+ https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.html\n\nSorti
+ e officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.h
  tml
 CATEGORIES:Comédie dramatique
@@ -5800,6 +5800,28 @@ DESCRIPTION:Drame\, Epouvante-horreur\, Thriller\n\nDe Paolo Strippoli\n\nD
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027643.h
  tml
 CATEGORIES:Drame,Epouvante-horreur,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000056604@realalion.github.io
+DTSTAMP:20261208T072352Z
+CREATED:20261208T072352Z
+LAST-MODIFIED:20261208T072352Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 Les Fourmis
+DESCRIPTION:Drame\n\nDe Yassine Fennane\n\nÀ Tanger\, Félicité\, une jeu
+ ne Camerounaise\, a vu son amie Sandrine mourir à la frontière de Melil
+ la. Elle renonce à l'Europe pour lui offrir une sépulture chrétienne d
+ igne. Le jour de Noël\, son destin croise celui de Hamid\, un employé q
+ ue son patron vient de démasquer\, et…\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000056604.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6944,18 +6966,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-216679@realalion.github.io
-DTSTAMP:20261207T170032Z
+DTSTAMP:20261208T072352Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261207T170032Z
+LAST-MODIFIED:20261208T072352Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:🎬 Tokyo Heaven
-DESCRIPTION:Drame · 1h49min\n\nDe Shinji Sōmai\n\nUne jeune mannequin adu
- lée meurt dans un accident de la route. L’occasion lui est donnée de 
- retourner sur terre\, où elle se rapproche du publiciste qui œuvre à m
- aquiller sa mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_g
- en_cfilm=216679.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUne jeune mannequin adulée meurt 
+ dans un accident de la route. L’occasion lui est donnée de retourner s
+ ur terre\, où elle se rapproche du publiciste qui œuvre à maquiller sa
+  mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=21
+ 6679.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
 CATEGORIES:Drame
 TRANSP:TRANSPARENT

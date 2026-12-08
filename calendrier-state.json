@@ -7952,7 +7952,7 @@
   },
   "1000054824": {
    "created": "20261123T161812Z",
-   "modified": "20261207T170032Z",
+   "modified": "20261208T072352Z",
    "sequence": 0,
    "fields": {
     "title": "Marianne",
@@ -7960,7 +7960,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": "1h25min",
+    "duration": null,
     "directors": [
      "Bruno François-Boucher"
     ],
@@ -8237,6 +8237,26 @@
    },
    "inFeed": true
   },
+  "1000056604": {
+   "created": "20261208T072352Z",
+   "modified": "20261208T072352Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Les Fourmis",
+    "releaseDate": "2027-03-31",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Yassine Fennane"
+    ],
+    "cast": [],
+    "synopsis": "À Tanger, Félicité, une jeune Camerounaise, a vu son amie Sandrine mourir à la frontière de Melilla. Elle renonce à l'Europe pour lui offrir une sépulture chrétienne digne. Le jour de Noël, son destin croise celui de Hamid, un employé que son patron vient de démasquer, et…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.html"
+   },
+   "inFeed": true
+  },
   "112405": {
    "created": "20261124T155356Z",
    "modified": "20261124T155356Z",
@@ -8302,7 +8322,7 @@
   },
   "123695": {
    "created": "20261126T151820Z",
-   "modified": "20261207T170032Z",
+   "modified": "20261208T072352Z",
    "sequence": 0,
    "fields": {
     "title": "Winnie et ses amis",
@@ -8311,7 +8331,7 @@
      "Animation",
      "Famille"
     ],
-    "duration": null,
+    "duration": "42min",
     "directors": [
      "Fyodor Khitruk"
     ],
@@ -8536,7 +8556,7 @@
   },
   "216679": {
    "created": "20261204T055802Z",
-   "modified": "20261207T170032Z",
+   "modified": "20261208T072352Z",
    "sequence": 0,
    "fields": {
     "title": "Tokyo Heaven",
@@ -8544,7 +8564,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h49min",
+    "duration": null,
     "directors": [
      "Shinji Sōmai"
     ],

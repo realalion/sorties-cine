@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000056604-2027-03-31@realalion.github.io
+DTSTAMP:20261208T072352Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 Les Fourmis — sortie ciné
+DESCRIPTION:Drame\n\nÀ Tanger\, Félicité\, une jeune Camerounaise\, a vu
+  son amie Sandrine mourir à la frontière de Melilla. Elle renonce à l'
+ Europe pour lui offrir une sépulture chrétienne digne. Le jour de Noël
+ \, son destin croise celui de Hamid\, un employé que son patron vient de
+  démasquer\, et…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1
+ 000056604.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
