@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000023874-2027-01-27@realalion.github.io
-DTSTAMP:20261208T072352Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
+UID:sortie-cine-1000023874-2027-02-17@realalion.github.io
+DTSTAMP:20261208T164353Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 Bunker — sortie ciné
 DESCRIPTION:Drame\, Thriller · 2h06min\n\nUn architecte de renom se voit p
  roposer de concevoir\, dans le plus grand secret\, un bunker de survie po

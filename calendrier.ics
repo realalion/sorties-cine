@@ -1836,21 +1836,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000022734@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261208T164353Z
 CREATED:20261028T055256Z
-LAST-MODIFIED:20261201T235345Z
+LAST-MODIFIED:20261208T164353Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 Mouse
-DESCRIPTION:Comédie\, Drame · 2h00min\n\nDe Alex Thompson\, Kelly O'Sulli
- van\n\nDeux meilleures amies Minnie et Callie voient leur relation être 
- bouleversée à la veille de leur dernière année d'études.\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html\n\n
- Sortie officielle au cinéma en France.
+DESCRIPTION:Drame · 2h00min\n\nDe Alex Thompson\, Kelly O'Sullivan\n\nDeux
+  meilleures amies Minnie et Callie voient leur relation être bouleversé
+ e à la veille de leur dernière année d'études.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.h
  tml
-CATEGORIES:Comédie,Drame
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1938,28 +1938,6 @@ DESCRIPTION:Epouvante-horreur\, Historique · 2h01min\n\nDe Robert Eggers\n
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018715.h
  tml
 CATEGORIES:Epouvante-horreur,Historique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000049862@realalion.github.io
-DTSTAMP:20261112T072128Z
-CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🎬 Abracadabra
-DESCRIPTION:Drame · 1h40min\n\nDe Mathieu Cesar\n\nUlysse élève son fils
-  Max dans le hangar d’une base aérienne désaffectée\, à coups de br
- icolage et de promesses. Mais Max a quinze ans\, il en a assez des plans 
- qui tombent à l’eau et décide en secret d’aller vivre chez sa mère
- . Pour le retenir\, Ulysse tente un dernier coup :…\n\nAlloCiné : http
- s://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.html\n\nSortie of
- ficielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2723,28 +2701,6 @@ DESCRIPTION:Biopic\, Comédie dramatique · 2h20min\n\nDe Luca Guadagnino\n
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025577.h
  tml
 CATEGORIES:Biopic,Comédie dramatique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000023874@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:🎬 Bunker
-DESCRIPTION:Drame\, Thriller · 2h06min\n\nDe Florian Zeller\n\nUn architec
- te de renom se voit proposer de concevoir\, dans le plus grand secret\, u
- n bunker de survie pour un milliardaire convaincu que la fin du monde est
-  proche. Tandis qu’il se laisse séduire par ce projet moralement ambig
- u\, son épouse commence à remettre en question leur…\n\nAlloCiné : h
- ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000023874.html\n\nSortie
-  officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023874.h
- tml
-CATEGORIES:Drame,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3516,28 +3472,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000039576@realalion.github.io
-DTSTAMP:20261204T055802Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261204T055802Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:🎬 De l'autre côté du monde
-DESCRIPTION:Animation · 1h38min\n\nDe Yûsuke Hirota\n\nLorsque Lubicchi t
- ombe malencontreusement dans une fontaine\, il est loin d’imaginer le g
- rand voyage qui l’attend. À son réveil\, le jeune ramoneur dérive su
- r un radeau de fortune aux côtés de Touffu\, un chat au caractère bien
-  trempé. Leur traversée les mène jusqu’à un étrange…\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.html\n\n
- Sortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.h
- tml
-CATEGORIES:Animation
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000022203@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -3900,6 +3834,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000023874@realalion.github.io
+DTSTAMP:20261208T164353Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261208T164353Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🎬 Bunker
+DESCRIPTION:Drame\, Thriller · 2h06min\n\nDe Florian Zeller\n\nUn architec
+ te de renom se voit proposer de concevoir\, dans le plus grand secret\, u
+ n bunker de survie pour un milliardaire convaincu que la fin du monde est
+  proche. Tandis qu’il se laisse séduire par ce projet moralement ambig
+ u\, son épouse commence à remettre en question leur…\n\nAlloCiné : h
+ ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000023874.html\n\nSortie
+  officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023874.h
+ tml
+CATEGORIES:Drame,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000034569@realalion.github.io
 DTSTAMP:20261201T235345Z
 CREATED:20261112T072128Z
@@ -4087,19 +4043,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000026607@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261208T164353Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261208T164353Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 Mystik
 DESCRIPTION:Comédie\, Romance\n\nDe Azedine Kasri\, Raphaël Quenard\n\nLi
  onel est policier municipal à Casseneuil\, petit village du Lot-et-Garon
- ne.Moqué par les siens\, il rêve d’être aimé pour ce qu’il est.Lo
- rsque son amour d'enfance Angèle\, devenue star d’une émission de té
- lévision qu’elle anime avec son chat Mystik\, revient pour une soirée
-  en…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10
+ ne. Moqué par les siens\, il rêve d’être aimé pour ce qu’il est. 
+ Lorsque son amour d'enfance Angèle\, devenue star d’une émission de t
+ élévision qu’elle anime avec son chat Mystik\, revient pour une soir
+ ée…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10
  00026607.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026607.h
  tml
@@ -4572,23 +4528,23 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000053284@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261208T164353Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261208T164353Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Le Vote
-DESCRIPTION:Comédie\n\nDe Marine Arlen\, Reynold de Guenyveau\n\nÀ quelqu
- es jours de la présidentielle\, Alex retrouve sa bande d’amis pour un 
- week-end à la campagne. Lorsque chacun révèle son intention de vote\, 
- il est le seul à garder le silence. Entre spéculations\, débats houleu
- x et vieilles rancœurs\, le séjour tourne à l’inquisition et…\n\nA
- lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053284.ht
- ml\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\n\nDe Marine Arlen\, Reynold de Guenyveau\n
+ \nÀ quelques jours de la présidentielle\, Alex retrouve sa bande d’am
+ is pour un week-end à la campagne. Lorsque chacun révèle son intention
+  de vote\, il est le seul à garder le silence. Entre spéculations\, dé
+ bats houleux et vieilles rancœurs\, le séjour tourne à l’inquisition
+  et…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10
+ 00053284.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053284.h
  tml
-CATEGORIES:Comédie
+CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4702,20 +4658,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-3082@realalion.github.io
-DTSTAMP:20261207T170032Z
+DTSTAMP:20261208T164353Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261207T170032Z
+LAST-MODIFIED:20261208T164353Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Yam Daabo\, le choix
-DESCRIPTION:Comédie dramatique\n\nDe Idrissa Ouedraogo\n\nUne famille d'un
-  village mossi\, quelque part aux confins du Sahel\, choisit de partir ve
- rs l'interieur du pays\, plus riche\, plutot que d'attendre avec soumissi
- on l'aide internationale. "Je deplore que l'image du tiers monde et de l'
- Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie officielle a
- u cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h20min\n\nDe Idrissa Ouedraogo\n\nUne f
+ amille d'un village mossi\, quelque part aux confins du Sahel\, choisit d
+ e partir vers l'interieur du pays\, plus riche\, plutot que d'attendre av
+ ec soumission l'aide internationale. "Je deplore que l'image du tiers mon
+ de et de l'Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie o
+ fficielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html
 CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
@@ -5804,28 +5760,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000056604@realalion.github.io
-DTSTAMP:20261208T072352Z
-CREATED:20261208T072352Z
-LAST-MODIFIED:20261208T072352Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:🎬 Les Fourmis
-DESCRIPTION:Drame\n\nDe Yassine Fennane\n\nÀ Tanger\, Félicité\, une jeu
- ne Camerounaise\, a vu son amie Sandrine mourir à la frontière de Melil
- la. Elle renonce à l'Europe pour lui offrir une sépulture chrétienne d
- igne. Le jour de Noël\, son destin croise celui de Hamid\, un employé q
- ue son patron vient de démasquer\, et…\n\nAlloCiné : https://www.allo
- cine.fr/film/fichefilm_gen_cfilm=1000056604.html\n\nSortie officielle au 
- cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000033759@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -5969,6 +5903,28 @@ DESCRIPTION:Action\, Comédie\n\nDe Bastien Daret\n\nTom est un menteur com
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034556.h
  tml
 CATEGORIES:Action,Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000039576@realalion.github.io
+DTSTAMP:20261208T164353Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261208T164353Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🎬 De l'autre côté du monde
+DESCRIPTION:Animation · 1h38min\n\nDe Yûsuke Hirota\n\nLorsque Lubicchi t
+ ombe malencontreusement dans une fontaine\, il est loin d’imaginer le g
+ rand voyage qui l’attend. À son réveil\, le jeune ramoneur dérive su
+ r un radeau de fortune aux côtés de Touffu\, un chat au caractère bien
+  trempé. Leur traversée les mène jusqu’à un étrange…\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.html\n\n
+ Sortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.h
+ tml
+CATEGORIES:Animation
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6549,6 +6505,28 @@ DESCRIPTION:Thriller\n\nDe Chloe Domont\n\nDeux femmes travaillent dans un
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020416.h
  tml
 CATEGORIES:Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000049862@realalion.github.io
+DTSTAMP:20261208T164353Z
+CREATED:20261112T072128Z
+LAST-MODIFIED:20261208T164353Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 Abracadabra
+DESCRIPTION:Drame · 1h40min\n\nDe Mathieu Cesar\n\nUlysse élève son fils
+  Max dans le hangar d’une base aérienne désaffectée\, à coups de br
+ icolage et de promesses. Mais Max a quinze ans\, il en a assez des plans 
+ qui tombent à l’eau et décide en secret d’aller vivre chez sa mère
+ . Pour le retenir\, Ulysse tente un dernier coup :…\n\nAlloCiné : http
+ s://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.html\n\nSortie of
+ ficielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

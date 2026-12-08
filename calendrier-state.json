@@ -2220,13 +2220,12 @@
   },
   "1000022734": {
    "created": "20261028T055256Z",
-   "modified": "20261201T235345Z",
+   "modified": "20261208T164353Z",
    "sequence": 1,
    "fields": {
     "title": "Mouse",
     "releaseDate": "2027-01-06",
     "genres": [
-     "Comédie",
      "Drame"
     ],
     "duration": "2h00min",
@@ -2551,11 +2550,11 @@
   },
   "1000023874": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261208T164353Z",
+   "sequence": 1,
    "fields": {
     "title": "Bunker",
-    "releaseDate": "2027-01-27",
+    "releaseDate": "2027-02-17",
     "genres": [
      "Drame",
      "Thriller"
@@ -2974,7 +2973,7 @@
   },
   "1000026607": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261208T164353Z",
    "sequence": 0,
    "fields": {
     "title": "Mystik",
@@ -2989,7 +2988,7 @@
      "Raphaël Quenard"
     ],
     "cast": [],
-    "synopsis": "Lionel est policier municipal à Casseneuil, petit village du Lot-et-Garonne.Moqué par les siens, il rêve d’être aimé pour ce qu’il est.Lorsque son amour d'enfance Angèle, devenue star d’une émission de télévision qu’elle anime avec son chat Mystik, revient pour une soirée en…",
+    "synopsis": "Lionel est policier municipal à Casseneuil, petit village du Lot-et-Garonne. Moqué par les siens, il rêve d’être aimé pour ce qu’il est. Lorsque son amour d'enfance Angèle, devenue star d’une émission de télévision qu’elle anime avec son chat Mystik, revient pour une soirée…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026607.html"
    },
    "inFeed": true
@@ -5445,11 +5444,11 @@
   },
   "1000039576": {
    "created": "20261123T161812Z",
-   "modified": "20261204T055802Z",
-   "sequence": 0,
+   "modified": "20261208T164353Z",
+   "sequence": 1,
    "fields": {
     "title": "De l'autre côté du monde",
-    "releaseDate": "2027-02-10",
+    "releaseDate": "2027-04-07",
     "genres": [
      "Animation"
     ],
@@ -7202,11 +7201,11 @@
   },
   "1000049862": {
    "created": "20261112T072128Z",
-   "modified": "20261112T072128Z",
-   "sequence": 0,
+   "modified": "20261208T164353Z",
+   "sequence": 1,
    "fields": {
     "title": "Abracadabra",
-    "releaseDate": "2027-01-13",
+    "releaseDate": "2027-04-28",
     "genres": [
      "Drame"
     ],
@@ -7723,13 +7722,13 @@
   },
   "1000053284": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261208T164353Z",
    "sequence": 0,
    "fields": {
     "title": "Le Vote",
     "releaseDate": "2027-03-03",
     "genres": [
-     "Comédie"
+     "Comédie dramatique"
     ],
     "duration": null,
     "directors": [
@@ -8255,7 +8254,8 @@
     "synopsis": "À Tanger, Félicité, une jeune Camerounaise, a vu son amie Sandrine mourir à la frontière de Melilla. Elle renonce à l'Europe pour lui offrir une sépulture chrétienne digne. Le jour de Noël, son destin croise celui de Hamid, un employé que son patron vient de démasquer, et…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-08"
   },
   "112405": {
    "created": "20261124T155356Z",
@@ -9675,7 +9675,7 @@
   },
   "3082": {
    "created": "20261204T055802Z",
-   "modified": "20261207T170032Z",
+   "modified": "20261208T164353Z",
    "sequence": 0,
    "fields": {
     "title": "Yam Daabo, le choix",
@@ -9683,7 +9683,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h20min",
     "directors": [
      "Idrissa Ouedraogo"
     ],
