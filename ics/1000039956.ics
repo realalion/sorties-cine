@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000039956-2027-04-07@realalion.github.io
-DTSTAMP:20261209T071657Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
+UID:sortie-cine-1000039956-2027-03-10@realalion.github.io
+DTSTAMP:20261209T185830Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Un homme à la mer — sortie ciné
 DESCRIPTION:Comédie\, Drame\n\nLa vie de Camilo\, maître-nageur cubain\, 
  prend un tournant inattendu lorsqu’il sauve de la noyade Abel\, un homm

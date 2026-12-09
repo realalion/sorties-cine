@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000031237-2027-02-24@realalion.github.io
+DTSTAMP:20261209T185830Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Bianco — sortie ciné
+DESCRIPTION:Biopic\, Drame\n\nLa tragique escalade du Mont Blanc entreprise
+  en 1961 par le légendaire alpiniste italien Walter Bonatti et ses coéq
+ uipiers : Pierre Mazeaud\, Roberto Gallieni\, Andrea Oggioni\, Pierre Koh
+ lmann\, Robert Guillaume et Antoine Vieille.\n\nhttps://www.allocine.fr/f
+ ilm/fichefilm_gen_cfilm=1000031237.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031237.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

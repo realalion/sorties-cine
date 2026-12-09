@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-3082-2027-03-03@realalion.github.io
-DTSTAMP:20261209T071657Z
+DTSTAMP:20261209T185830Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Yam Daabo\, le choix — sortie ciné
-DESCRIPTION:Comédie dramatique\n\nUne famille d'un village mossi\, quelque
-  part aux confins du Sahel\, choisit de partir vers l'interieur du pays\,
-  plus riche\, plutot que d'attendre avec soumission l'aide internationale
- . "Je deplore que l'image du tiers monde et de l'Afrique en particulier\,
-  vehiculee au cinema\,…\n\nhttps://www.allocine.fr/film/fichefilm_gen_c
- film=3082.html
+DESCRIPTION:Comédie dramatique · 1h20min\n\nUne famille d'un village moss
+ i\, quelque part aux confins du Sahel\, choisit de partir vers l'interieu
+ r du pays\, plus riche\, plutot que d'attendre avec soumission l'aide int
+ ernationale. "Je deplore que l'image du tiers monde et de l'Afrique en pa
+ rticulier\, vehiculee au cinema\,…\n\nhttps://www.allocine.fr/film/fich
+ efilm_gen_cfilm=3082.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

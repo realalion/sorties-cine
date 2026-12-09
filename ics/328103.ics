@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-328103-2027-09-15@realalion.github.io
+DTSTAMP:20261209T185830Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:🎬 Dentro — sortie ciné
+DESCRIPTION:Documentaire\n\nPrison de Volterra en Toscane. Des hommes conda
+ mnés à de lourdes peines découvrent un monde insoupçonné et dépasse
+ nt leur condition de détenus grâce à l’acharnement et à la passion 
+ d’un homme. Cet homme\, c’est Armando Punzo\, metteur en scène ayant
+  décidé de s’enfermer depuis…\n\nhttps://www.allocine.fr/film/fiche
+ film_gen_cfilm=328103.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=328103.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

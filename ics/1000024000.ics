@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000024000-2027-04-07@realalion.github.io
+DTSTAMP:20261209T185830Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🎬 La Violoniste — sortie ciné
+DESCRIPTION:Animation\, Historique\n\nDans le Singapour colonial des année
+ s 1930\, Fei et Kai\, un jeune orphelin prodige\, grandissent un violon 
+ à la main et partagent le même rêve : jouer ensemble sur les plus gran
+ des scènes du monde. Mais lorsque la guerre éclate en 1941\, leurs chem
+ ins se séparent.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=100
+ 0024000.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024000.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

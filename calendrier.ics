@@ -2812,28 +2812,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000034545@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:🎬 Le Teckel
-DESCRIPTION:Comédie\n\nDe Mathieu Sapin\n\nGuy Farkas\, alias Le Teckel\, 
- est une légende vivante des ventes pharmaceutiques : lunettes Aviator\, 
- gabardine impeccable\, il fait toujours mouche. Quand un scandale éclabo
- usse le prestigieux laboratoire Sopharma\, la direction envoie Marylou\, 
- jeune cadre ambitieuse\, pour…\n\nAlloCiné : https://www.allocine.fr/f
- ilm/fichefilm_gen_cfilm=1000034545.html\n\nSortie officielle au cinéma e
- n France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034545.h
- tml
-CATEGORIES:Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000023486@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -3689,27 +3667,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000055779@realalion.github.io
-DTSTAMP:20261128T071919Z
-CREATED:20261126T151820Z
-LAST-MODIFIED:20261128T071919Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:🎬 Rage
-DESCRIPTION:Documentaire · 1h37min\n\nDe Zak Kedzi\n\nDe la loi Sécurité
-  globale aux révoltes après la mort de Nahel\, Zak Kedzi et son équipe
-  filment sept ans de colère sociale en France. Un constat : la démocrat
- ie ne survivra qu’en étant réinventée par ses citoyens.\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055779.html\n\nSo
- rtie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055779.h
- tml
-CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000023777@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -4104,6 +4061,27 @@ DESCRIPTION:Drame · 1h29min\n\nDe Sho Miyake\n\nUn été\, Nagisa\, jeune
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027133.h
  tml
 CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000031237@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261209T185830Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Bianco
+DESCRIPTION:Biopic\, Drame\n\nDe Daniele Vicari\n\nLa tragique escalade du 
+ Mont Blanc entreprise en 1961 par le légendaire alpiniste italien Walter
+  Bonatti et ses coéquipiers : Pierre Mazeaud\, Roberto Gallieni\, Andrea
+  Oggioni\, Pierre Kohlmann\, Robert Guillaume et Antoine Vieille.\n\nAllo
+ Ciné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031237.html\
+ n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031237.h
+ tml
+CATEGORIES:Biopic,Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4616,20 +4594,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-6211@realalion.github.io
-DTSTAMP:20261209T071657Z
+DTSTAMP:20261209T185830Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261209T071657Z
+LAST-MODIFIED:20261209T185830Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Tilaï
-DESCRIPTION:Drame\n\nDe Idrissa Ouedraogo\n\nQuand Saga rentre au village a
- près une longue absence\, il découvre que son père a épousé Nogma\, 
- sa fiancée. Selon les coutumes\, cette union n’a rien d’anormal. Sag
- a aurait dû l’accepter et il n’y aurait pas eu de drame. Or il refus
- e cette situation\, car son amour pour Nogma…\n\nAlloCiné : https://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=6211.html\n\nSortie officielle au 
- cinéma en France.
+DESCRIPTION:Drame · 1h23min\n\nDe Idrissa Ouedraogo\n\nQuand Saga rentre a
+ u village après une longue absence\, il découvre que son père a épous
+ é Nogma\, sa fiancée. Selon les coutumes\, cette union n’a rien d’a
+ normal. Saga aurait dû l’accepter et il n’y aurait pas eu de drame. 
+ Or il refuse cette situation\, car son amour pour Nogma…\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html\n\nSortie off
+ icielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html
 CATEGORIES:Drame
 TRANSP:TRANSPARENT
@@ -4637,20 +4615,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-123695@realalion.github.io
-DTSTAMP:20261209T071657Z
+DTSTAMP:20261209T185830Z
 CREATED:20261126T151820Z
-LAST-MODIFIED:20261209T071657Z
+LAST-MODIFIED:20261209T185830Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Winnie et ses amis
-DESCRIPTION:Animation\, Famille\n\nDe Fyodor Khitruk\n\nWinnie l’Ourson a
- ime les petits plaisirs de la vie\, le miel et chanter à tue-tête ! Et 
- souvent\, il a faim. Et même très très faim. A la recherche de miel\, 
- il décide de voler jusqu’à un nid\, en s’accrochant à un ballon pr
- êté par son ami Porcinet...\n\nAlloCiné : https://www.allocine.fr/film
- /fichefilm_gen_cfilm=123695.html\n\nSortie officielle au cinéma en Franc
- e.
+DESCRIPTION:Animation\, Famille · 42min\n\nDe Fyodor Khitruk\n\nWinnie l
+ ’Ourson aime les petits plaisirs de la vie\, le miel et chanter à tue-
+ tête ! Et souvent\, il a faim. Et même très très faim. A la recherche
+  de miel\, il décide de voler jusqu’à un nid\, en s’accrochant à u
+ n ballon prêté par son ami Porcinet...\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=123695.html\n\nSortie officielle au ciné
+ ma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=123695.html
 CATEGORIES:Animation,Famille
 TRANSP:TRANSPARENT
@@ -4658,20 +4636,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-3082@realalion.github.io
-DTSTAMP:20261209T071657Z
+DTSTAMP:20261209T185830Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261209T071657Z
+LAST-MODIFIED:20261209T185830Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Yam Daabo\, le choix
-DESCRIPTION:Comédie dramatique\n\nDe Idrissa Ouedraogo\n\nUne famille d'un
-  village mossi\, quelque part aux confins du Sahel\, choisit de partir ve
- rs l'interieur du pays\, plus riche\, plutot que d'attendre avec soumissi
- on l'aide internationale. "Je deplore que l'image du tiers monde et de l'
- Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie officielle a
- u cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h20min\n\nDe Idrissa Ouedraogo\n\nUne f
+ amille d'un village mossi\, quelque part aux confins du Sahel\, choisit d
+ e partir vers l'interieur du pays\, plus riche\, plutot que d'attendre av
+ ec soumission l'aide internationale. "Je deplore que l'image du tiers mon
+ de et de l'Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie o
+ fficielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html
 CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
@@ -4866,6 +4844,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000010067@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261209T185830Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎬 MA - Une histoire Birmane
+DESCRIPTION:Drame\n\nDe The Maw Naing\n\nDurant la guerre civile au Myanmar
+ \, Mi-Thet\, une jeune femme birmane est employée dans une usine de vêt
+ ements à Yangon. Depuis deux mois\, les salaires n'ont pas été payés 
+ et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\, s'organise
+  pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https://www.alloci
+ ne.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie officielle au ci
+ néma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000036768@realalion.github.io
 DTSTAMP:20261124T155356Z
 CREATED:20261123T161812Z
@@ -4947,6 +4947,26 @@ DESCRIPTION:Drame\n\nDe Diego Luna\n\nLucila\, une jeune femme de 21 ans\,
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020045.h
  tml
 CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000039956@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎬 Un homme à la mer
+DESCRIPTION:Comédie\, Drame\n\nDe Gael García Bernal\n\nLa vie de Camilo\
+ , maître-nageur cubain\, prend un tournant inattendu lorsqu’il sauve d
+ e la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\nSortie offic
+ ielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.h
+ tml
+CATEGORIES:Comédie,Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5176,6 +5196,28 @@ DESCRIPTION:Drame\, Romance\n\nDe Élise Girard\n\nÀ l’approche de la qu
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022204.h
  tml
 CATEGORIES:Drame,Romance
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000034545@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎬 Le Teckel
+DESCRIPTION:Comédie\n\nDe Mathieu Sapin\n\nGuy Farkas\, alias Le Teckel\, 
+ est une légende vivante des ventes pharmaceutiques : lunettes Aviator\, 
+ gabardine impeccable\, il fait toujours mouche. Quand un scandale éclabo
+ usse le prestigieux laboratoire Sopharma\, la direction envoie Marylou\, 
+ jeune cadre ambitieuse\, pour…\n\nAlloCiné : https://www.allocine.fr/f
+ ilm/fichefilm_gen_cfilm=1000034545.html\n\nSortie officielle au cinéma e
+ n France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034545.h
+ tml
+CATEGORIES:Comédie
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5804,27 +5846,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-307020@realalion.github.io
-DTSTAMP:20261209T071657Z
-CREATED:20261209T071657Z
-LAST-MODIFIED:20261209T071657Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:🎬 L’Homme qui aurait pu changer le monde
-DESCRIPTION:Biopic\, Historique\n\nDe Anne Paulicevich\n\nInspiré de l’h
- istoire vraie de Ranuccio Bandinelli\, professeur d’archéologie et d
- ’histoire de l’art antifasciste qui voulait rester à l’écart de l
- a politique et qui s’est retrouvé nommé d’office pour devenir le gu
- ide officiel de la visite d’Hitler et Mussolini à Rome et à…\n\nAll
- oCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html\n\n
- Sortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html
-CATEGORIES:Biopic,Historique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000007308@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -5951,20 +5972,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000039576@realalion.github.io
-DTSTAMP:20261208T164353Z
+DTSTAMP:20261209T185830Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261208T164353Z
+LAST-MODIFIED:20261209T185830Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:🎬 De l'autre côté du monde
-DESCRIPTION:Animation · 1h38min\n\nDe Yûsuke Hirota\n\nLorsque Lubicchi t
- ombe malencontreusement dans une fontaine\, il est loin d’imaginer le g
- rand voyage qui l’attend. À son réveil\, le jeune ramoneur dérive su
- r un radeau de fortune aux côtés de Touffu\, un chat au caractère bien
-  trempé. Leur traversée les mène jusqu’à un étrange…\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.html\n\n
- Sortie officielle au cinéma en France.
+DESCRIPTION:Animation\n\nDe Yûsuke Hirota\n\nLorsque Lubicchi tombe malenc
+ ontreusement dans une fontaine\, il est loin d’imaginer le grand voyage
+  qui l’attend. À son réveil\, le jeune ramoneur dérive sur un radeau
+  de fortune aux côtés de Touffu\, un chat au caractère bien trempé. L
+ eur traversée les mène jusqu’à un étrange…\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039576.h
  tml
 CATEGORIES:Animation
@@ -6032,6 +6053,28 @@ DESCRIPTION:Comédie\n\nDe Clovis Cornillac\n\nCharles Perrault\, homme de
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000030646.h
  tml
 CATEGORIES:Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000024000@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261209T185830Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🎬 La Violoniste
+DESCRIPTION:Animation\, Historique\n\nDe Ervin Han\, Raul Garcia\n\nDans le
+  Singapour colonial des années 1930\, Fei et Kai\, un jeune orphelin pro
+ dige\, grandissent un violon à la main et partagent le même rêve : jou
+ er ensemble sur les plus grandes scènes du monde. Mais lorsque la guerre
+  éclate en 1941\, leurs chemins se séparent.\n\nAlloCiné : https://www
+ .allocine.fr/film/fichefilm_gen_cfilm=1000024000.html\n\nSortie officiell
+ e au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024000.h
+ tml
+CATEGORIES:Animation,Historique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6135,26 +6178,6 @@ DESCRIPTION:Drame\n\nDe Maja Ajmia Zellama\n\nBruxelles. Eya\, 12 ans\, fan
  elle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=318243.html
 CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000039956@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:🎬 Un homme à la mer
-DESCRIPTION:Comédie\, Drame\n\nDe Gael García Bernal\n\nLa vie de Camilo\
- , maître-nageur cubain\, prend un tournant inattendu lorsqu’il sauve d
- e la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\nSortie offic
- ielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.h
- tml
-CATEGORIES:Comédie,Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6490,28 +6513,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000032833@realalion.github.io
-DTSTAMP:20261209T071657Z
-CREATED:20261209T071657Z
-LAST-MODIFIED:20261209T071657Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:🎬 Hermanas
-DESCRIPTION:Drame\n\nDe Ione Hernández\n\nChelo souhaite divorcer de son m
- ari Javier et construire une nouvelle vie. De son côté\, sa sœur Marta
- \, journaliste\, tente de tout concilier\, tout en étant hantée par un 
- passé qu’elle porte en elle. Sans qu’elles ne le sachent encore\, ce
- t été\, une fête et une réunion de…\n\nAlloCiné : https://www.allo
- cine.fr/film/fichefilm_gen_cfilm=1000032833.html\n\nSortie officielle au 
- cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032833.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-327936@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6570,28 +6571,6 @@ DESCRIPTION:Thriller\n\nDe Chloe Domont\n\nDeux femmes travaillent dans un
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020416.h
  tml
 CATEGORIES:Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000049862@realalion.github.io
-DTSTAMP:20261208T164353Z
-CREATED:20261112T072128Z
-LAST-MODIFIED:20261208T164353Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270429
-SUMMARY:🎬 Abracadabra
-DESCRIPTION:Drame · 1h40min\n\nDe Mathieu Cesar\n\nUlysse élève son fils
-  Max dans le hangar d’une base aérienne désaffectée\, à coups de br
- icolage et de promesses. Mais Max a quinze ans\, il en a assez des plans 
- qui tombent à l’eau et décide en secret d’aller vivre chez sa mère
- . Pour le retenir\, Ulysse tente un dernier coup :…\n\nAlloCiné : http
- s://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.html\n\nSortie of
- ficielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6749,6 +6728,28 @@ DESCRIPTION:Drame\, Historique\n\nDe Mel Gibson\n\nLa suite de La Passion d
  cfilm=248126.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=248126.html
 CATEGORIES:Drame,Historique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000042278@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261209T185830Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 Le Cordon
+DESCRIPTION:Documentaire\n\nDe Nolwenn Hervé\n\nAu coeur d'un système de 
+ santé en ruine\, où la vie ne tient qu'à un fil et l'accès aux soins 
+ devient un luxe\, Carolina fait figure de guerrière de la maternité. Pu
+ isant sa force dans un passé tourmenté\, avec sa fondation\, elle maint
+ ient sans relâche le lien vital entre les…\n\nAlloCiné : https://www.
+ allocine.fr/film/fichefilm_gen_cfilm=1000042278.html\n\nSortie officielle
+  au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042278.h
+ tml
+CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6925,26 +6926,6 @@ DESCRIPTION:Aventure\, Fantastique\, Science Fiction\n\nDe Shawn Levy\n\nAl
  nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=310191.html
 CATEGORIES:Aventure,Fantastique,Science Fiction
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000037155@realalion.github.io
-DTSTAMP:20261209T071657Z
-CREATED:20261209T071657Z
-LAST-MODIFIED:20261209T071657Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270603
-SUMMARY:🎬 Retour à Buenos Aires
-DESCRIPTION:Drame\n\nDe Marco Bechis\n\nMariano Guerra est appelé à retou
- rner en Argentine pour témoigner contre les soldats qui l’avaient enle
- vé et torturé pendant la dictature militaire.\n\nAlloCiné : https://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=1000037155.html\n\nSortie officiel
- le au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037155.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7304,6 +7285,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-227363@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:🎬 Shrek 5
+DESCRIPTION:Animation\, Aventure\, Comédie\n\nDe Walt Dohrn\, Brad Ableson
+ \n\nLe retour du célèbre ogre vert.\n\nAlloCiné : https://www.allocine
+ .fr/film/fichefilm_gen_cfilm=227363.html\n\nSortie officielle au cinéma 
+ en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=227363.html
+CATEGORIES:Animation,Aventure,Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000041217@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7377,24 +7376,6 @@ DESCRIPTION:Drame\, Thriller\n\nDe Marcela Said\n\nAu cœur de la Patagonie
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042796.h
  tml
 CATEGORIES:Drame,Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-227363@realalion.github.io
-DTSTAMP:20261209T071657Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261209T071657Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270707
-DTEND;VALUE=DATE:20270708
-SUMMARY:🎬 Shrek 5
-DESCRIPTION:Animation\, Aventure\, Comédie\n\nDe Walt Dohrn\, Brad Ableson
- \n\nLe retour du célèbre ogre vert.\n\nAlloCiné : https://www.allocine
- .fr/film/fichefilm_gen_cfilm=227363.html\n\nSortie officielle au cinéma 
- en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=227363.html
-CATEGORIES:Animation,Aventure,Comédie
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7735,16 +7716,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-232136@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261209T185830Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261209T185830Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
-SUMMARY:🎬 The New Simpsons Movie
-DESCRIPTION:Animation\, Aventure\, Comédie\n\nLa suite du film Les Simpson
- .\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=232136.
- html\n\nSortie officielle au cinéma en France.
+SUMMARY:🎬 Les Simpson contre le futur : Le Film
+DESCRIPTION:Animation\, Aventure\, Comédie\n\nDe Mike B. Anderson\, Rob Ol
+ iver\n\nLa suite du film Les Simpson.\n\nAlloCiné : https://www.allocine
+ .fr/film/fichefilm_gen_cfilm=232136.html\n\nSortie officielle au cinéma 
+ en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=232136.html
 CATEGORIES:Animation,Aventure,Comédie
 TRANSP:TRANSPARENT
@@ -7765,6 +7747,27 @@ DESCRIPTION:Epouvante-horreur\n\nDe Rodrigue Huart\n\nPréquel de Conjuring
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000030966.h
  tml
 CATEGORIES:Epouvante-horreur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-328103@realalion.github.io
+DTSTAMP:20261209T185830Z
+CREATED:20261209T185830Z
+LAST-MODIFIED:20261209T185830Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:🎬 Dentro
+DESCRIPTION:Documentaire\n\nDe Elsa Amiel\n\nPrison de Volterra en Toscane.
+  Des hommes condamnés à de lourdes peines découvrent un monde insoupç
+ onné et dépassent leur condition de détenus grâce à l’acharnement 
+ et à la passion d’un homme. Cet homme\, c’est Armando Punzo\, metteu
+ r en scène ayant décidé de s’enfermer depuis…\n\nAlloCiné : https
+ ://www.allocine.fr/film/fichefilm_gen_cfilm=328103.html\n\nSortie officie
+ lle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=328103.html
+CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

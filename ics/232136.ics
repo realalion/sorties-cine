@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-232136-2027-09-01@realalion.github.io
-DTSTAMP:20261209T071657Z
+DTSTAMP:20261209T185830Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
-SUMMARY:🎬 The New Simpsons Movie — sortie ciné
+SUMMARY:🎬 Les Simpson contre le futur : Le Film — sortie ciné
 DESCRIPTION:Animation\, Aventure\, Comédie\n\nLa suite du film Les Simpson
  .\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=232136.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=232136.html

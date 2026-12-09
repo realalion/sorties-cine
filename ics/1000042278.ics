@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000042278-2027-05-05@realalion.github.io
+DTSTAMP:20261209T185830Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 Le Cordon — sortie ciné
+DESCRIPTION:Documentaire\n\nAu coeur d'un système de santé en ruine\, où
+  la vie ne tient qu'à un fil et l'accès aux soins devient un luxe\, Car
+ olina fait figure de guerrière de la maternité. Puisant sa force dans u
+ n passé tourmenté\, avec sa fondation\, elle maintient sans relâche le
+  lien vital entre les…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cf
+ ilm=1000042278.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042278.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

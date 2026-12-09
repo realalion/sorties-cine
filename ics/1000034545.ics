@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000034545-2027-01-27@realalion.github.io
-DTSTAMP:20261209T071657Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
+UID:sortie-cine-1000034545-2027-03-17@realalion.github.io
+DTSTAMP:20261209T185830Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Le Teckel — sortie ciné
 DESCRIPTION:Comédie\n\nGuy Farkas\, alias Le Teckel\, est une légende viv
  ante des ventes pharmaceutiques : lunettes Aviator\, gabardine impeccable

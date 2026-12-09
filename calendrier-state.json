@@ -566,6 +566,26 @@
    },
    "inFeed": true
   },
+  "1000010067": {
+   "created": "20261209T185830Z",
+   "modified": "20261209T185830Z",
+   "sequence": 0,
+   "fields": {
+    "title": "MA - Une histoire Birmane",
+    "releaseDate": "2027-03-10",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "The Maw Naing"
+    ],
+    "cast": [],
+    "synopsis": "Durant la guerre civile au Myanmar, Mi-Thet, une jeune femme birmane est employée dans une usine de vêtements à Yangon. Depuis deux mois, les salaires n'ont pas été payés et un groupe d'ouvrières, dirigé par la jeune Nyein-Nyein, s'organise pour revendiquer. Mi-Thet, dont la…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.html"
+   },
+   "inFeed": true
+  },
   "1000010349": {
    "created": "20261123T161812Z",
    "modified": "20261126T072129Z",
@@ -2569,6 +2589,28 @@
    },
    "inFeed": true
   },
+  "1000024000": {
+   "created": "20261209T185830Z",
+   "modified": "20261209T185830Z",
+   "sequence": 0,
+   "fields": {
+    "title": "La Violoniste",
+    "releaseDate": "2027-04-07",
+    "genres": [
+     "Animation",
+     "Historique"
+    ],
+    "duration": null,
+    "directors": [
+     "Ervin Han",
+     "Raul Garcia"
+    ],
+    "cast": [],
+    "synopsis": "Dans le Singapour colonial des années 1930, Fei et Kai, un jeune orphelin prodige, grandissent un violon à la main et partagent le même rêve : jouer ensemble sur les plus grandes scènes du monde. Mais lorsque la guerre éclate en 1941, leurs chemins se séparent.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024000.html"
+   },
+   "inFeed": true
+  },
   "1000024109": {
    "created": "20261112T072128Z",
    "modified": "20261112T072128Z",
@@ -3915,6 +3957,27 @@
    },
    "inFeed": true
   },
+  "1000031237": {
+   "created": "20261209T185830Z",
+   "modified": "20261209T185830Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Bianco",
+    "releaseDate": "2027-02-24",
+    "genres": [
+     "Biopic",
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Daniele Vicari"
+    ],
+    "cast": [],
+    "synopsis": "La tragique escalade du Mont Blanc entreprise en 1961 par le légendaire alpiniste italien Walter Bonatti et ses coéquipiers : Pierre Mazeaud, Roberto Gallieni, Andrea Oggioni, Pierre Kohlmann, Robert Guillaume et Antoine Vieille.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031237.html"
+   },
+   "inFeed": true
+  },
   "1000031289": {
    "created": "20261123T161812Z",
    "modified": "20261123T161812Z",
@@ -4180,7 +4243,8 @@
     "synopsis": "Chelo souhaite divorcer de son mari Javier et construire une nouvelle vie. De son côté, sa sœur Marta, journaliste, tente de tout concilier, tout en étant hantée par un passé qu’elle porte en elle. Sans qu’elles ne le sachent encore, cet été, une fête et une réunion de…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032833.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-09"
   },
   "1000033017": {
    "created": "20261123T161812Z",
@@ -4454,11 +4518,11 @@
   },
   "1000034545": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261209T185830Z",
+   "sequence": 1,
    "fields": {
     "title": "Le Teckel",
-    "releaseDate": "2027-01-27",
+    "releaseDate": "2027-03-17",
     "genres": [
      "Comédie"
     ],
@@ -5007,7 +5071,8 @@
     "synopsis": "Mariano Guerra est appelé à retourner en Argentine pour témoigner contre les soldats qui l’avaient enlevé et torturé pendant la dictature militaire.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037155.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-09"
   },
   "1000037172": {
    "created": "20261123T161812Z",
@@ -5484,7 +5549,7 @@
   },
   "1000039576": {
    "created": "20261123T161812Z",
-   "modified": "20261208T164353Z",
+   "modified": "20261209T185830Z",
    "sequence": 1,
    "fields": {
     "title": "De l'autre côté du monde",
@@ -5492,7 +5557,7 @@
     "genres": [
      "Animation"
     ],
-    "duration": "1h38min",
+    "duration": null,
     "directors": [
      "Yûsuke Hirota"
     ],
@@ -5568,11 +5633,11 @@
   },
   "1000039956": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261209T185830Z",
+   "sequence": 1,
    "fields": {
     "title": "Un homme à la mer",
-    "releaseDate": "2027-04-07",
+    "releaseDate": "2027-03-10",
     "genres": [
      "Comédie",
      "Drame"
@@ -5866,6 +5931,26 @@
    },
    "inFeed": false,
    "removedOn": "2026-11-26"
+  },
+  "1000042278": {
+   "created": "20261209T185830Z",
+   "modified": "20261209T185830Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Le Cordon",
+    "releaseDate": "2027-05-05",
+    "genres": [
+     "Documentaire"
+    ],
+    "duration": null,
+    "directors": [
+     "Nolwenn Hervé"
+    ],
+    "cast": [],
+    "synopsis": "Au coeur d'un système de santé en ruine, où la vie ne tient qu'à un fil et l'accès aux soins devient un luxe, Carolina fait figure de guerrière de la maternité. Puisant sa force dans un passé tourmenté, avec sa fondation, elle maintient sans relâche le lien vital entre les…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042278.html"
+   },
+   "inFeed": true
   },
   "1000042575": {
    "created": "20261029T055410Z",
@@ -7257,7 +7342,8 @@
     "synopsis": "Ulysse élève son fils Max dans le hangar d’une base aérienne désaffectée, à coups de bricolage et de promesses. Mais Max a quinze ans, il en a assez des plans qui tombent à l’eau et décide en secret d’aller vivre chez sa mère. Pour le retenir, Ulysse tente un dernier coup :…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-09"
   },
   "1000050038": {
    "created": "20261123T161812Z",
@@ -8192,7 +8278,8 @@
     "synopsis": "De la loi Sécurité globale aux révoltes après la mort de Nahel, Zak Kedzi et son équipe filment sept ans de colère sociale en France. Un constat : la démocratie ne survivra qu’en étant réinventée par ses citoyens.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055779.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-09"
   },
   "1000055979": {
    "created": "20261124T155356Z",
@@ -8361,7 +8448,7 @@
   },
   "123695": {
    "created": "20261126T151820Z",
-   "modified": "20261209T071657Z",
+   "modified": "20261209T185830Z",
    "sequence": 0,
    "fields": {
     "title": "Winnie et ses amis",
@@ -8370,7 +8457,7 @@
      "Animation",
      "Famille"
     ],
-    "duration": null,
+    "duration": "42min",
     "directors": [
      "Fyodor Khitruk"
     ],
@@ -8657,11 +8744,11 @@
   },
   "227363": {
    "created": "20261123T161812Z",
-   "modified": "20261209T071657Z",
-   "sequence": 1,
+   "modified": "20261209T185830Z",
+   "sequence": 2,
    "fields": {
     "title": "Shrek 5",
-    "releaseDate": "2027-07-07",
+    "releaseDate": "2027-06-30",
     "genres": [
      "Animation",
      "Aventure",
@@ -8680,10 +8767,10 @@
   },
   "232136": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261209T185830Z",
    "sequence": 0,
    "fields": {
-    "title": "The New Simpsons Movie",
+    "title": "Les Simpson contre le futur : Le Film",
     "releaseDate": "2027-09-01",
     "genres": [
      "Animation",
@@ -8691,7 +8778,10 @@
      "Comédie"
     ],
     "duration": null,
-    "directors": [],
+    "directors": [
+     "Mike B. Anderson",
+     "Rob Oliver"
+    ],
     "cast": [],
     "synopsis": "La suite du film Les Simpson.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=232136.html"
@@ -9731,7 +9821,8 @@
     "synopsis": "Inspiré de l’histoire vraie de Ranuccio Bandinelli, professeur d’archéologie et d’histoire de l’art antifasciste qui voulait rester à l’écart de la politique et qui s’est retrouvé nommé d’office pour devenir le guide officiel de la visite d’Hitler et Mussolini à Rome et à…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-09"
   },
   "307252": {
    "created": "20261008T064216Z",
@@ -9756,7 +9847,7 @@
   },
   "3082": {
    "created": "20261204T055802Z",
-   "modified": "20261209T071657Z",
+   "modified": "20261209T185830Z",
    "sequence": 0,
    "fields": {
     "title": "Yam Daabo, le choix",
@@ -9764,7 +9855,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h20min",
     "directors": [
      "Idrissa Ouedraogo"
     ],
@@ -11237,6 +11328,26 @@
    },
    "inFeed": true
   },
+  "328103": {
+   "created": "20261209T185830Z",
+   "modified": "20261209T185830Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Dentro",
+    "releaseDate": "2027-09-15",
+    "genres": [
+     "Documentaire"
+    ],
+    "duration": null,
+    "directors": [
+     "Elsa Amiel"
+    ],
+    "cast": [],
+    "synopsis": "Prison de Volterra en Toscane. Des hommes condamnés à de lourdes peines découvrent un monde insoupçonné et dépassent leur condition de détenus grâce à l’acharnement et à la passion d’un homme. Cet homme, c’est Armando Punzo, metteur en scène ayant décidé de s’enfermer depuis…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328103.html"
+   },
+   "inFeed": true
+  },
   "328255": {
    "created": "20261123T161812Z",
    "modified": "20261123T161812Z",
@@ -11428,7 +11539,7 @@
   },
   "6211": {
    "created": "20261204T055802Z",
-   "modified": "20261209T071657Z",
+   "modified": "20261209T185830Z",
    "sequence": 0,
    "fields": {
     "title": "Tilaï",
@@ -11436,7 +11547,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h23min",
     "directors": [
      "Idrissa Ouedraogo"
     ],
