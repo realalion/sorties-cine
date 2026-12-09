@@ -4039,7 +4039,7 @@
   },
   "1000031926": {
    "created": "20261029T055410Z",
-   "modified": "20261120T140129Z",
+   "modified": "20261209T071657Z",
    "sequence": 0,
    "fields": {
     "title": "Avis de tempête",
@@ -4047,7 +4047,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h31min",
     "directors": [
      "Ludovic Bernard"
     ],
@@ -4159,6 +4159,26 @@
     "cast": [],
     "synopsis": "Japon, 1944. 10 000 soldats japonais débarquent sur l'île de Peleliu. Tamaru, un aspirant mangaka de 21 ans est enrôlé malgré lui dans le conflit, tout comme Yoshiki avec qui il va se lier d'amitié. Ensemble, ils s'accrochent à la vie au coeur de cette guerre d'usure. Isolés…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032798.html"
+   },
+   "inFeed": true
+  },
+  "1000032833": {
+   "created": "20261209T071657Z",
+   "modified": "20261209T071657Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Hermanas",
+    "releaseDate": "2027-04-21",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Ione Hernández"
+    ],
+    "cast": [],
+    "synopsis": "Chelo souhaite divorcer de son mari Javier et construire une nouvelle vie. De son côté, sa sœur Marta, journaliste, tente de tout concilier, tout en étant hantée par un passé qu’elle porte en elle. Sans qu’elles ne le sachent encore, cet été, une fête et une réunion de…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032833.html"
    },
    "inFeed": true
   },
@@ -4968,6 +4988,26 @@
    },
    "inFeed": false,
    "removedOn": "2026-11-19"
+  },
+  "1000037155": {
+   "created": "20261209T071657Z",
+   "modified": "20261209T071657Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Retour à Buenos Aires",
+    "releaseDate": "2027-06-02",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Marco Bechis"
+    ],
+    "cast": [],
+    "synopsis": "Mariano Guerra est appelé à retourner en Argentine pour témoigner contre les soldats qui l’avaient enlevé et torturé pendant la dictature militaire.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037155.html"
+   },
+   "inFeed": true
   },
   "1000037172": {
    "created": "20261123T161812Z",
@@ -8238,8 +8278,8 @@
   },
   "1000056604": {
    "created": "20261208T072352Z",
-   "modified": "20261208T072352Z",
-   "sequence": 0,
+   "modified": "20261209T071657Z",
+   "sequence": 1,
    "fields": {
     "title": "Les Fourmis",
     "releaseDate": "2027-03-31",
@@ -8254,8 +8294,7 @@
     "synopsis": "À Tanger, Félicité, une jeune Camerounaise, a vu son amie Sandrine mourir à la frontière de Melilla. Elle renonce à l'Europe pour lui offrir une sépulture chrétienne digne. Le jour de Noël, son destin croise celui de Hamid, un employé que son patron vient de démasquer, et…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-08"
+   "inFeed": true
   },
   "112405": {
    "created": "20261124T155356Z",
@@ -8322,7 +8361,7 @@
   },
   "123695": {
    "created": "20261126T151820Z",
-   "modified": "20261208T072352Z",
+   "modified": "20261209T071657Z",
    "sequence": 0,
    "fields": {
     "title": "Winnie et ses amis",
@@ -8331,7 +8370,7 @@
      "Animation",
      "Famille"
     ],
-    "duration": "42min",
+    "duration": null,
     "directors": [
      "Fyodor Khitruk"
     ],
@@ -8618,11 +8657,11 @@
   },
   "227363": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261209T071657Z",
+   "sequence": 1,
    "fields": {
     "title": "Shrek 5",
-    "releaseDate": "2027-06-30",
+    "releaseDate": "2027-07-07",
     "genres": [
      "Animation",
      "Aventure",
@@ -9066,6 +9105,27 @@
     "cast": [],
     "synopsis": "Troisième volet des aventures de La Reine des Neiges.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=279451.html"
+   },
+   "inFeed": true
+  },
+  "27950": {
+   "created": "20261209T071657Z",
+   "modified": "20261209T071657Z",
+   "sequence": 0,
+   "fields": {
+    "title": "J'avais 19 ans",
+    "releaseDate": "2027-05-05",
+    "genres": [
+     "Drame",
+     "Guerre"
+    ],
+    "duration": null,
+    "directors": [
+     "Konrad Wolf"
+    ],
+    "cast": [],
+    "synopsis": "Avril 1945. Gregor Necker, jeune homme de dix-neuf ans d’origine allemande, accompagne la percée de l’Armée russe vers Berlin en tant qu’interprète. Il découvre ainsi les réalités contradictoires de l’Allemagne d’après-guerre.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27950.html"
    },
    "inFeed": true
   },
@@ -9652,6 +9712,27 @@
    },
    "inFeed": true
   },
+  "307020": {
+   "created": "20261209T071657Z",
+   "modified": "20261209T071657Z",
+   "sequence": 0,
+   "fields": {
+    "title": "L’Homme qui aurait pu changer le monde",
+    "releaseDate": "2027-03-31",
+    "genres": [
+     "Biopic",
+     "Historique"
+    ],
+    "duration": null,
+    "directors": [
+     "Anne Paulicevich"
+    ],
+    "cast": [],
+    "synopsis": "Inspiré de l’histoire vraie de Ranuccio Bandinelli, professeur d’archéologie et d’histoire de l’art antifasciste qui voulait rester à l’écart de la politique et qui s’est retrouvé nommé d’office pour devenir le guide officiel de la visite d’Hitler et Mussolini à Rome et à…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html"
+   },
+   "inFeed": true
+  },
   "307252": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",
@@ -9675,7 +9756,7 @@
   },
   "3082": {
    "created": "20261204T055802Z",
-   "modified": "20261208T164353Z",
+   "modified": "20261209T071657Z",
    "sequence": 0,
    "fields": {
     "title": "Yam Daabo, le choix",
@@ -9683,7 +9764,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": "1h20min",
+    "duration": null,
     "directors": [
      "Idrissa Ouedraogo"
     ],
@@ -11347,7 +11428,7 @@
   },
   "6211": {
    "created": "20261204T055802Z",
-   "modified": "20261205T071635Z",
+   "modified": "20261209T071657Z",
    "sequence": 0,
    "fields": {
     "title": "Tilaï",
@@ -11355,7 +11436,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h23min",
+    "duration": null,
     "directors": [
      "Idrissa Ouedraogo"
     ],

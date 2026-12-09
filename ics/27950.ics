@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-27950-2027-05-05@realalion.github.io
+DTSTAMP:20261209T071657Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 J'avais 19 ans — sortie ciné
+DESCRIPTION:Drame\, Guerre\n\nAvril 1945. Gregor Necker\, jeune homme de di
+ x-neuf ans d’origine allemande\, accompagne la percée de l’Armée ru
+ sse vers Berlin en tant qu’interprète. Il découvre ainsi les réalit
+ és contradictoires de l’Allemagne d’après-guerre.\n\nhttps://www.al
+ locine.fr/film/fichefilm_gen_cfilm=27950.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=27950.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

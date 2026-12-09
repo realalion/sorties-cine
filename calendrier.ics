@@ -1447,20 +1447,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000031926@realalion.github.io
-DTSTAMP:20261120T140129Z
+DTSTAMP:20261209T071657Z
 CREATED:20261029T055410Z
-LAST-MODIFIED:20261120T140129Z
+LAST-MODIFIED:20261209T071657Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 Avis de tempête
-DESCRIPTION:Comédie\n\nDe Ludovic Bernard\n\nPour apaiser des relations ex
- plosives\, la France décide de prêter La Joconde\, trésor national\, a
- ux États-Unis. À bord du tout nouveau paquebot France\, André Malraux\
- , fantasque ministre de la Culture missionné par le général de Gaulle\
- , entame la traversée. Mais voilà\, en plein…\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.html\n\nSortie offici
- elle au cinéma en France.
+DESCRIPTION:Comédie · 1h31min\n\nDe Ludovic Bernard\n\nPour apaiser des r
+ elations explosives\, la France décide de prêter La Joconde\, trésor n
+ ational\, aux États-Unis. À bord du tout nouveau paquebot France\, Andr
+ é Malraux\, fantasque ministre de la Culture missionné par le général
+  de Gaulle\, entame la traversée. Mais voilà\, en plein…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.html\n\nSo
+ rtie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.h
  tml
 CATEGORIES:Comédie
@@ -4616,20 +4616,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-6211@realalion.github.io
-DTSTAMP:20261205T071635Z
+DTSTAMP:20261209T071657Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261205T071635Z
+LAST-MODIFIED:20261209T071657Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Tilaï
-DESCRIPTION:Drame · 1h23min\n\nDe Idrissa Ouedraogo\n\nQuand Saga rentre a
- u village après une longue absence\, il découvre que son père a épous
- é Nogma\, sa fiancée. Selon les coutumes\, cette union n’a rien d’a
- normal. Saga aurait dû l’accepter et il n’y aurait pas eu de drame. 
- Or il refuse cette situation\, car son amour pour Nogma…\n\nAlloCiné :
-  https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html\n\nSortie off
- icielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Idrissa Ouedraogo\n\nQuand Saga rentre au village a
+ près une longue absence\, il découvre que son père a épousé Nogma\, 
+ sa fiancée. Selon les coutumes\, cette union n’a rien d’anormal. Sag
+ a aurait dû l’accepter et il n’y aurait pas eu de drame. Or il refus
+ e cette situation\, car son amour pour Nogma…\n\nAlloCiné : https://ww
+ w.allocine.fr/film/fichefilm_gen_cfilm=6211.html\n\nSortie officielle au 
+ cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html
 CATEGORIES:Drame
 TRANSP:TRANSPARENT
@@ -4637,20 +4637,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-123695@realalion.github.io
-DTSTAMP:20261208T072352Z
+DTSTAMP:20261209T071657Z
 CREATED:20261126T151820Z
-LAST-MODIFIED:20261208T072352Z
+LAST-MODIFIED:20261209T071657Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Winnie et ses amis
-DESCRIPTION:Animation\, Famille · 42min\n\nDe Fyodor Khitruk\n\nWinnie l
- ’Ourson aime les petits plaisirs de la vie\, le miel et chanter à tue-
- tête ! Et souvent\, il a faim. Et même très très faim. A la recherche
-  de miel\, il décide de voler jusqu’à un nid\, en s’accrochant à u
- n ballon prêté par son ami Porcinet...\n\nAlloCiné : https://www.alloc
- ine.fr/film/fichefilm_gen_cfilm=123695.html\n\nSortie officielle au ciné
- ma en France.
+DESCRIPTION:Animation\, Famille\n\nDe Fyodor Khitruk\n\nWinnie l’Ourson a
+ ime les petits plaisirs de la vie\, le miel et chanter à tue-tête ! Et 
+ souvent\, il a faim. Et même très très faim. A la recherche de miel\, 
+ il décide de voler jusqu’à un nid\, en s’accrochant à un ballon pr
+ êté par son ami Porcinet...\n\nAlloCiné : https://www.allocine.fr/film
+ /fichefilm_gen_cfilm=123695.html\n\nSortie officielle au cinéma en Franc
+ e.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=123695.html
 CATEGORIES:Animation,Famille
 TRANSP:TRANSPARENT
@@ -4658,20 +4658,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-3082@realalion.github.io
-DTSTAMP:20261208T164353Z
+DTSTAMP:20261209T071657Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261208T164353Z
+LAST-MODIFIED:20261209T071657Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Yam Daabo\, le choix
-DESCRIPTION:Comédie dramatique · 1h20min\n\nDe Idrissa Ouedraogo\n\nUne f
- amille d'un village mossi\, quelque part aux confins du Sahel\, choisit d
- e partir vers l'interieur du pays\, plus riche\, plutot que d'attendre av
- ec soumission l'aide internationale. "Je deplore que l'image du tiers mon
- de et de l'Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie o
- fficielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\n\nDe Idrissa Ouedraogo\n\nUne famille d'un
+  village mossi\, quelque part aux confins du Sahel\, choisit de partir ve
+ rs l'interieur du pays\, plus riche\, plutot que d'attendre avec soumissi
+ on l'aide internationale. "Je deplore que l'image du tiers monde et de l'
+ Afrique en particulier\, vehiculee au cinema\,…\n\nAlloCiné : https://
+ www.allocine.fr/film/fichefilm_gen_cfilm=3082.html\n\nSortie officielle a
+ u cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html
 CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
@@ -5760,6 +5760,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000056604@realalion.github.io
+DTSTAMP:20261209T071657Z
+CREATED:20261208T072352Z
+LAST-MODIFIED:20261209T071657Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 Les Fourmis
+DESCRIPTION:Drame\n\nDe Yassine Fennane\n\nÀ Tanger\, Félicité\, une jeu
+ ne Camerounaise\, a vu son amie Sandrine mourir à la frontière de Melil
+ la. Elle renonce à l'Europe pour lui offrir une sépulture chrétienne d
+ igne. Le jour de Noël\, son destin croise celui de Hamid\, un employé q
+ ue son patron vient de démasquer\, et…\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000056604.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000033759@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -5778,6 +5800,27 @@ DESCRIPTION:Aventure\, Drame\n\nDe Ivan Calbérac\n\nGabriel\, s’est tout
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033759.h
  tml
 CATEGORIES:Aventure,Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-307020@realalion.github.io
+DTSTAMP:20261209T071657Z
+CREATED:20261209T071657Z
+LAST-MODIFIED:20261209T071657Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 L’Homme qui aurait pu changer le monde
+DESCRIPTION:Biopic\, Historique\n\nDe Anne Paulicevich\n\nInspiré de l’h
+ istoire vraie de Ranuccio Bandinelli\, professeur d’archéologie et d
+ ’histoire de l’art antifasciste qui voulait rester à l’écart de l
+ a politique et qui s’est retrouvé nommé d’office pour devenir le gu
+ ide officiel de la visite d’Hitler et Mussolini à Rome et à…\n\nAll
+ oCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html\n\n
+ Sortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html
+CATEGORIES:Biopic,Historique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6447,6 +6490,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000032833@realalion.github.io
+DTSTAMP:20261209T071657Z
+CREATED:20261209T071657Z
+LAST-MODIFIED:20261209T071657Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:🎬 Hermanas
+DESCRIPTION:Drame\n\nDe Ione Hernández\n\nChelo souhaite divorcer de son m
+ ari Javier et construire une nouvelle vie. De son côté\, sa sœur Marta
+ \, journaliste\, tente de tout concilier\, tout en étant hantée par un 
+ passé qu’elle porte en elle. Sans qu’elles ne le sachent encore\, ce
+ t été\, une fête et une réunion de…\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000032833.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032833.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-327936@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6648,6 +6713,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-27950@realalion.github.io
+DTSTAMP:20261209T071657Z
+CREATED:20261209T071657Z
+LAST-MODIFIED:20261209T071657Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 J'avais 19 ans
+DESCRIPTION:Drame\, Guerre\n\nDe Konrad Wolf\n\nAvril 1945. Gregor Necker\,
+  jeune homme de dix-neuf ans d’origine allemande\, accompagne la percé
+ e de l’Armée russe vers Berlin en tant qu’interprète. Il découvre 
+ ainsi les réalités contradictoires de l’Allemagne d’après-guerre.\
+ n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=27950.htm
+ l\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=27950.html
+CATEGORIES:Drame,Guerre
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-248126@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6840,6 +6925,26 @@ DESCRIPTION:Aventure\, Fantastique\, Science Fiction\n\nDe Shawn Levy\n\nAl
  nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=310191.html
 CATEGORIES:Aventure,Fantastique,Science Fiction
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000037155@realalion.github.io
+DTSTAMP:20261209T071657Z
+CREATED:20261209T071657Z
+LAST-MODIFIED:20261209T071657Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:🎬 Retour à Buenos Aires
+DESCRIPTION:Drame\n\nDe Marco Bechis\n\nMariano Guerra est appelé à retou
+ rner en Argentine pour témoigner contre les soldats qui l’avaient enle
+ vé et torturé pendant la dictature militaire.\n\nAlloCiné : https://ww
+ w.allocine.fr/film/fichefilm_gen_cfilm=1000037155.html\n\nSortie officiel
+ le au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037155.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7199,24 +7304,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-227363@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
-SUMMARY:🎬 Shrek 5
-DESCRIPTION:Animation\, Aventure\, Comédie\n\nDe Walt Dohrn\, Brad Ableson
- \n\nLe retour du célèbre ogre vert.\n\nAlloCiné : https://www.allocine
- .fr/film/fichefilm_gen_cfilm=227363.html\n\nSortie officielle au cinéma 
- en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=227363.html
-CATEGORIES:Animation,Aventure,Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000041217@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7290,6 +7377,24 @@ DESCRIPTION:Drame\, Thriller\n\nDe Marcela Said\n\nAu cœur de la Patagonie
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042796.h
  tml
 CATEGORIES:Drame,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-227363@realalion.github.io
+DTSTAMP:20261209T071657Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261209T071657Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:🎬 Shrek 5
+DESCRIPTION:Animation\, Aventure\, Comédie\n\nDe Walt Dohrn\, Brad Ableson
+ \n\nLe retour du célèbre ogre vert.\n\nAlloCiné : https://www.allocine
+ .fr/film/fichefilm_gen_cfilm=227363.html\n\nSortie officielle au cinéma 
+ en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=227363.html
+CATEGORIES:Animation,Aventure,Comédie
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
