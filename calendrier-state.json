@@ -570,7 +570,7 @@
   },
   "1000010067": {
    "created": "20261209T185830Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261210T205420Z",
    "sequence": 0,
    "fields": {
     "title": "MA - Une histoire Birmane",
@@ -578,7 +578,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h14min",
+    "duration": null,
     "directors": [
      "The Maw Naing"
     ],
@@ -4541,7 +4541,8 @@
     "synopsis": "Guy Farkas, alias Le Teckel, est une légende vivante des ventes pharmaceutiques : lunettes Aviator, gabardine impeccable, il fait toujours mouche. Quand un scandale éclabousse le prestigieux laboratoire Sopharma, la direction envoie Marylou, jeune cadre ambitieuse, pour…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034545.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-10"
   },
   "1000034556": {
    "created": "20261123T161812Z",
@@ -5082,7 +5083,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261210T205420Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5090,7 +5091,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h49min",
+    "duration": null,
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5911,6 +5912,26 @@
     "cast": [],
     "synopsis": "Des anciens amoureux font semblant d’être en couple, dans une ville où les habitants sont passionnés de hockey.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041593.html"
+   },
+   "inFeed": true
+  },
+  "1000041618": {
+   "created": "20261210T205420Z",
+   "modified": "20261210T205420Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Africa blanca",
+    "releaseDate": "2027-01-27",
+    "genres": [
+     "Drame"
+    ],
+    "duration": "1h39min",
+    "directors": [
+     "Azlarabe Alaoui"
+    ],
+    "cast": [],
+    "synopsis": "",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041618.html"
    },
    "inFeed": true
   },
@@ -7377,15 +7398,15 @@
   },
   "1000049862": {
    "created": "20261112T072128Z",
-   "modified": "20261208T164353Z",
-   "sequence": 1,
+   "modified": "20261210T205420Z",
+   "sequence": 2,
    "fields": {
     "title": "Abracadabra",
     "releaseDate": "2027-04-28",
     "genres": [
      "Drame"
     ],
-    "duration": "1h40min",
+    "duration": null,
     "directors": [
      "Mathieu Cesar"
     ],
@@ -7393,8 +7414,7 @@
     "synopsis": "Ulysse élève son fils Max dans le hangar d’une base aérienne désaffectée, à coups de bricolage et de promesses. Mais Max a quinze ans, il en a assez des plans qui tombent à l’eau et décide en secret d’aller vivre chez sa mère. Pour le retenir, Ulysse tente un dernier coup :…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-09"
+   "inFeed": true
   },
   "1000050038": {
    "created": "20261123T161812Z",
@@ -8026,7 +8046,7 @@
   },
   "1000054209": {
    "created": "20261123T161812Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261210T205420Z",
    "sequence": 0,
    "fields": {
     "title": "Car la lune",
@@ -8034,7 +8054,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "1h28min",
+    "duration": null,
     "directors": [
      "Eric Baudelaire"
     ],
@@ -8171,7 +8191,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261210T205420Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8179,7 +8199,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": "1h15min",
+    "duration": null,
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -8433,6 +8453,26 @@
     "cast": [],
     "synopsis": "À Tanger, Félicité, une jeune Camerounaise, a vu son amie Sandrine mourir à la frontière de Melilla. Elle renonce à l'Europe pour lui offrir une sépulture chrétienne digne. Le jour de Noël, son destin croise celui de Hamid, un employé que son patron vient de démasquer, et…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.html"
+   },
+   "inFeed": true
+  },
+  "1000056736": {
+   "created": "20261210T205420Z",
+   "modified": "20261210T205420Z",
+   "sequence": 0,
+   "fields": {
+    "title": "L'Enfant du Sinaï",
+    "releaseDate": "2027-02-17",
+    "genres": [
+     "Divers"
+    ],
+    "duration": "1h18min",
+    "directors": [
+     "Loup Bureau"
+    ],
+    "cast": [],
+    "synopsis": "",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.html"
    },
    "inFeed": true
   },
@@ -10262,7 +10302,7 @@
   },
   "313959": {
    "created": "20261123T161812Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261210T205420Z",
    "sequence": 0,
    "fields": {
     "title": "Le Bonheur est dans la lutte",
@@ -10270,7 +10310,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "1h36min",
+    "duration": null,
     "directors": [
      "Olivier Besancenot"
     ],

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000049862-2027-04-28@realalion.github.io
+DTSTAMP:20261210T205420Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 Abracadabra — sortie ciné
+DESCRIPTION:Drame\n\nUlysse élève son fils Max dans le hangar d’une bas
+ e aérienne désaffectée\, à coups de bricolage et de promesses. Mais M
+ ax a quinze ans\, il en a assez des plans qui tombent à l’eau et déci
+ de en secret d’aller vivre chez sa mère. Pour le retenir\, Ulysse tent
+ e un dernier coup :…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfil
+ m=1000049862.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

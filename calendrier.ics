@@ -2369,6 +2369,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000041618@realalion.github.io
+DTSTAMP:20261210T205420Z
+CREATED:20261210T205420Z
+LAST-MODIFIED:20261210T205420Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🎬 Africa blanca
+DESCRIPTION:Drame · 1h39min\n\nDe Azlarabe Alaoui\n\nAlloCiné : https://w
+ ww.allocine.fr/film/fichefilm_gen_cfilm=1000041618.html\n\nSortie officie
+ lle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041618.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000025577@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -3557,6 +3575,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000056736@realalion.github.io
+DTSTAMP:20261210T205420Z
+CREATED:20261210T205420Z
+LAST-MODIFIED:20261210T205420Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🎬 L'Enfant du Sinaï
+DESCRIPTION:Divers · 1h18min\n\nDe Loup Bureau\n\nAlloCiné : https://www.
+ allocine.fr/film/fichefilm_gen_cfilm=1000056736.html\n\nSortie officielle
+  au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.h
+ tml
+CATEGORIES:Divers
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000047034@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -4487,20 +4523,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-313959@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261210T205420Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261210T205420Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Le Bonheur est dans la lutte
-DESCRIPTION:Documentaire · 1h36min\n\nDe Olivier Besancenot\n\nEt si la mo
- ntée de l'extrême droite n'était pas une fatalité ?Olivier Besancenot
-  décide de partir sur les pas de Miguel Enríquez\, l’une des figures 
- de la gauche révolutionnaire latino-américaine\, mort à trente ans en 
- combattant la dictature de Pinochet. À la recherche de ses…\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=313959.html\n\nSort
- ie officielle au cinéma en France.
+DESCRIPTION:Documentaire\n\nDe Olivier Besancenot\n\nEt si la montée de l'
+ extrême droite n'était pas une fatalité ?Olivier Besancenot décide de
+  partir sur les pas de Miguel Enríquez\, l’une des figures de la gauch
+ e révolutionnaire latino-américaine\, mort à trente ans en combattant 
+ la dictature de Pinochet. À la recherche de ses…\n\nAlloCiné : https:
+ //www.allocine.fr/film/fichefilm_gen_cfilm=313959.html\n\nSortie officiel
+ le au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=313959.html
 CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
@@ -4529,20 +4565,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000010067@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261210T205420Z
 CREATED:20261209T185830Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261210T205420Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 MA - Une histoire Birmane
-DESCRIPTION:Drame · 1h14min\n\nDe The Maw Naing\n\nDurant la guerre civile
-  au Myanmar\, Mi-Thet\, une jeune femme birmane est employée dans une us
- ine de vêtements à Yangon. Depuis deux mois\, les salaires n'ont pas é
- té payés et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\,
-  s'organise pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe The Maw Naing\n\nDurant la guerre civile au Myanmar
+ \, Mi-Thet\, une jeune femme birmane est employée dans une usine de vêt
+ ements à Yangon. Depuis deux mois\, les salaires n'ont pas été payés 
+ et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\, s'organise
+  pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https://www.alloci
+ ne.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie officielle au ci
+ néma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.h
  tml
 CATEGORIES:Drame
@@ -4573,20 +4609,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000055151@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261210T205420Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261210T205420Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Soleil Noir
-DESCRIPTION:Divers · 1h15min\n\nDe Ana Dumitrescu\n\nSoleil Noir est un ph
- otographe star des réseaux sociaux. Lors du tournage d’un documentaire
-  sur lui\, Soleil Noir se dévoile petit à petit à la caméra\, laissan
- t transparaître un personnage avec des zones d’ombres et de noirceur. 
- Qui est vraiment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie offi
- cielle au cinéma en France.
+DESCRIPTION:Divers\n\nDe Ana Dumitrescu\n\nSoleil Noir est un photographe s
+ tar des réseaux sociaux. Lors du tournage d’un documentaire sur lui\, 
+ Soleil Noir se dévoile petit à petit à la caméra\, laissant transpara
+ ître un personnage avec des zones d’ombres et de noirceur. Qui est vra
+ iment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie officielle au c
+ inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.h
  tml
 CATEGORIES:Divers
@@ -4595,19 +4631,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037172@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261210T205420Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261210T205420Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père
-DESCRIPTION:Drame · 1h49min\n\nDe Moshe Rosenthal\n\nAu milieu de la folie
-  de la fin des années 1980 et de la montée de l’épidémie de sida\, 
- Boaz\, 12 ans\, découvre un secret dévastateur concernant le père qu
- ’il idolâtre\, un secret qui menace de déchirer sa famille.\n\nAlloCi
- né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\
- nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Moshe Rosenthal\n\nAu milieu de la folie de la fin 
+ des années 1980 et de la montée de l’épidémie de sida\, Boaz\, 12 a
+ ns\, découvre un secret dévastateur concernant le père qu’il idolât
+ re\, un secret qui menace de déchirer sa famille.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.h
  tml
 CATEGORIES:Drame
@@ -4884,28 +4920,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000034545@realalion.github.io
-DTSTAMP:20261209T185830Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261209T185830Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
-SUMMARY:🎬 Le Teckel
-DESCRIPTION:Comédie\n\nDe Mathieu Sapin\n\nGuy Farkas\, alias Le Teckel\, 
- est une légende vivante des ventes pharmaceutiques : lunettes Aviator\, 
- gabardine impeccable\, il fait toujours mouche. Quand un scandale éclabo
- usse le prestigieux laboratoire Sopharma\, la direction envoie Marylou\, 
- jeune cadre ambitieuse\, pour…\n\nAlloCiné : https://www.allocine.fr/f
- ilm/fichefilm_gen_cfilm=1000034545.html\n\nSortie officielle au cinéma e
- n France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034545.h
- tml
-CATEGORIES:Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000039177@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -5110,20 +5124,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000054209@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261210T205420Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261210T205420Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Car la lune
-DESCRIPTION:Documentaire · 1h28min\n\nDe Eric Baudelaire\n\nÀ Paris\, des
-  élèves de l'Institut national des jeunes aveugles se servent d'apparei
- ls photo et de leur créativité pour exprimer leur regard singulier sur 
- le monde. Entre cinéma d'observation et création collective\, le projet
-  interroge la notion de regard et la manière dont se…\n\nAlloCiné : h
- ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.html\n\nSortie
-  officielle au cinéma en France.
+DESCRIPTION:Documentaire\n\nDe Eric Baudelaire\n\nÀ Paris\, des élèves d
+ e l'Institut national des jeunes aveugles se servent d'appareils photo et
+  de leur créativité pour exprimer leur regard singulier sur le monde. E
+ ntre cinéma d'observation et création collective\, le projet interroge 
+ la notion de regard et la manière dont se…\n\nAlloCiné : https://www.
+ allocine.fr/film/fichefilm_gen_cfilm=1000054209.html\n\nSortie officielle
+  au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.h
  tml
 CATEGORIES:Documentaire
@@ -6298,6 +6312,28 @@ DESCRIPTION:Thriller\n\nDe Chloe Domont\n\nDeux femmes travaillent dans un
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020416.h
  tml
 CATEGORIES:Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000049862@realalion.github.io
+DTSTAMP:20261210T205420Z
+CREATED:20261112T072128Z
+LAST-MODIFIED:20261210T205420Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 Abracadabra
+DESCRIPTION:Drame\n\nDe Mathieu Cesar\n\nUlysse élève son fils Max dans l
+ e hangar d’une base aérienne désaffectée\, à coups de bricolage et 
+ de promesses. Mais Max a quinze ans\, il en a assez des plans qui tombent
+  à l’eau et décide en secret d’aller vivre chez sa mère. Pour le r
+ etenir\, Ulysse tente un dernier coup :…\n\nAlloCiné : https://www.all
+ ocine.fr/film/fichefilm_gen_cfilm=1000049862.html\n\nSortie officielle au
+  cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
