@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000010067-2027-03-10@realalion.github.io
-DTSTAMP:20261209T185830Z
+DTSTAMP:20261210T072137Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 MA - Une histoire Birmane — sortie ciné
-DESCRIPTION:Drame\n\nDurant la guerre civile au Myanmar\, Mi-Thet\, une jeu
- ne femme birmane est employée dans une usine de vêtements à Yangon. De
- puis deux mois\, les salaires n'ont pas été payés et un groupe d'ouvri
- ères\, dirigé par la jeune Nyein-Nyein\, s'organise pour revendiquer. M
- i-Thet\, dont la…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1
- 000010067.html
+DESCRIPTION:Drame · 1h14min\n\nDurant la guerre civile au Myanmar\, Mi-The
+ t\, une jeune femme birmane est employée dans une usine de vêtements à
+  Yangon. Depuis deux mois\, les salaires n'ont pas été payés et un gro
+ upe d'ouvrières\, dirigé par la jeune Nyein-Nyein\, s'organise pour rev
+ endiquer. Mi-Thet\, dont la…\n\nhttps://www.allocine.fr/film/fichefilm_
+ gen_cfilm=1000010067.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

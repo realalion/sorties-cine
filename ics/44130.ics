@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-44130-2027-03-17@realalion.github.io
-DTSTAMP:20261209T185830Z
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
+UID:sortie-cine-44130-2027-04-07@realalion.github.io
+DTSTAMP:20261210T072137Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
 SUMMARY:🎬 Lunettes rouges — sortie ciné
 DESCRIPTION:Divers\n\nFin du 20e siècle. La Police Métropolitaine perd le
   contrôle de la ville : le crime augmente et les citoyens ne sont plus e

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000038833-2027-04-28@realalion.github.io
+DTSTAMP:20261210T072137Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 Monstre — sortie ciné
+DESCRIPTION:Fantastique\, Thriller\n\nGwladys\, enfant\, tue accidentelleme
+ nt ses parents terrifiés par ses pouvoirs télékinétiques. Son oncle l
+ ’isole dans les montagnes pour la protéger… et protéger le monde. 
+ À 20 ans\, une bande de jeunes en cavale vient troubler sa solitude. Ell
+ e croit trouver l’amour avec Tommy\,…\n\nhttps://www.allocine.fr/film
+ /fichefilm_gen_cfilm=1000038833.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038833.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-227363-2027-06-30@realalion.github.io
-DTSTAMP:20261209T185830Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
+UID:sortie-cine-227363-2027-07-07@realalion.github.io
+DTSTAMP:20261210T072137Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
 SUMMARY:🎬 Shrek 5 — sortie ciné
 DESCRIPTION:Animation\, Aventure\, Comédie\n\nLe retour du célèbre ogre 
  vert.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=227363.html

@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000008859-2027-03-10@realalion.github.io
-DTSTAMP:20261209T185830Z
+DTSTAMP:20261210T072137Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 La Petite classe — sortie ciné
-DESCRIPTION:Documentaire\n\nAlyzée\, Marwan\, Bloo\, Ilyes et leurs camara
- des ont deux ans. Ils découvrent les mots\, les autres\, et l'immense av
- enture de vivre ensemble. Dans leur petite classe d’une école maternel
- le publique\, Katia\, leur enseignante\, fait vivre la Communication Non 
- Violente au quotidien.…\n\nhttps://www.allocine.fr/film/fichefilm_gen_c
- film=1000008859.html
+DESCRIPTION:Documentaire · 1h42min\n\nAlyzée\, Marwan\, Bloo\, Ilyes et l
+ eurs camarades ont deux ans. Ils découvrent les mots\, les autres\, et l
+ 'immense aventure de vivre ensemble. Dans leur petite classe d’une éco
+ le maternelle publique\, Katia\, leur enseignante\, fait vivre la Communi
+ cation Non Violente au quotidien.…\n\nhttps://www.allocine.fr/film/fich
+ efilm_gen_cfilm=1000008859.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008859.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
