@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-313959-2027-03-10@realalion.github.io
-DTSTAMP:20261210T205420Z
+DTSTAMP:20261211T071941Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Le Bonheur est dans la lutte — sortie ciné
-DESCRIPTION:Documentaire\n\nEt si la montée de l'extrême droite n'était 
- pas une fatalité ?Olivier Besancenot décide de partir sur les pas de Mi
- guel Enríquez\, l’une des figures de la gauche révolutionnaire latino
- -américaine\, mort à trente ans en combattant la dictature de Pinochet.
-  À la recherche de ses…\n\nhttps://www.allocine.fr/film/fichefilm_gen_
- cfilm=313959.html
+DESCRIPTION:Documentaire · 1h36min\n\nEt si la montée de l'extrême droit
+ e n'était pas une fatalité ?Olivier Besancenot décide de partir sur le
+ s pas de Miguel Enríquez\, l’une des figures de la gauche révolutionn
+ aire latino-américaine\, mort à trente ans en combattant la dictature d
+ e Pinochet. À la recherche de ses…\n\nhttps://www.allocine.fr/film/fic
+ hefilm_gen_cfilm=313959.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=313959.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

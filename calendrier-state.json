@@ -4525,8 +4525,8 @@
   },
   "1000034545": {
    "created": "20261123T161812Z",
-   "modified": "20261209T185830Z",
-   "sequence": 1,
+   "modified": "20261211T071941Z",
+   "sequence": 2,
    "fields": {
     "title": "Le Teckel",
     "releaseDate": "2027-03-17",
@@ -4541,8 +4541,7 @@
     "synopsis": "Guy Farkas, alias Le Teckel, est une légende vivante des ventes pharmaceutiques : lunettes Aviator, gabardine impeccable, il fait toujours mouche. Quand un scandale éclabousse le prestigieux laboratoire Sopharma, la direction envoie Marylou, jeune cadre ambitieuse, pour…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034545.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-10"
+   "inFeed": true
   },
   "1000034556": {
    "created": "20261123T161812Z",
@@ -5083,7 +5082,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261210T205420Z",
+   "modified": "20261211T071941Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5091,7 +5090,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h49min",
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5662,7 +5661,7 @@
   },
   "1000039956": {
    "created": "20261123T161812Z",
-   "modified": "20261209T185830Z",
+   "modified": "20261211T071941Z",
    "sequence": 1,
    "fields": {
     "title": "Un homme à la mer",
@@ -5671,7 +5670,7 @@
      "Comédie",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h56min",
     "directors": [
      "Gael García Bernal"
     ],
@@ -8191,7 +8190,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261210T205420Z",
+   "modified": "20261211T071941Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8199,7 +8198,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": null,
+    "duration": "1h15min",
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -10302,7 +10301,7 @@
   },
   "313959": {
    "created": "20261123T161812Z",
-   "modified": "20261210T205420Z",
+   "modified": "20261211T071941Z",
    "sequence": 0,
    "fields": {
     "title": "Le Bonheur est dans la lutte",
@@ -10310,7 +10309,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h36min",
     "directors": [
      "Olivier Besancenot"
     ],
