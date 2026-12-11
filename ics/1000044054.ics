@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000044054-2027-03-10@realalion.github.io
-DTSTAMP:20261211T071941Z
+DTSTAMP:20261211T215851Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages — sortie ciné
-DESCRIPTION:Comédie · 1h29min\n\nCet été\, Johanna reste à Genève. El
- le partage son temps entre l’usine où elle assemble des montres de lux
- e\, ses amis et la vieille Coccinelle qu’elle retape avec une idée en 
- tête : participer à une course en Belgique. L’occasion de prendre sa 
- revanche sur les machos de la…\n\nhttps://www.allocine.fr/film/fichefil
- m_gen_cfilm=1000044054.html
+DESCRIPTION:Comédie\n\nCet été\, Johanna reste à Genève. Elle partage 
+ son temps entre l’usine où elle assemble des montres de luxe\, ses ami
+ s et la vieille Coccinelle qu’elle retape avec une idée en tête : par
+ ticiper à une course en Belgique. L’occasion de prendre sa revanche su
+ r les machos de la…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm
+ =1000044054.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

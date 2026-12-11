@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-313309-2027-04-28@realalion.github.io
+DTSTAMP:20261211T215851Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 Un talent pour le crime — sortie ciné
+DESCRIPTION:Drame\, Policier\n\nPatricia Highsmith\, reine incontestée du 
+ roman policier\, vit recluse dans les Alpes suisses depuis des années. S
+ a maison d’édition missionne un de ses employés\, Edward Ridgeway\, p
+ our la convaincre d’écrire un dernier livre mettant en scène son pers
+ onnage fétiche : Tom Ripley.…\n\nhttps://www.allocine.fr/film/fichefil
+ m_gen_cfilm=313309.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=313309.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

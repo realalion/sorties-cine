@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000032798-2027-01-20@realalion.github.io
-DTSTAMP:20261211T071941Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
+UID:sortie-cine-1000032798-2027-01-27@realalion.github.io
+DTSTAMP:20261211T215851Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 Peleliu : Guerre au paradis — sortie ciné
 DESCRIPTION:Animation · 1h44min\n\nJapon\, 1944. 10 000 soldats japonais d
  ébarquent sur l'île de Peleliu. Tamaru\, un aspirant mangaka de 21 ans 

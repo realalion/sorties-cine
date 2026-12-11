@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-326225-2027-03-10@realalion.github.io
-DTSTAMP:20261211T071941Z
+DTSTAMP:20261211T215851Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Winter of the Crow — sortie ciné
-DESCRIPTION:Thriller · 1h52min\n\nDécembre 1981. Arrivée à Varsovie pou
- r donner une conférence\, Joan Andrews\, éminente professeure britanniq
- ue\, découvre une ville calme en apparence. Mais au petit matin\, tout b
- ascule : la loi martiale est décrétée. Téléphones coupés\, frontiè
- res fermées\, chars dans les rues...…\n\nhttps://www.allocine.fr/film/
- fichefilm_gen_cfilm=326225.html
+DESCRIPTION:Thriller\n\nDécembre 1981. Arrivée à Varsovie pour donner un
+ e conférence\, Joan Andrews\, éminente professeure britannique\, décou
+ vre une ville calme en apparence. Mais au petit matin\, tout bascule : la
+  loi martiale est décrétée. Téléphones coupés\, frontières fermée
+ s\, chars dans les rues...…\n\nhttps://www.allocine.fr/film/fichefilm_g
+ en_cfilm=326225.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

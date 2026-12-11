@@ -692,20 +692,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000028361@realalion.github.io
-DTSTAMP:20261030T055510Z
+DTSTAMP:20261211T215851Z
 CREATED:20261008T064216Z
-LAST-MODIFIED:20261030T055510Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 Classe Libre
 DESCRIPTION:Documentaire · 1h33min\n\nDe Ambroise Sabbagh\n\nIls ont une v
  ingtaine d’années et veulent devenir acteurs. Pendant deux ans\, seize
-  apprentis comédiens ont joué\, ri et douté ensemble. Maintenant\, ils
-  préparent leur dernier spectacle avant de se lancer dans l'inconnu\, r
- êvant du même destin que leurs prédécesseurs.\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.html\n\nSortie offici
- elle au cinéma en France.
+  apprentie.s comédien.nes ont joué\, ri et douté ensemble. Maintenant 
+ ils préparent leur dernier spectacle avant de se lancer dans l’inconnu
+ \, rêvant du même destin que leurs prédécesseurs.\n\nAlloCiné : http
+ s://www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.html\n\nSortie of
+ ficielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.h
  tml
 CATEGORIES:Documentaire
@@ -714,9 +714,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-324508@realalion.github.io
-DTSTAMP:20261203T050255Z
+DTSTAMP:20261211T215851Z
 CREATED:20261015T054330Z
-LAST-MODIFIED:20261203T050255Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -724,10 +724,10 @@ SUMMARY:🎬 Dune : Troisième partie
 DESCRIPTION:Action\, Aventure\, Science Fiction · 2h31min\n\nDe Denis Vill
  eneuve\n\nPrès de vingt ans après avoir pris le contrôle de l’Empire
  \, Paul Atréides règne désormais en empereur impitoyable. Alors que d
- ’anciens alliés refont surface\, que de nouvelles menaces émergent et
-  que la trahison rôde à chaque instant\, Paul doit affronter les consé
- quences de la…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_ge
- n_cfilm=324508.html\n\nSortie officielle au cinéma en France.
+ ’anciens alliés refont surface et que la trahison rôde à chaque inst
+ ant\, Paul doit affronter les conséquences de la brutalité de son règn
+ e.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=324508
+ .html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html
 CATEGORIES:Action,Aventure,Science Fiction
 TRANSP:TRANSPARENT
@@ -735,9 +735,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000022460@realalion.github.io
-DTSTAMP:20261015T054330Z
+DTSTAMP:20261211T215851Z
 CREATED:20261015T054330Z
-LAST-MODIFIED:20261015T054330Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -746,9 +746,9 @@ DESCRIPTION:Comédie dramatique · 1h49min\n\nDe Clio Barnard\n\nCinq amis.
   Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor 
  ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours en
  semble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans e
- t sont rattrapés par le quotidien. Seul Rian a quitté…\n\nAlloCiné :
-  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022460.html\n\nSort
- ie officielle au cinéma en France.
+ t sont rattrapés par le quotidien.\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000022460.html\n\nSortie officielle au ciném
+ a en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022460.h
  tml
 CATEGORIES:Comédie dramatique
@@ -778,16 +778,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000050663@realalion.github.io
-DTSTAMP:20261106T071827Z
+DTSTAMP:20261211T215851Z
 CREATED:20261015T054330Z
-LAST-MODIFIED:20261106T071827Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 Le Facteur Humain
-DESCRIPTION:Science Fiction\, Thriller · 1h04min\n\nDe Nicolas Saada\n\nAl
- loCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.htm
- l\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Science Fiction\, Thriller · 1h04min\n\nDe Nicolas Saada\n\nSi
+ mon\, ingénieur cognitif chez Forbin\, géant du numérique\, découvre 
+ que la technologie qu’il vient de concevoir permettra à l’entreprise
+  de contrôler les cerveaux des êtres humains via leurs smartphones. Sab
+ otant ce projet\, il est poursuivi par Forbin et ses hommes.\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.html\n\nSo
+ rtie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.h
  tml
 CATEGORIES:Science Fiction,Thriller
@@ -839,22 +843,22 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-275256@realalion.github.io
-DTSTAMP:20261015T054330Z
+DTSTAMP:20261211T215851Z
 CREATED:20261015T054330Z
-LAST-MODIFIED:20261015T054330Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 Léo\, le chant des océans
-DESCRIPTION:Animation\, Aventure\, Comédie\, Famille · 1h31min\n\nDe Reza
-  Memari\n\nLéo\, jeune baleine à bosse\, rêve de trouver sa voix pour 
- suivre la destinée de son père\, dont le chant magique protégeait autr
- efois les fonds marins. Quand le redoutable Léviathan se réveille\, seu
- l Léo a le pouvoir de l’arrêter. Accompagné de ses amis Willy et Dar
- ya\, il se…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_c
- film=275256.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Animation\, Famille · 1h31min\n\nDe Reza Memari\, Steven Majau
+ ry\, Pavel Hrubos\n\nLéo\, jeune baleine à bosse\, rêve de trouver sa 
+ voix pour suivre la destinée de son père\, dont le chant magique proté
+ geait autrefois les fonds marins. Quand le redoutable Léviathan se réve
+ ille\, seul Léo a le pouvoir de l’arrêter.\n\nAlloCiné : https://www
+ .allocine.fr/film/fichefilm_gen_cfilm=275256.html\n\nSortie officielle au
+  cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=275256.html
-CATEGORIES:Animation,Aventure,Comédie,Famille
+CATEGORIES:Animation,Famille
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2243,28 +2247,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000032798@realalion.github.io
-DTSTAMP:20261119T071407Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261119T071407Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🎬 Peleliu : Guerre au paradis
-DESCRIPTION:Animation · 1h44min\n\nDe Goro Kuji\n\nJapon\, 1944. 10 000 so
- ldats japonais débarquent sur l'île de Peleliu. Tamaru\, un aspirant ma
- ngaka de 21 ans est enrôlé malgré lui dans le conflit\, tout comme Yos
- hiki avec qui il va se lier d'amitié. Ensemble\, ils s'accrochent à la 
- vie au coeur de cette guerre d'usure. Isolés…\n\nAlloCiné : https://w
- ww.allocine.fr/film/fichefilm_gen_cfilm=1000032798.html\n\nSortie officie
- lle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032798.h
- tml
-CATEGORIES:Animation
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000034882@realalion.github.io
 DTSTAMP:20261127T150554Z
 CREATED:20261019T071228Z
@@ -2636,6 +2618,28 @@ DESCRIPTION:Comédie\n\nDe Léa Domenach\n\nEn 1480 et des poussières\, al
  cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=320833.html
 CATEGORIES:Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000032798@realalion.github.io
+DTSTAMP:20261211T215851Z
+CREATED:20261008T064216Z
+LAST-MODIFIED:20261211T215851Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🎬 Peleliu : Guerre au paradis
+DESCRIPTION:Animation · 1h44min\n\nDe Goro Kuji\n\nJapon\, 1944. 10 000 so
+ ldats japonais débarquent sur l'île de Peleliu. Tamaru\, un aspirant ma
+ ngaka de 21 ans est enrôlé malgré lui dans le conflit\, tout comme Yos
+ hiki avec qui il va se lier d'amitié. Ensemble\, ils s'accrochent à la 
+ vie au coeur de cette guerre d'usure. Isolés…\n\nAlloCiné : https://w
+ ww.allocine.fr/film/fichefilm_gen_cfilm=1000032798.html\n\nSortie officie
+ lle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032798.h
+ tml
+CATEGORIES:Animation
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4002,28 +4006,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000039766@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:🎬 Plus de bruit ! Mano Negra
-DESCRIPTION:Documentaire\, Musical\n\nDe David Dufresne\n\nÀ la fin des an
- nées 80\, le groupe Mano Negra surgit comme une déflagration. Emmené p
- ar Manu Chao\, ce collectif de gamins furieux et visionnaires impose un s
- on inédit. En seulement quatre albums et 5 ans d'existence\, le groupe r
- évolutionne le rock français et embrase les…\n\nAlloCiné : https://w
- ww.allocine.fr/film/fichefilm_gen_cfilm=1000039766.html\n\nSortie officie
- lle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039766.h
- tml
-CATEGORIES:Documentaire,Musical
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-318141@realalion.github.io
 DTSTAMP:20261130T071702Z
 CREATED:20261123T161812Z
@@ -4040,6 +4022,28 @@ DESCRIPTION:Drame · 1h23min\n\nDe Tommaso Usberti\n\nGuido\, âgé d'une v
  .allocine.fr/film/fichefilm_gen_cfilm=318141.html\n\nSortie officielle au
   cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=318141.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000019577@realalion.github.io
+DTSTAMP:20261211T215851Z
+CREATED:20261211T215851Z
+LAST-MODIFIED:20261211T215851Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Rose Of Nevada
+DESCRIPTION:Drame · 1h54min\n\nDe Mark Jenkin\n\nDans un village de pêche
+ urs\, un bateau apparaît mystérieusement dans le vieux port. La Rose de
+  Nevada\, perdue en mer avec tous ses hommes il y a 30 ans\, est de retou
+ r. Pour les quelques personnes qui s'en souviennent\, c'est un signe. La 
+ Rose of Nevada doit reprendre la mer\,…\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000019577.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019577.h
+ tml
 CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -4309,6 +4313,28 @@ DESCRIPTION:Drame\n\nDe François Busnel\n\nAu cœur des grands espaces\, u
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000030658.h
  tml
 CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000039766@realalion.github.io
+DTSTAMP:20261211T215851Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261211T215851Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎬 Plus de bruit ! Mano Negra
+DESCRIPTION:Documentaire\, Musical\n\nDe David Dufresne\n\nÀ la fin des an
+ nées 80\, le groupe Mano Negra surgit comme une déflagration. Emmené p
+ ar Manu Chao\, ce collectif de gamins furieux et visionnaires impose un s
+ on inédit. En seulement quatre albums et 5 ans d'existence\, le groupe r
+ évolutionne le rock français et embrase les…\n\nAlloCiné : https://w
+ ww.allocine.fr/film/fichefilm_gen_cfilm=1000039766.html\n\nSortie officie
+ lle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039766.h
+ tml
+CATEGORIES:Documentaire,Musical
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4609,20 +4635,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000055151@realalion.github.io
-DTSTAMP:20261211T071941Z
+DTSTAMP:20261211T215851Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T071941Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Soleil Noir
-DESCRIPTION:Divers · 1h15min\n\nDe Ana Dumitrescu\n\nSoleil Noir est un ph
- otographe star des réseaux sociaux. Lors du tournage d’un documentaire
-  sur lui\, Soleil Noir se dévoile petit à petit à la caméra\, laissan
- t transparaître un personnage avec des zones d’ombres et de noirceur. 
- Qui est vraiment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie offi
- cielle au cinéma en France.
+DESCRIPTION:Divers\n\nDe Ana Dumitrescu\n\nSoleil Noir est un photographe s
+ tar des réseaux sociaux. Lors du tournage d’un documentaire sur lui\, 
+ Soleil Noir se dévoile petit à petit à la caméra\, laissant transpara
+ ître un personnage avec des zones d’ombres et de noirceur. Qui est vra
+ iment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie officielle au c
+ inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.h
  tml
 CATEGORIES:Divers
@@ -4631,19 +4657,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037172@realalion.github.io
-DTSTAMP:20261211T071941Z
+DTSTAMP:20261211T215851Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T071941Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père
-DESCRIPTION:Drame · 1h49min\n\nDe Moshe Rosenthal\n\nAu milieu de la folie
-  de la fin des années 1980 et de la montée de l’épidémie de sida\, 
- Boaz\, 12 ans\, découvre un secret dévastateur concernant le père qu
- ’il idolâtre\, un secret qui menace de déchirer sa famille.\n\nAlloCi
- né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\
- nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Moshe Rosenthal\n\nAu milieu de la folie de la fin 
+ des années 1980 et de la montée de l’épidémie de sida\, Boaz\, 12 a
+ ns\, découvre un secret dévastateur concernant le père qu’il idolât
+ re\, un secret qui menace de déchirer sa famille.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.h
  tml
 CATEGORIES:Drame
@@ -4672,18 +4698,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000039956@realalion.github.io
-DTSTAMP:20261211T071941Z
+DTSTAMP:20261211T215851Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T071941Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Un homme à la mer
-DESCRIPTION:Comédie\, Drame · 1h56min\n\nDe Gael García Bernal\n\nLa vie
-  de Camilo\, maître-nageur cubain\, prend un tournant inattendu lorsqu
- ’il sauve de la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCi
- né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\
- nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie\, Drame\n\nDe Gael García Bernal\n\nLa vie de Camilo\
+ , maître-nageur cubain\, prend un tournant inattendu lorsqu’il sauve d
+ e la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.h
  tml
 CATEGORIES:Comédie,Drame
@@ -4692,20 +4718,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000044054@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261211T215851Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages
-DESCRIPTION:Comédie · 1h29min\n\nDe Céline Carridroit\, Aline Suter\n\nC
- et été\, Johanna reste à Genève. Elle partage son temps entre l’usi
- ne où elle assemble des montres de luxe\, ses amis et la vieille Coccine
- lle qu’elle retape avec une idée en tête : participer à une course e
- n Belgique. L’occasion de prendre sa revanche sur les machos de la…\n
- \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054
- .html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie\n\nDe Céline Carridroit\, Aline Suter\n\nCet été\, 
+ Johanna reste à Genève. Elle partage son temps entre l’usine où elle
+  assemble des montres de luxe\, ses amis et la vieille Coccinelle qu’el
+ le retape avec une idée en tête : participer à une course en Belgique.
+  L’occasion de prendre sa revanche sur les machos de la…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html\n\nSo
+ rtie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.h
  tml
 CATEGORIES:Comédie
@@ -4714,20 +4740,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-326225@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261211T215851Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261211T215851Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Winter of the Crow
-DESCRIPTION:Thriller · 1h52min\n\nDe Kasia Adamik\n\nDécembre 1981. Arriv
- ée à Varsovie pour donner une conférence\, Joan Andrews\, éminente pr
- ofesseure britannique\, découvre une ville calme en apparence. Mais au p
- etit matin\, tout bascule : la loi martiale est décrétée. Téléphones
-  coupés\, frontières fermées\, chars dans les rues...…\n\nAlloCiné 
- : https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie 
- officielle au cinéma en France.
+DESCRIPTION:Thriller\n\nDe Kasia Adamik\n\nDécembre 1981. Arrivée à Vars
+ ovie pour donner une conférence\, Joan Andrews\, éminente professeure b
+ ritannique\, découvre une ville calme en apparence. Mais au petit matin\
+ , tout bascule : la loi martiale est décrétée. Téléphones coupés\, 
+ frontières fermées\, chars dans les rues...…\n\nAlloCiné : https://w
+ ww.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie officielle 
+ au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html
 CATEGORIES:Thriller
 TRANSP:TRANSPARENT
@@ -4812,24 +4838,6 @@ DESCRIPTION:Documentaire\n\nDe Paloma Moritz\, Cyril Dion\n\nReprenons le p
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056548.h
  tml
 CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000027465@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
-SUMMARY:🎬 Fief
-DESCRIPTION:Drame\n\nDe Thomas Vernay\n\nAlloCiné : https://www.allocine.f
- r/film/fichefilm_gen_cfilm=1000027465.html\n\nSortie officielle au ciném
- a en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027465.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5755,6 +5763,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000027465@realalion.github.io
+DTSTAMP:20261211T215851Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261211T215851Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🎬 Fief
+DESCRIPTION:Drame\n\nDe Thomas Vernay\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000027465.html\n\nSortie officielle au ciném
+ a en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027465.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000030646@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6396,6 +6422,27 @@ DESCRIPTION:Action\, Aventure\, Comédie\n\nDe Wes Ball\n\nAdaptation du je
  ce.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=223110.html
 CATEGORIES:Action,Aventure,Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-313309@realalion.github.io
+DTSTAMP:20261211T215851Z
+CREATED:20261211T215851Z
+LAST-MODIFIED:20261211T215851Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 Un talent pour le crime
+DESCRIPTION:Drame\, Policier\n\nDe Anton Corbijn\n\nPatricia Highsmith\, re
+ ine incontestée du roman policier\, vit recluse dans les Alpes suisses d
+ epuis des années. Sa maison d’édition missionne un de ses employés\,
+  Edward Ridgeway\, pour la convaincre d’écrire un dernier livre mettan
+ t en scène son personnage fétiche : Tom Ripley.…\n\nAlloCiné : https
+ ://www.allocine.fr/film/fichefilm_gen_cfilm=313309.html\n\nSortie officie
+ lle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=313309.html
+CATEGORIES:Drame,Policier
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

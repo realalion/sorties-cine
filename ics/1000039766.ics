@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000039766-2027-02-24@realalion.github.io
-DTSTAMP:20261211T071941Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
+UID:sortie-cine-1000039766-2027-03-03@realalion.github.io
+DTSTAMP:20261211T215851Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Plus de bruit ! Mano Negra — sortie ciné
 DESCRIPTION:Documentaire\, Musical\n\nÀ la fin des années 80\, le groupe 
  Mano Negra surgit comme une déflagration. Emmené par Manu Chao\, ce col

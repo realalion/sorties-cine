@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000019577-2027-02-24@realalion.github.io
+DTSTAMP:20261211T215851Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Rose Of Nevada — sortie ciné
+DESCRIPTION:Drame · 1h54min\n\nDans un village de pêcheurs\, un bateau ap
+ paraît mystérieusement dans le vieux port. La Rose de Nevada\, perdue e
+ n mer avec tous ses hommes il y a 30 ans\, est de retour. Pour les quelqu
+ es personnes qui s'en souviennent\, c'est un signe. La Rose of Nevada doi
+ t reprendre la mer\,…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfi
+ lm=1000019577.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019577.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
