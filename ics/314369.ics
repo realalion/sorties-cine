@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-314369-2027-03-31@realalion.github.io
+DTSTAMP:20261212T071744Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 J’oublierai ton nom — sortie ciné
+DESCRIPTION:Drame\, Fantastique\n\nIrène vit dans un petit village de mont
+ agne. Le jour\, elle est institutrice. La nuit\, elle traverse une fronti
+ ère et séduit des hommes tristes qu’elle ne revoit jamais. Mais lorsq
+ u’elle rencontre Terence\, un jeune homme en fuite\, Irène tombe éper
+ dument amoureuse. Elle ignore…\n\nhttps://www.allocine.fr/film/fichefil
+ m_gen_cfilm=314369.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=314369.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

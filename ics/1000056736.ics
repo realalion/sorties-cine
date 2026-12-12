@@ -5,12 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000056736-2027-02-17@realalion.github.io
-DTSTAMP:20261211T215851Z
+DTSTAMP:20261212T071744Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 L'Enfant du Sinaï — sortie ciné
-DESCRIPTION:Divers · 1h18min\n\nhttps://www.allocine.fr/film/fichefilm_gen
- _cfilm=1000056736.html
+DESCRIPTION:Divers · 1h18min\n\nDans les montagnes reculées du Sinaï\, J
+ arah\, 9 ans\, est envoyé contre son gré chez un chamelier pour devenir
+  enfant-jockey. À la fois aventure initiatique et quête intime\, Loup B
+ ureau nous plonge à hauteur d'enfant dans une société bédouine en ple
+ ine mutation.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000056
+ 736.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

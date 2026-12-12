@@ -1351,19 +1351,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000028341@realalion.github.io
-DTSTAMP:20261105T061113Z
+DTSTAMP:20261212T071744Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261105T061113Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 En haut de la pile
-DESCRIPTION:Comédie dramatique\n\nDe Louis-Julien Petit\n\nArthur et Maxim
- e rêvent d’être parents\, quitte à devenir hors la loi. Leurs proche
- s décident de s’en mêler\, chacun avec ses convictions et ses idées.
- ... Le problème\, c'est qu'elles ne sont pas toutes bonnes !\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028341.html\n\n
- Sortie officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h41min\n\nDe Louis-Julien Petit\n\nArth
+ ur et Maxime rêvent d’être parents\, quitte à devenir hors la loi. L
+ eurs proches décident de s’en mêler\, chacun avec ses convictions et 
+ ses idées.... Le problème\, c'est qu'elles ne sont pas toutes bonnes !\
+ n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100002834
+ 1.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028341.h
  tml
 CATEGORIES:Comédie dramatique
@@ -3580,16 +3580,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000056736@realalion.github.io
-DTSTAMP:20261210T205420Z
+DTSTAMP:20261212T071744Z
 CREATED:20261210T205420Z
-LAST-MODIFIED:20261210T205420Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 L'Enfant du Sinaï
-DESCRIPTION:Divers · 1h18min\n\nDe Loup Bureau\n\nAlloCiné : https://www.
- allocine.fr/film/fichefilm_gen_cfilm=1000056736.html\n\nSortie officielle
-  au cinéma en France.
+DESCRIPTION:Divers · 1h18min\n\nDe Loup Bureau\n\nDans les montagnes recul
+ ées du Sinaï\, Jarah\, 9 ans\, est envoyé contre son gré chez un cham
+ elier pour devenir enfant-jockey. À la fois aventure initiatique et quê
+ te intime\, Loup Bureau nous plonge à hauteur d'enfant dans une sociét
+ é bédouine en pleine mutation.\n\nAlloCiné : https://www.allocine.fr/f
+ ilm/fichefilm_gen_cfilm=1000056736.html\n\nSortie officielle au cinéma e
+ n France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.h
  tml
 CATEGORIES:Divers
@@ -4635,20 +4639,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000055151@realalion.github.io
-DTSTAMP:20261211T215851Z
+DTSTAMP:20261212T071744Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T215851Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Soleil Noir
-DESCRIPTION:Divers\n\nDe Ana Dumitrescu\n\nSoleil Noir est un photographe s
- tar des réseaux sociaux. Lors du tournage d’un documentaire sur lui\, 
- Soleil Noir se dévoile petit à petit à la caméra\, laissant transpara
- ître un personnage avec des zones d’ombres et de noirceur. Qui est vra
- iment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https://www.alloc
- ine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie officielle au c
- inéma en France.
+DESCRIPTION:Divers · 1h15min\n\nDe Ana Dumitrescu\n\nSoleil Noir est un ph
+ otographe star des réseaux sociaux. Lors du tournage d’un documentaire
+  sur lui\, Soleil Noir se dévoile petit à petit à la caméra\, laissan
+ t transparaître un personnage avec des zones d’ombres et de noirceur. 
+ Qui est vraiment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https:
+ //www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie offi
+ cielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.h
  tml
 CATEGORIES:Divers
@@ -4657,19 +4661,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037172@realalion.github.io
-DTSTAMP:20261211T215851Z
+DTSTAMP:20261212T071744Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T215851Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père
-DESCRIPTION:Drame\n\nDe Moshe Rosenthal\n\nAu milieu de la folie de la fin 
- des années 1980 et de la montée de l’épidémie de sida\, Boaz\, 12 a
- ns\, découvre un secret dévastateur concernant le père qu’il idolât
- re\, un secret qui menace de déchirer sa famille.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame · 1h49min\n\nDe Moshe Rosenthal\n\nAu milieu de la folie
+  de la fin des années 1980 et de la montée de l’épidémie de sida\, 
+ Boaz\, 12 ans\, découvre un secret dévastateur concernant le père qu
+ ’il idolâtre\, un secret qui menace de déchirer sa famille.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.h
  tml
 CATEGORIES:Drame
@@ -4698,18 +4702,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000039956@realalion.github.io
-DTSTAMP:20261211T215851Z
+DTSTAMP:20261212T071744Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T215851Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Un homme à la mer
-DESCRIPTION:Comédie\, Drame\n\nDe Gael García Bernal\n\nLa vie de Camilo\
- , maître-nageur cubain\, prend un tournant inattendu lorsqu’il sauve d
- e la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Comédie\, Drame · 1h56min\n\nDe Gael García Bernal\n\nLa vie
+  de Camilo\, maître-nageur cubain\, prend un tournant inattendu lorsqu
+ ’il sauve de la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.h
  tml
 CATEGORIES:Comédie,Drame
@@ -4718,20 +4722,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000044054@realalion.github.io
-DTSTAMP:20261211T215851Z
+DTSTAMP:20261212T071744Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T215851Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages
-DESCRIPTION:Comédie\n\nDe Céline Carridroit\, Aline Suter\n\nCet été\, 
- Johanna reste à Genève. Elle partage son temps entre l’usine où elle
-  assemble des montres de luxe\, ses amis et la vieille Coccinelle qu’el
- le retape avec une idée en tête : participer à une course en Belgique.
-  L’occasion de prendre sa revanche sur les machos de la…\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html\n\nSo
- rtie officielle au cinéma en France.
+DESCRIPTION:Comédie · 1h29min\n\nDe Céline Carridroit\, Aline Suter\n\nC
+ et été\, Johanna reste à Genève. Elle partage son temps entre l’usi
+ ne où elle assemble des montres de luxe\, ses amis et la vieille Coccine
+ lle qu’elle retape avec une idée en tête : participer à une course e
+ n Belgique. L’occasion de prendre sa revanche sur les machos de la…\n
+ \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054
+ .html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.h
  tml
 CATEGORIES:Comédie
@@ -4740,20 +4744,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-326225@realalion.github.io
-DTSTAMP:20261211T215851Z
+DTSTAMP:20261212T071744Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261211T215851Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Winter of the Crow
-DESCRIPTION:Thriller\n\nDe Kasia Adamik\n\nDécembre 1981. Arrivée à Vars
- ovie pour donner une conférence\, Joan Andrews\, éminente professeure b
- ritannique\, découvre une ville calme en apparence. Mais au petit matin\
- , tout bascule : la loi martiale est décrétée. Téléphones coupés\, 
- frontières fermées\, chars dans les rues...…\n\nAlloCiné : https://w
- ww.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie officielle 
- au cinéma en France.
+DESCRIPTION:Thriller · 1h52min\n\nDe Kasia Adamik\n\nDécembre 1981. Arriv
+ ée à Varsovie pour donner une conférence\, Joan Andrews\, éminente pr
+ ofesseure britannique\, découvre une ville calme en apparence. Mais au p
+ etit matin\, tout bascule : la loi martiale est décrétée. Téléphones
+  coupés\, frontières fermées\, chars dans les rues...…\n\nAlloCiné 
+ : https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie 
+ officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html
 CATEGORIES:Thriller
 TRANSP:TRANSPARENT
@@ -5360,20 +5364,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013719@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261212T071744Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Tu me diras
 DESCRIPTION:Drame\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kaboul. Tous les
   Occidentaux quittent le pays après l'arrivée des Talibans. Michael Le 
- Guen\, Major du RAID\, en charge de la sécurité de l'Ambassade de Franc
- e\, décide de rester pour sauver Marwa\, la fille de 11 ans de ses amis 
- Afghans qui viennent d'être tués par…\n\nAlloCiné : https://www.allo
- cine.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie officielle au 
- cinéma en France.
+ Guen\, sous-officier du Raid\, en charge de la sécurité de l'Ambassade 
+ de France\, décide de rester pour sauver Marwa\, la fille de 11 ans de s
+ es amis Afghans qui viennent d'être…\n\nAlloCiné : https://www.alloci
+ ne.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie officielle au ci
+ néma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.h
  tml
 CATEGORIES:Drame
@@ -5424,28 +5428,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000043418@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:🎬 H24
-DESCRIPTION:Comédie\n\nDe Frank Bellocq\n\nPour éviter d’aller en priso
- n\, Mélanie\, jeune femme impulsive et sans filtre\, est forcée de suiv
- re une formation d’aide-soignante. Problème\, elle tourne de l’œil 
- à la moindre piqûre et à la moindre goutte de sang. Après une énièm
- e maladresse\, elle n’a d’autre choix que…\n\nAlloCiné : https://w
- ww.allocine.fr/film/fichefilm_gen_cfilm=1000043418.html\n\nSortie officie
- lle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043418.h
- tml
-CATEGORIES:Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000044861@realalion.github.io
 DTSTAMP:20261203T050255Z
 CREATED:20261123T161812Z
@@ -5462,6 +5444,27 @@ DESCRIPTION:Animation\n\nDe Louise Bagnall\n\nUn garçon de 7 ans passe l'
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044861.h
  tml
 CATEGORIES:Animation
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-314369@realalion.github.io
+DTSTAMP:20261212T071744Z
+CREATED:20261212T071744Z
+LAST-MODIFIED:20261212T071744Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 J’oublierai ton nom
+DESCRIPTION:Drame\, Fantastique\n\nDe Yann Gonzalez\n\nIrène vit dans un p
+ etit village de montagne. Le jour\, elle est institutrice. La nuit\, elle
+  traverse une frontière et séduit des hommes tristes qu’elle ne revoi
+ t jamais. Mais lorsqu’elle rencontre Terence\, un jeune homme en fuite\
+ , Irène tombe éperdument amoureuse. Elle ignore…\n\nAlloCiné : https
+ ://www.allocine.fr/film/fichefilm_gen_cfilm=314369.html\n\nSortie officie
+ lle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=314369.html
+CATEGORIES:Drame,Fantastique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5483,6 +5486,28 @@ DESCRIPTION:Documentaire\n\nDe Guillaume Massart\n\nOuvrir une porte. Gére
  inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=325263.html
 CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000043418@realalion.github.io
+DTSTAMP:20261212T071744Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261212T071744Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 La Perle rare
+DESCRIPTION:Comédie\n\nDe Frank Bellocq\n\nPour éviter d’aller en priso
+ n\, Mélanie\, jeune femme impulsive et sans filtre\, est forcée de suiv
+ re une formation d’aide-soignante. Problème\, elle tourne de l’œil 
+ à la moindre piqûre et à la moindre goutte de sang. Après une énièm
+ e maladresse\, elle n’a d’autre choix que…\n\nAlloCiné : https://w
+ ww.allocine.fr/film/fichefilm_gen_cfilm=1000043418.html\n\nSortie officie
+ lle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043418.h
+ tml
+CATEGORIES:Comédie
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6846,17 +6871,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000022350@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261212T071744Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261212T071744Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:🎬 Dragons 2
-DESCRIPTION:Aventure\, Fantastique\n\nDe Dean DeBlois\n\nLe deuxième volet
-  de Dragons en live-action.\n\nAlloCiné : https://www.allocine.fr/film/f
- ichefilm_gen_cfilm=1000022350.html\n\nSortie officielle au cinéma en Fra
- nce.
+DESCRIPTION:Aventure\, Fantastique\n\nDe Dean DeBlois\n\nDeux ans après av
+ oir pacifié Vikings et dragons\, Harold (Mason Thames)\, Krokmou\, Astri
+ d (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l
+ ’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à 
+ préparer Harold à sa succession\, même si le jeune…\n\nAlloCiné : h
+ ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html\n\nSortie
+  officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.h
  tml
 CATEGORIES:Aventure,Fantastique

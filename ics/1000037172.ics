@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000037172-2027-03-10@realalion.github.io
-DTSTAMP:20261211T215851Z
+DTSTAMP:20261212T071744Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père — sortie ciné
-DESCRIPTION:Drame\n\nAu milieu de la folie de la fin des années 1980 et de
-  la montée de l’épidémie de sida\, Boaz\, 12 ans\, découvre un secr
- et dévastateur concernant le père qu’il idolâtre\, un secret qui men
- ace de déchirer sa famille.\n\nhttps://www.allocine.fr/film/fichefilm_ge
- n_cfilm=1000037172.html
+DESCRIPTION:Drame · 1h49min\n\nAu milieu de la folie de la fin des années
+  1980 et de la montée de l’épidémie de sida\, Boaz\, 12 ans\, décou
+ vre un secret dévastateur concernant le père qu’il idolâtre\, un sec
+ ret qui menace de déchirer sa famille.\n\nhttps://www.allocine.fr/film/f
+ ichefilm_gen_cfilm=1000037172.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

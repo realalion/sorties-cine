@@ -884,7 +884,7 @@
   },
   "1000013719": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "Tu me diras",
@@ -897,7 +897,7 @@
      "Radu Mihaileanu"
     ],
     "cast": [],
-    "synopsis": "Août 2021, à Kaboul. Tous les Occidentaux quittent le pays après l'arrivée des Talibans. Michael Le Guen, Major du RAID, en charge de la sécurité de l'Ambassade de France, décide de rester pour sauver Marwa, la fille de 11 ans de ses amis Afghans qui viennent d'être tués par…",
+    "synopsis": "Août 2021, à Kaboul. Tous les Occidentaux quittent le pays après l'arrivée des Talibans. Michael Le Guen, sous-officier du Raid, en charge de la sécurité de l'Ambassade de France, décide de rester pour sauver Marwa, la fille de 11 ans de ses amis Afghans qui viennent d'être…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.html"
    },
    "inFeed": true
@@ -2182,7 +2182,7 @@
   },
   "1000022350": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "Dragons 2",
@@ -2196,7 +2196,7 @@
      "Dean DeBlois"
     ],
     "cast": [],
-    "synopsis": "Le deuxième volet de Dragons en live-action.",
+    "synopsis": "Deux ans après avoir pacifié Vikings et dragons, Harold (Mason Thames), Krokmou, Astrid (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à préparer Harold à sa succession, même si le jeune…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html"
    },
    "inFeed": true
@@ -3524,7 +3524,7 @@
   },
   "1000028341": {
    "created": "20261105T061113Z",
-   "modified": "20261105T061113Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "En haut de la pile",
@@ -3532,7 +3532,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Louis-Julien Petit"
     ],
@@ -5102,7 +5102,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261211T215851Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5110,7 +5110,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h49min",
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5681,7 +5681,7 @@
   },
   "1000039956": {
    "created": "20261123T161812Z",
-   "modified": "20261211T215851Z",
+   "modified": "20261212T071744Z",
    "sequence": 1,
    "fields": {
     "title": "Un homme à la mer",
@@ -5690,7 +5690,7 @@
      "Comédie",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h56min",
     "directors": [
      "Gael García Bernal"
     ],
@@ -6125,10 +6125,10 @@
   },
   "1000043418": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
-    "title": "H24",
+    "title": "La Perle rare",
     "releaseDate": "2027-03-31",
     "genres": [
      "Comédie"
@@ -6287,7 +6287,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261211T215851Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6295,7 +6295,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h29min",
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -8210,7 +8210,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261211T215851Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8218,7 +8218,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": null,
+    "duration": "1h15min",
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -8477,7 +8477,7 @@
   },
   "1000056736": {
    "created": "20261210T205420Z",
-   "modified": "20261210T205420Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "L'Enfant du Sinaï",
@@ -8490,7 +8490,7 @@
      "Loup Bureau"
     ],
     "cast": [],
-    "synopsis": "",
+    "synopsis": "Dans les montagnes reculées du Sinaï, Jarah, 9 ans, est envoyé contre son gré chez un chamelier pour devenir enfant-jockey. À la fois aventure initiatique et quête intime, Loup Bureau nous plonge à hauteur d'enfant dans une société bédouine en pleine mutation.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.html"
    },
    "inFeed": true
@@ -10380,6 +10380,27 @@
    },
    "inFeed": true
   },
+  "314369": {
+   "created": "20261212T071744Z",
+   "modified": "20261212T071744Z",
+   "sequence": 0,
+   "fields": {
+    "title": "J’oublierai ton nom",
+    "releaseDate": "2027-03-31",
+    "genres": [
+     "Drame",
+     "Fantastique"
+    ],
+    "duration": null,
+    "directors": [
+     "Yann Gonzalez"
+    ],
+    "cast": [],
+    "synopsis": "Irène vit dans un petit village de montagne. Le jour, elle est institutrice. La nuit, elle traverse une frontière et séduit des hommes tristes qu’elle ne revoit jamais. Mais lorsqu’elle rencontre Terence, un jeune homme en fuite, Irène tombe éperdument amoureuse. Elle ignore…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=314369.html"
+   },
+   "inFeed": true
+  },
   "314882": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",
@@ -11149,7 +11170,7 @@
   },
   "326225": {
    "created": "20261123T161812Z",
-   "modified": "20261211T215851Z",
+   "modified": "20261212T071744Z",
    "sequence": 0,
    "fields": {
     "title": "Winter of the Crow",
@@ -11157,7 +11178,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": null,
+    "duration": "1h52min",
     "directors": [
      "Kasia Adamik"
     ],
