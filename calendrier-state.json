@@ -5891,6 +5891,26 @@
    },
    "inFeed": true
   },
+  "1000041408": {
+   "created": "20261213T071739Z",
+   "modified": "20261213T071739Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Zone grise",
+    "releaseDate": "2027-02-10",
+    "genres": [
+     "Documentaire"
+    ],
+    "duration": "1h15min",
+    "directors": [
+     "Liza Guillamot"
+    ],
+    "cast": [],
+    "synopsis": "Tourné en huis clos dans une école de police, Zone Grise interroge la vocation de jeunes recrues qui ont choisi de servir la population. Élèves et formateur·ices sont tenu·es au devoir de réserve et ne souhaitent pas être identifiables. Leurs visages ont donc été modifiés par…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041408.html"
+   },
+   "inFeed": true
+  },
   "1000041526": {
    "created": "20261123T161812Z",
    "modified": "20261123T161812Z",
