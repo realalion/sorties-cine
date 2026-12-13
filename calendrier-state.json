@@ -5681,7 +5681,7 @@
   },
   "1000039956": {
    "created": "20261123T161812Z",
-   "modified": "20261212T204435Z",
+   "modified": "20261213T195711Z",
    "sequence": 1,
    "fields": {
     "title": "Un homme à la mer",
@@ -5690,7 +5690,7 @@
      "Comédie",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h56min",
     "directors": [
      "Gael García Bernal"
     ],
@@ -10362,7 +10362,7 @@
   },
   "313959": {
    "created": "20261123T161812Z",
-   "modified": "20261212T204435Z",
+   "modified": "20261213T195711Z",
    "sequence": 0,
    "fields": {
     "title": "Le Bonheur est dans la lutte",
@@ -10370,7 +10370,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h36min",
     "directors": [
      "Olivier Besancenot"
     ],
