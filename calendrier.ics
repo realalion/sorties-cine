@@ -1734,14 +1734,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000049433@realalion.github.io
-DTSTAMP:20261201T235345Z
+DTSTAMP:20261214T224109Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261201T235345Z
+LAST-MODIFIED:20261214T224109Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Everest: The Other Side
-DESCRIPTION:Documentaire · 1h55min\n\nDe Jimmy Chin (III)\, Elizabeth Chai
+DESCRIPTION:Documentaire · 2h00min\n\nDe Jimmy Chin (III)\, Elizabeth Chai
   Vasarhelyi\n\nLes skieurs-alpinistes de haut niveau Jim Morrison et Hila
  ree Nelson sont tombés profondément amoureux alors qu’ils s’imposai
  ent au sommet de leur discipline. Leur ambition s’est muée en un rêve
@@ -1860,14 +1860,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000024109@realalion.github.io
-DTSTAMP:20261112T072128Z
+DTSTAMP:20261214T224109Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
+LAST-MODIFIED:20261214T224109Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Le Faux Soir
-DESCRIPTION:Comédie\, Historique · 2h12min\n\nDe Michaël R. Roskam\n\n19
+DESCRIPTION:Comédie\, Historique · 2h15min\n\nDe Michaël R. Roskam\n\n19
  43. Les Nazis occupent la Belgique et font du quotidien national Le Soir 
  leur outil de propagande. Alors qu’il est interdit de commémorer le 11
   novembre\, un groupe de résistants a une idée folle : et si\, pour rem
@@ -3689,20 +3689,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000004480@realalion.github.io
-DTSTAMP:20261205T071635Z
+DTSTAMP:20261214T224109Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261205T071635Z
+LAST-MODIFIED:20261214T224109Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 Le Clan des Fairbank
-DESCRIPTION:Comédie\, Thriller\n\nDe Guy Ritchie\n\nDévorés par l’avid
- ité\, les Fairbank et leur entourage se livrent une guerre de succession
-  impitoyable.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_c
- film=1000004480.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Action\, Thriller\n\nDe Guy Ritchie\n\nDévorés par l’avidit
+ é\, les Fairbank et leur entourage se livrent une guerre de succession i
+ mpitoyable.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfi
+ lm=1000004480.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004480.h
  tml
-CATEGORIES:Comédie,Thriller
+CATEGORIES:Action,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4744,20 +4744,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000044054@realalion.github.io
-DTSTAMP:20261214T072210Z
+DTSTAMP:20261214T224109Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261214T072210Z
+LAST-MODIFIED:20261214T224109Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages
-DESCRIPTION:Comédie · 1h29min\n\nDe Céline Carridroit\, Aline Suter\n\nC
- et été\, Johanna reste à Genève. Elle partage son temps entre l’usi
- ne où elle assemble des montres de luxe\, ses amis et la vieille Coccine
- lle qu’elle retape avec une idée en tête : participer à une course e
- n Belgique. L’occasion de prendre sa revanche sur les machos de la…\n
- \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054
- .html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie\n\nDe Céline Carridroit\, Aline Suter\n\nCet été\, 
+ Johanna reste à Genève. Elle partage son temps entre l’usine où elle
+  assemble des montres de luxe\, ses amis et la vieille Coccinelle qu’el
+ le retape avec une idée en tête : participer à une course en Belgique.
+  L’occasion de prendre sa revanche sur les machos de la…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html\n\nSo
+ rtie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.h
  tml
 CATEGORIES:Comédie
@@ -4766,20 +4766,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-326225@realalion.github.io
-DTSTAMP:20261214T072210Z
+DTSTAMP:20261214T224109Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261214T072210Z
+LAST-MODIFIED:20261214T224109Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Winter of the Crow
-DESCRIPTION:Thriller · 1h52min\n\nDe Kasia Adamik\n\nDécembre 1981. Arriv
- ée à Varsovie pour donner une conférence\, Joan Andrews\, éminente pr
- ofesseure britannique\, découvre une ville calme en apparence. Mais au p
- etit matin\, tout bascule : la loi martiale est décrétée. Téléphones
-  coupés\, frontières fermées\, chars dans les rues...…\n\nAlloCiné 
- : https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie 
- officielle au cinéma en France.
+DESCRIPTION:Thriller\n\nDe Kasia Adamik\n\nDécembre 1981. Arrivée à Vars
+ ovie pour donner une conférence\, Joan Andrews\, éminente professeure b
+ ritannique\, découvre une ville calme en apparence. Mais au petit matin\
+ , tout bascule : la loi martiale est décrétée. Téléphones coupés\, 
+ frontières fermées\, chars dans les rues...…\n\nAlloCiné : https://w
+ ww.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie officielle 
+ au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html
 CATEGORIES:Thriller
 TRANSP:TRANSPARENT

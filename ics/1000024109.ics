@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000024109-2027-01-13@realalion.github.io
-DTSTAMP:20261214T072210Z
+DTSTAMP:20261214T224109Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Le Faux Soir — sortie ciné
-DESCRIPTION:Comédie\, Historique · 2h12min\n\n1943. Les Nazis occupent la
+DESCRIPTION:Comédie\, Historique · 2h15min\n\n1943. Les Nazis occupent la
   Belgique et font du quotidien national Le Soir leur outil de propagande.
   Alors qu’il est interdit de commémorer le 11 novembre\, un groupe de 
  résistants a une idée folle : et si\, pour remonter le moral des Belges

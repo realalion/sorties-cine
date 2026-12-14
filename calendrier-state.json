@@ -189,13 +189,13 @@
   },
   "1000004480": {
    "created": "20261123T161812Z",
-   "modified": "20261205T071635Z",
+   "modified": "20261214T224109Z",
    "sequence": 0,
    "fields": {
     "title": "Le Clan des Fairbank",
     "releaseDate": "2027-02-17",
     "genres": [
-     "Comédie",
+     "Action",
      "Thriller"
     ],
     "duration": null,
@@ -2639,7 +2639,7 @@
   },
   "1000024109": {
    "created": "20261112T072128Z",
-   "modified": "20261112T072128Z",
+   "modified": "20261214T224109Z",
    "sequence": 0,
    "fields": {
     "title": "Le Faux Soir",
@@ -2648,7 +2648,7 @@
      "Comédie",
      "Historique"
     ],
-    "duration": "2h12min",
+    "duration": "2h15min",
     "directors": [
      "Michaël R. Roskam"
     ],
@@ -6307,7 +6307,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261214T072210Z",
+   "modified": "20261214T224109Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6315,7 +6315,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": "1h29min",
+    "duration": null,
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -7331,7 +7331,7 @@
   },
   "1000049433": {
    "created": "20261112T072128Z",
-   "modified": "20261201T235345Z",
+   "modified": "20261214T224109Z",
    "sequence": 0,
    "fields": {
     "title": "Everest: The Other Side",
@@ -7339,7 +7339,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "1h55min",
+    "duration": "2h00min",
     "directors": [
      "Jimmy Chin (III)",
      "Elizabeth Chai Vasarhelyi"
@@ -11190,7 +11190,7 @@
   },
   "326225": {
    "created": "20261123T161812Z",
-   "modified": "20261214T072210Z",
+   "modified": "20261214T224109Z",
    "sequence": 0,
    "fields": {
     "title": "Winter of the Crow",
@@ -11198,7 +11198,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": "1h52min",
+    "duration": null,
     "directors": [
      "Kasia Adamik"
     ],
