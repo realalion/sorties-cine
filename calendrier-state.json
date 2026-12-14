@@ -6307,7 +6307,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261212T204435Z",
+   "modified": "20261214T072210Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6315,7 +6315,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h29min",
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -11190,7 +11190,7 @@
   },
   "326225": {
    "created": "20261123T161812Z",
-   "modified": "20261212T204435Z",
+   "modified": "20261214T072210Z",
    "sequence": 0,
    "fields": {
     "title": "Winter of the Crow",
@@ -11198,7 +11198,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": null,
+    "duration": "1h52min",
     "directors": [
      "Kasia Adamik"
     ],
