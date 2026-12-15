@@ -842,7 +842,7 @@
   },
   "1000013602": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082216Z",
+   "modified": "20261215T082353Z",
    "sequence": 0,
    "fields": {
     "title": "Criature",
@@ -850,7 +850,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h41min",
+    "duration": null,
     "directors": [
      "Cécile Allegra"
     ],
@@ -7331,7 +7331,7 @@
   },
   "1000049433": {
    "created": "20261112T072128Z",
-   "modified": "20261215T082216Z",
+   "modified": "20261215T082353Z",
    "sequence": 0,
    "fields": {
     "title": "Everest: The Other Side",
@@ -7339,7 +7339,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "1h55min",
+    "duration": "2h00min",
     "directors": [
      "Jimmy Chin (III)",
      "Elizabeth Chai Vasarhelyi"

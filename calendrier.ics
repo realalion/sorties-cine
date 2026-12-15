@@ -1734,14 +1734,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000049433@realalion.github.io
-DTSTAMP:20261215T082216Z
+DTSTAMP:20261215T082353Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261215T082216Z
+LAST-MODIFIED:20261215T082353Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Everest: The Other Side
-DESCRIPTION:Documentaire · 1h55min\n\nDe Jimmy Chin (III)\, Elizabeth Chai
+DESCRIPTION:Documentaire · 2h00min\n\nDe Jimmy Chin (III)\, Elizabeth Chai
   Vasarhelyi\n\nLes skieurs-alpinistes de haut niveau Jim Morrison et Hila
  ree Nelson sont tombés profondément amoureux alors qu’ils s’imposai
  ent au sommet de leur discipline. Leur ambition s’est muée en un rêve
@@ -4517,18 +4517,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013602@realalion.github.io
-DTSTAMP:20261215T082216Z
+DTSTAMP:20261215T082353Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261215T082216Z
+LAST-MODIFIED:20261215T082353Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Criature
-DESCRIPTION:Drame · 1h41min\n\nDe Cécile Allegra\n\nUn travailleur social
-  se consacre à la réinsertion d’enfants qui ont abandonné l’école
-  dans les rues de Naples grâce aux arts du cirque.\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.html\n\nSortie offi
- cielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Cécile Allegra\n\nUn travailleur social se consacr
+ e à la réinsertion d’enfants qui ont abandonné l’école dans les r
+ ues de Naples grâce aux arts du cirque.\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000013602.html\n\nSortie officielle au c
+ inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.h
  tml
 CATEGORIES:Drame
