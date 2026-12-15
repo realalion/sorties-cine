@@ -72,9 +72,16 @@ def parse_week(html: str, week_date: date, window: tuple[date, date] | None = No
         url, fid, title = title_m.group(1), title_m.group(2), clean_text(title_m.group(3))
         date_m = re.search(r'<span class="[^"]*\bdate\b[^"]*"[^>]*>([^<]+)</span>', c)
         if not date_m:
-            continue
-        release = parse_fr_date(date_m.group(1))
-        if release != week_date:
+            # Carte « Date de sortie inconnue » sur l'agenda alors que la fiche
+            # affiche encore une date (ex. Lapin noir, lapin blanc, 15/12/2026).
+            # On garde la carte sans date ; la fiche officielle tranche ensuite.
+            if "inconnue" in c.lower():
+                release = None
+            else:
+                continue
+        else:
+            release = parse_fr_date(date_m.group(1))
+        if release is not None and release != week_date:
             in_window = (
                 window is not None
                 and release is not None
@@ -103,7 +110,7 @@ def parse_week(html: str, week_date: date, window: tuple[date, date] | None = No
             {
                 "id": fid,
                 "title": title,
-                "releaseDate": release.isoformat(),
+                "releaseDate": release.isoformat() if release else None,
                 "genres": genres,
                 "duration": None,
                 "synopsis": synopsis,
@@ -602,6 +609,20 @@ def fetch_all(*, enrich_details: bool = True) -> list[dict]:
         for f in films:
             official = official_dates.get(f["id"])
             if official is None:
+                if f["releaseDate"]:
+                    kept.append(f)
+                else:
+                    print(f"skip: {f['title']} ({f['id']}) sans date (agenda et fiche)")
+                continue
+            if not f["releaseDate"]:
+                if official < start or official > end_cap:
+                    print(
+                        f"skip: {f['title']} ({f['id']}) agenda sans date, "
+                        f"fiche {official.isoformat()} hors fenêtre"
+                    )
+                    continue
+                print(f"date fiche: {f['title']} agenda sans date -> {official.isoformat()}")
+                f["releaseDate"] = official.isoformat()
                 kept.append(f)
                 continue
             if official < keep_from:
