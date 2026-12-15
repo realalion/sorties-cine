@@ -2139,28 +2139,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000029952@realalion.github.io
-DTSTAMP:20261215T082216Z
-CREATED:20261119T071407Z
-LAST-MODIFIED:20261215T082216Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🎬 Lapin noir\, lapin blanc
-DESCRIPTION:Drame · 2h19min\n\nDe Shahram Mokri\n\nLe tournage du remake d
- 'une scène culte d'une série iranienne prend une tournure angoissante l
- orsqu'il apparaît que l'arme prévue n'est pas factice et chargée. Une 
- mystérieuse jeune femme réclame une audition\, tandis que Sara\, rescap
- ée d'un accident de voiture\, découvre que…\n\nAlloCiné : https://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=1000029952.html\n\nSortie officiel
- le au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029952.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000023483@realalion.github.io
 DTSTAMP:20261119T071407Z
 CREATED:20261119T071407Z
@@ -4473,20 +4451,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000030693@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261215T082516Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261215T082516Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 A Long Winter
-DESCRIPTION:Drame · 1h59min\n\nDe Andrew Haigh\n\nLouise\, la mère alcool
- ique de Mike et Tommy\, part après une dispute avec son mari Lester — 
- marchant avec son chien jusqu’à la maison de son frère Frank\, situé
- e à plusieurs kilomètres de là. Lorsqu’une tempête de neige éclate
-  et paralyse toute la région\, Lester et Mike…\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000030693.html\n\nSortie offici
- elle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Andrew Haigh\n\nLouise\, la mère alcoolique de Mik
+ e et Tommy\, part après une dispute avec son mari Lester — marchant av
+ ec son chien jusqu’à la maison de son frère Frank\, située à plusie
+ urs kilomètres de là. Lorsqu’une tempête de neige éclate et paralys
+ e toute la région\, Lester et Mike…\n\nAlloCiné : https://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000030693.html\n\nSortie officielle au cin
+ éma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000030693.h
  tml
 CATEGORIES:Drame
@@ -4574,21 +4552,39 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000008859@realalion.github.io
-DTSTAMP:20261210T072137Z
+UID:sortie-cine-1000026623@realalion.github.io
+DTSTAMP:20261215T082516Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261215T082516Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎬 La Malédiction des Tahu'a
+DESCRIPTION:Epouvante-horreur\n\nDe Benjamin Busnel\n\nAlloCiné : https://
+ www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.html\n\nSortie offici
+ elle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.h
+ tml
+CATEGORIES:Epouvante-horreur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000008859@realalion.github.io
+DTSTAMP:20261215T082516Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261215T082516Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 La Petite classe
-DESCRIPTION:Documentaire · 1h42min\n\nDe Laetitia Carton\n\nAlyzée\, Marw
- an\, Bloo\, Ilyes et leurs camarades ont deux ans. Ils découvrent les mo
- ts\, les autres\, et l'immense aventure de vivre ensemble. Dans leur peti
- te classe d’une école maternelle publique\, Katia\, leur enseignante\,
-  fait vivre la Communication Non Violente au quotidien.…\n\nAlloCiné :
-  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008859.html\n\nSort
- ie officielle au cinéma en France.
+DESCRIPTION:Documentaire\n\nDe Laetitia Carton\n\nAlyzée\, Marwan\, Bloo\,
+  Ilyes et leurs camarades ont deux ans. Ils découvrent les mots\, les au
+ tres\, et l'immense aventure de vivre ensemble. Dans leur petite classe d
+ ’une école maternelle publique\, Katia\, leur enseignante\, fait vivre
+  la Communication Non Violente au quotidien.…\n\nAlloCiné : https://ww
+ w.allocine.fr/film/fichefilm_gen_cfilm=1000008859.html\n\nSortie officiel
+ le au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008859.h
  tml
 CATEGORIES:Documentaire
@@ -4726,18 +4722,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000020045@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261215T082516Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261215T082516Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Un goût de cendres
-DESCRIPTION:Drame · 1h42min\n\nDe Diego Luna\n\nLucila\, une jeune femme d
- e 21 ans\, avec son frère Diego\, se rendent en Espagne pour retrouver l
- eur mère\, Isabel\, qui a émigré huit ans plus tôt à la recherche d'
- un avenir meilleur.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm
- _gen_cfilm=1000020045.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Diego Luna\n\nLucila\, une jeune femme de 21 ans\, 
+ avec son frère Diego\, se rendent en Espagne pour retrouver leur mère\,
+  Isabel\, qui a émigré huit ans plus tôt à la recherche d'un avenir m
+ eilleur.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=
+ 1000020045.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020045.h
  tml
 CATEGORIES:Drame
@@ -4746,18 +4742,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000039956@realalion.github.io
-DTSTAMP:20261213T195711Z
+DTSTAMP:20261215T082516Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261213T195711Z
+LAST-MODIFIED:20261215T082516Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Un homme à la mer
-DESCRIPTION:Comédie\, Drame · 1h56min\n\nDe Gael García Bernal\n\nLa vie
-  de Camilo\, maître-nageur cubain\, prend un tournant inattendu lorsqu
- ’il sauve de la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCi
- né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\
- nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie\, Drame\n\nDe Gael García Bernal\n\nLa vie de Camilo\
+ , maître-nageur cubain\, prend un tournant inattendu lorsqu’il sauve d
+ e la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.h
  tml
 CATEGORIES:Comédie,Drame
@@ -5283,24 +5279,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000026623@realalion.github.io
-DTSTAMP:20261215T082216Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261215T082216Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
-SUMMARY:🎬 La Malédiction des Tahu'a
-DESCRIPTION:Epouvante-horreur\n\nDe Benjamin Busnel\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.html\n\nSortie offici
- elle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.h
- tml
-CATEGORIES:Epouvante-horreur
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000029992@realalion.github.io
 DTSTAMP:20261125T153706Z
 CREATED:20261123T161812Z
@@ -5317,6 +5295,24 @@ DESCRIPTION:Drame\, Historique\n\nDe Volker Schlöndorff\n\nAu bord d'un la
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029992.h
  tml
 CATEGORIES:Drame,Historique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000050200@realalion.github.io
+DTSTAMP:20261215T082516Z
+CREATED:20261215T081924Z
+LAST-MODIFIED:20261215T082516Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:🎬 Les Carnets de l'Apothicaire : Le Trésor de la dame disparue
+DESCRIPTION:Animation\, Drame\, Policier\n\nAlloCiné : https://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000050200.html\n\nSortie officielle au cin
+ éma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.h
+ tml
+CATEGORIES:Animation,Drame,Policier
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
