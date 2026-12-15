@@ -842,7 +842,7 @@
   },
   "1000013602": {
    "created": "20261123T161812Z",
-   "modified": "20261215T081924Z",
+   "modified": "20261215T082216Z",
    "sequence": 0,
    "fields": {
     "title": "Criature",
@@ -850,7 +850,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Cécile Allegra"
     ],
@@ -3063,11 +3063,11 @@
   },
   "1000026623": {
    "created": "20261123T161812Z",
-   "modified": "20261215T081924Z",
-   "sequence": 1,
+   "modified": "20261215T082216Z",
+   "sequence": 2,
    "fields": {
     "title": "La Malédiction des Tahu'a",
-    "releaseDate": "2027-03-10",
+    "releaseDate": "2027-03-24",
     "genres": [
      "Epouvante-horreur"
     ],
@@ -3724,8 +3724,8 @@
   },
   "1000029952": {
    "created": "20261119T071407Z",
-   "modified": "20261119T071407Z",
-   "sequence": 0,
+   "modified": "20261215T082216Z",
+   "sequence": 1,
    "fields": {
     "title": "Lapin noir, lapin blanc",
     "releaseDate": "2027-01-20",
@@ -3740,8 +3740,7 @@
     "synopsis": "Le tournage du remake d'une scène culte d'une série iranienne prend une tournure angoissante lorsqu'il apparaît que l'arme prévue n'est pas factice et chargée. Une mystérieuse jeune femme réclame une audition, tandis que Sara, rescapée d'un accident de voiture, découvre que…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029952.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-15"
+   "inFeed": true
   },
   "1000029992": {
    "created": "20261123T161812Z",
@@ -6308,7 +6307,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261215T081924Z",
+   "modified": "20261215T082216Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6316,7 +6315,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": "1h29min",
+    "duration": null,
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -7332,7 +7331,7 @@
   },
   "1000049433": {
    "created": "20261112T072128Z",
-   "modified": "20261214T224109Z",
+   "modified": "20261215T082216Z",
    "sequence": 0,
    "fields": {
     "title": "Everest: The Other Side",
@@ -7340,7 +7339,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "2h00min",
+    "duration": "1h55min",
     "directors": [
      "Jimmy Chin (III)",
      "Elizabeth Chai Vasarhelyi"
@@ -7496,7 +7495,8 @@
     "synopsis": "",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-15"
   },
   "1000050258": {
    "created": "20261112T072128Z",
@@ -10404,7 +10404,7 @@
   },
   "313959": {
    "created": "20261123T161812Z",
-   "modified": "20261213T195711Z",
+   "modified": "20261215T082216Z",
    "sequence": 0,
    "fields": {
     "title": "Le Bonheur est dans la lutte",
@@ -10412,7 +10412,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "1h36min",
+    "duration": null,
     "directors": [
      "Olivier Besancenot"
     ],
