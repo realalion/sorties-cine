@@ -2139,28 +2139,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000029952@realalion.github.io
-DTSTAMP:20261119T071407Z
-CREATED:20261119T071407Z
-LAST-MODIFIED:20261119T071407Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🎬 Lapin noir\, lapin blanc
-DESCRIPTION:Drame · 2h19min\n\nDe Shahram Mokri\n\nLe tournage du remake d
- 'une scène culte d'une série iranienne prend une tournure angoissante l
- orsqu'il apparaît que l'arme prévue n'est pas factice et chargée. Une 
- mystérieuse jeune femme réclame une audition\, tandis que Sara\, rescap
- ée d'un accident de voiture\, découvre que…\n\nAlloCiné : https://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=1000029952.html\n\nSortie officiel
- le au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029952.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000023483@realalion.github.io
 DTSTAMP:20261119T071407Z
 CREATED:20261119T071407Z
@@ -4075,6 +4053,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000056929@realalion.github.io
+DTSTAMP:20261215T081924Z
+CREATED:20261215T081924Z
+LAST-MODIFIED:20261215T081924Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Sortie de zone
+DESCRIPTION:Divers\n\nDe Rachel Graton\, Louis Morissette\n\nAmélie Corbei
+ l est une femme d’affaires à succès et mère de deux enfants. Mais à
+  force de tout gérer\, elle a oublié l’essentiel : le plaisir. Jusqu
+ ’au jour où elle sortira de sa zone de confort via un univers aussi in
+ attendu que déstabilisant : le hockey féminin de ligue de…\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056929.html\n\n
+ Sortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056929.h
+ tml
+CATEGORIES:Divers
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000033019@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261012T073847Z
@@ -4495,18 +4495,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013602@realalion.github.io
-DTSTAMP:20261210T072137Z
+DTSTAMP:20261215T081924Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T072137Z
+LAST-MODIFIED:20261215T081924Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Criature
-DESCRIPTION:Drame · 1h41min\n\nDe Cécile Allegra\n\nUn travailleur social
-  se consacre à la réinsertion d’enfants qui ont abandonné l’école
-  dans les rues de Naples grâce aux arts du cirque.\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.html\n\nSortie offi
- cielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Cécile Allegra\n\nUn travailleur social se consacr
+ e à la réinsertion d’enfants qui ont abandonné l’école dans les r
+ ues de Naples grâce aux arts du cirque.\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000013602.html\n\nSortie officielle au c
+ inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.h
  tml
 CATEGORIES:Drame
@@ -4547,6 +4547,24 @@ DESCRIPTION:Epouvante-horreur\n\nDe Mike Flanagan\n\nTreize ans après avoi
  ttps://www.allocine.fr/film/fichefilm_gen_cfilm=294813.html\n\nSortie off
  icielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=294813.html
+CATEGORIES:Epouvante-horreur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000026623@realalion.github.io
+DTSTAMP:20261215T081924Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261215T081924Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎬 La Malédiction des Tahu'a
+DESCRIPTION:Epouvante-horreur\n\nDe Benjamin Busnel\n\nAlloCiné : https://
+ www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.html\n\nSortie offici
+ elle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.h
+ tml
 CATEGORIES:Epouvante-horreur
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -4744,20 +4762,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000044054@realalion.github.io
-DTSTAMP:20261214T224109Z
+DTSTAMP:20261215T081924Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261214T224109Z
+LAST-MODIFIED:20261215T081924Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages
-DESCRIPTION:Comédie\n\nDe Céline Carridroit\, Aline Suter\n\nCet été\, 
- Johanna reste à Genève. Elle partage son temps entre l’usine où elle
-  assemble des montres de luxe\, ses amis et la vieille Coccinelle qu’el
- le retape avec une idée en tête : participer à une course en Belgique.
-  L’occasion de prendre sa revanche sur les machos de la…\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html\n\nSo
- rtie officielle au cinéma en France.
+DESCRIPTION:Comédie · 1h29min\n\nDe Céline Carridroit\, Aline Suter\n\nC
+ et été\, Johanna reste à Genève. Elle partage son temps entre l’usi
+ ne où elle assemble des montres de luxe\, ses amis et la vieille Coccine
+ lle qu’elle retape avec une idée en tête : participer à une course e
+ n Belgique. L’occasion de prendre sa revanche sur les machos de la…\n
+ \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054
+ .html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.h
  tml
 CATEGORIES:Comédie
@@ -5261,24 +5279,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000026623@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
-SUMMARY:🎬 La Malédiction des Tahu'a
-DESCRIPTION:Epouvante-horreur\n\nDe Benjamin Busnel\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.html\n\nSortie offici
- elle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.h
- tml
-CATEGORIES:Epouvante-horreur
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000029992@realalion.github.io
 DTSTAMP:20261125T153706Z
 CREATED:20261123T161812Z
@@ -5295,6 +5295,24 @@ DESCRIPTION:Drame\, Historique\n\nDe Volker Schlöndorff\n\nAu bord d'un la
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029992.h
  tml
 CATEGORIES:Drame,Historique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000050200@realalion.github.io
+DTSTAMP:20261215T081924Z
+CREATED:20261215T081924Z
+LAST-MODIFIED:20261215T081924Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:🎬 Les Carnets de l'Apothicaire : Le Trésor de la dame disparue
+DESCRIPTION:Animation\, Drame\, Policier\n\nAlloCiné : https://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000050200.html\n\nSortie officielle au cin
+ éma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.h
+ tml
+CATEGORIES:Animation,Drame,Policier
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

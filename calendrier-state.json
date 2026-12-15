@@ -842,7 +842,7 @@
   },
   "1000013602": {
    "created": "20261123T161812Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261215T081924Z",
    "sequence": 0,
    "fields": {
     "title": "Criature",
@@ -850,7 +850,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h41min",
+    "duration": null,
     "directors": [
      "Cécile Allegra"
     ],
@@ -3063,11 +3063,11 @@
   },
   "1000026623": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261215T081924Z",
+   "sequence": 1,
    "fields": {
     "title": "La Malédiction des Tahu'a",
-    "releaseDate": "2027-03-24",
+    "releaseDate": "2027-03-10",
     "genres": [
      "Epouvante-horreur"
     ],
@@ -3740,7 +3740,8 @@
     "synopsis": "Le tournage du remake d'une scène culte d'une série iranienne prend une tournure angoissante lorsqu'il apparaît que l'arme prévue n'est pas factice et chargée. Une mystérieuse jeune femme réclame une audition, tandis que Sara, rescapée d'un accident de voiture, découvre que…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029952.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-15"
   },
   "1000029992": {
    "created": "20261123T161812Z",
@@ -6307,7 +6308,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261214T224109Z",
+   "modified": "20261215T081924Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6315,7 +6316,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h29min",
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -7477,6 +7478,26 @@
    },
    "inFeed": true
   },
+  "1000050200": {
+   "created": "20261215T081924Z",
+   "modified": "20261215T081924Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Les Carnets de l'Apothicaire : Le Trésor de la dame disparue",
+    "releaseDate": "2027-03-24",
+    "genres": [
+     "Animation",
+     "Drame",
+     "Policier"
+    ],
+    "duration": null,
+    "directors": [],
+    "cast": [],
+    "synopsis": "",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.html"
+   },
+   "inFeed": true
+  },
   "1000050258": {
    "created": "20261112T072128Z",
    "modified": "20261112T072128Z",
@@ -8512,6 +8533,27 @@
     "cast": [],
     "synopsis": "Dans les montagnes reculées du Sinaï, Jarah, 9 ans, est envoyé contre son gré chez un chamelier pour devenir enfant-jockey. À la fois aventure initiatique et quête intime, Loup Bureau nous plonge à hauteur d'enfant dans une société bédouine en pleine mutation.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.html"
+   },
+   "inFeed": true
+  },
+  "1000056929": {
+   "created": "20261215T081924Z",
+   "modified": "20261215T081924Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Sortie de zone",
+    "releaseDate": "2027-02-24",
+    "genres": [
+     "Divers"
+    ],
+    "duration": null,
+    "directors": [
+     "Rachel Graton",
+     "Louis Morissette"
+    ],
+    "cast": [],
+    "synopsis": "Amélie Corbeil est une femme d’affaires à succès et mère de deux enfants. Mais à force de tout gérer, elle a oublié l’essentiel : le plaisir. Jusqu’au jour où elle sortira de sa zone de confort via un univers aussi inattendu que déstabilisant : le hockey féminin de ligue de…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056929.html"
    },
    "inFeed": true
   },
