@@ -2985,6 +2985,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000057018@realalion.github.io
+DTSTAMP:20261216T155926Z
+CREATED:20261216T155926Z
+LAST-MODIFIED:20261216T155926Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🎬 Simon au cinéma
+DESCRIPTION:Animation · 50min\n\nDe Julien Cayot\n\nRetrouvez Simon et tou
+ te sa famille au cinéma avec des épisodes 100% inédits ! Simon est cet
+  irrésistible petit lapin\, drôle et coquin. Avec énergie\, il croque 
+ la vie à pleine dents !\n\nAlloCiné : https://www.allocine.fr/film/fich
+ efilm_gen_cfilm=1000057018.html\n\nSortie officielle au cinéma en France
+ .
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057018.h
+ tml
+CATEGORIES:Animation
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-40672@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -4008,6 +4029,27 @@ DESCRIPTION:Drame · 1h23min\n\nDe Tommaso Usberti\n\nGuido\, âgé d'une v
   cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=318141.html
 CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000055779@realalion.github.io
+DTSTAMP:20261216T155926Z
+CREATED:20261126T151820Z
+LAST-MODIFIED:20261216T155926Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Rage
+DESCRIPTION:Documentaire · 1h37min\n\nDe Zak Kedzi\n\nDe la loi Sécurité
+  globale aux révoltes après la mort de Nahel\, Zak Kedzi et son équipe
+  filment sept ans de colère sociale en France. Un constat : la démocrat
+ ie ne survivra qu’en étant réinventée par ses citoyens.\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055779.html\n\nSo
+ rtie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055779.h
+ tml
+CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5871,28 +5913,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000033612@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:🎬 Le Masseur d'Himmler
-DESCRIPTION:Drame\, Historique\n\nDe Felix Randau\n\n1952. Dans le train qu
- i l’emmène à Oslo\, Felix Kersten\, accorde un entretien à une journ
- aliste. Il lui raconte comment\, lorsqu’il était le masseur du chef de
- s SS Heinrich Himmler\, il a sauvé des milliers de citoyens des camps na
- zis\, mais elle le confronte à ses…\n\nAlloCiné : https://www.allocin
- e.fr/film/fichefilm_gen_cfilm=1000033612.html\n\nSortie officielle au cin
- éma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033612.h
- tml
-CATEGORIES:Drame,Historique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000054996@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6137,6 +6157,28 @@ DESCRIPTION:Documentaire\n\nDe Ludmilla Intravaia\, Lionel Samain\n\nLe ré
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020504.h
  tml
 CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000033612@realalion.github.io
+DTSTAMP:20261216T155926Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261216T155926Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🎬 Le Masseur d'Himmler
+DESCRIPTION:Drame\, Historique\n\nDe Felix Randau\n\n1952. Dans le train qu
+ i l’emmène à Oslo\, Felix Kersten\, accorde un entretien à une journ
+ aliste. Il lui raconte comment\, lorsqu’il était le masseur du chef de
+ s SS Heinrich Himmler\, il a sauvé des milliers de citoyens des camps na
+ zis\, mais elle le confronte à ses…\n\nAlloCiné : https://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000033612.html\n\nSortie officielle au cin
+ éma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033612.h
+ tml
+CATEGORIES:Drame,Historique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6735,28 +6777,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000022350@realalion.github.io
-DTSTAMP:20261216T011309Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261216T011309Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-SUMMARY:🎬 Dragons 2
-DESCRIPTION:Aventure\, Fantastique\n\nDe Dean DeBlois\n\nDeux ans après av
- oir pacifié Vikings et dragons\, Harold (Mason Thames)\, Krokmou\, Astri
- d (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l
- ’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à 
- préparer Harold à sa succession\, même si le jeune…\n\nAlloCiné : h
- ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html\n\nSortie
-  officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.h
- tml
-CATEGORIES:Aventure,Fantastique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-327599@realalion.github.io
 DTSTAMP:20261205T071635Z
 CREATED:20261205T071635Z
@@ -6857,25 +6877,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-216679@realalion.github.io
-DTSTAMP:20261216T011309Z
-CREATED:20261204T055802Z
-LAST-MODIFIED:20261216T011309Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-SUMMARY:🎬 Tokyo Heaven
-DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUne jeune mannequin adulée meurt 
- dans un accident de la route. L’occasion lui est donnée de retourner s
- ur terre\, où elle se rapproche du publiciste qui œuvre à maquiller sa
-  mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=21
- 6679.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000036756@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261012T073847Z
@@ -6891,27 +6892,6 @@ DESCRIPTION:Epouvante-horreur\, Fantastique\n\nDe Ian Tuason\n\nUn nouveau
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036756.h
  tml
 CATEGORIES:Epouvante-horreur,Fantastique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-216899@realalion.github.io
-DTSTAMP:20261216T011309Z
-CREATED:20261204T055802Z
-LAST-MODIFIED:20261216T011309Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-SUMMARY:🎬 Wait and see
-DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nEn rentrant chez lui\, un père de
-  famille reçoit la visite de son propre père\, qu’il croyait mort. Il
-  accueille ce dernier dans sa maison\, où sa femme\, son fils et sa bell
- e-mère vivent ensemble. Le vieil homme\, excentrique et alcoolique\, pre
- nd ses aises et devient vite…\n\nAlloCiné : https://www.allocine.fr/fi
- lm/fichefilm_gen_cfilm=216899.html\n\nSortie officielle au cinéma en Fra
- nce.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6972,6 +6952,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000022350@realalion.github.io
+DTSTAMP:20261216T155926Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261216T155926Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 Dragons 2
+DESCRIPTION:Aventure\, Fantastique\n\nDe Dean DeBlois\n\nDeux ans après av
+ oir pacifié Vikings et dragons\, Harold (Mason Thames)\, Krokmou\, Astri
+ d (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l
+ ’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à 
+ préparer Harold à sa succession\, même si le jeune…\n\nAlloCiné : h
+ ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html\n\nSortie
+  officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.h
+ tml
+CATEGORIES:Aventure,Fantastique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000033822@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7010,6 +7012,46 @@ DESCRIPTION:Epouvante-horreur\n\nDe Parker Finn\n\nAprès avoir demandé le
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004913.h
  tml
 CATEGORIES:Epouvante-horreur
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-216679@realalion.github.io
+DTSTAMP:20261216T155926Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261216T155926Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 Tokyo Heaven
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUne jeune mannequin adulée meurt 
+ dans un accident de la route. L’occasion lui est donnée de retourner s
+ ur terre\, où elle se rapproche du publiciste qui œuvre à maquiller sa
+  mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=21
+ 6679.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-216899@realalion.github.io
+DTSTAMP:20261216T155926Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261216T155926Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 Wait and see
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nEn rentrant chez lui\, un père de
+  famille reçoit la visite de son propre père\, qu’il croyait mort. Il
+  accueille ce dernier dans sa maison\, où sa femme\, son fils et sa bell
+ e-mère vivent ensemble. Le vieil homme\, excentrique et alcoolique\, pre
+ nd ses aises et devient vite…\n\nAlloCiné : https://www.allocine.fr/fi
+ lm/fichefilm_gen_cfilm=216899.html\n\nSortie officielle au cinéma en Fra
+ nce.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

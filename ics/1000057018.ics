@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000057018-2027-02-03@realalion.github.io
+DTSTAMP:20261216T155926Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🎬 Simon au cinéma — sortie ciné
+DESCRIPTION:Animation · 50min\n\nRetrouvez Simon et toute sa famille au ci
+ néma avec des épisodes 100% inédits ! Simon est cet irrésistible peti
+ t lapin\, drôle et coquin. Avec énergie\, il croque la vie à pleine de
+ nts !\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000057018.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057018.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

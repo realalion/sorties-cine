@@ -2182,11 +2182,11 @@
   },
   "1000022350": {
    "created": "20261123T161812Z",
-   "modified": "20261216T011309Z",
-   "sequence": 1,
+   "modified": "20261216T155926Z",
+   "sequence": 2,
    "fields": {
     "title": "Dragons 2",
-    "releaseDate": "2027-05-19",
+    "releaseDate": "2027-06-09",
     "genres": [
      "Aventure",
      "Fantastique"
@@ -4360,11 +4360,11 @@
   },
   "1000033612": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261216T155926Z",
+   "sequence": 1,
    "fields": {
     "title": "Le Masseur d'Himmler",
-    "releaseDate": "2027-04-07",
+    "releaseDate": "2027-04-14",
     "genres": [
      "Drame",
      "Historique"
@@ -8397,11 +8397,11 @@
   },
   "1000055779": {
    "created": "20261126T151820Z",
-   "modified": "20261128T071919Z",
-   "sequence": 0,
+   "modified": "20261216T155926Z",
+   "sequence": 1,
    "fields": {
     "title": "Rage",
-    "releaseDate": "2027-02-10",
+    "releaseDate": "2027-02-24",
     "genres": [
      "Documentaire"
     ],
@@ -8413,8 +8413,7 @@
     "synopsis": "De la loi Sécurité globale aux révoltes après la mort de Nahel, Zak Kedzi et son équipe filment sept ans de colère sociale en France. Un constat : la démocratie ne survivra qu’en étant réinventée par ses citoyens.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055779.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-09"
+   "inFeed": true
   },
   "1000055979": {
    "created": "20261124T155356Z",
@@ -8577,6 +8576,26 @@
     "cast": [],
     "synopsis": "Sandra pensait trouver l’amour, elle a trouvé un arnaqueur. Pas de chance, il est tombé sur une revancharde. Maintenant, c’est lui qui va douiller.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056996.html"
+   },
+   "inFeed": true
+  },
+  "1000057018": {
+   "created": "20261216T155926Z",
+   "modified": "20261216T155926Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Simon au cinéma",
+    "releaseDate": "2027-02-03",
+    "genres": [
+     "Animation"
+    ],
+    "duration": "50min",
+    "directors": [
+     "Julien Cayot"
+    ],
+    "cast": [],
+    "synopsis": "Retrouvez Simon et toute sa famille au cinéma avec des épisodes 100% inédits ! Simon est cet irrésistible petit lapin, drôle et coquin. Avec énergie, il croque la vie à pleine dents !",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057018.html"
    },
    "inFeed": true
   },
@@ -8879,11 +8898,11 @@
   },
   "216679": {
    "created": "20261204T055802Z",
-   "modified": "20261216T011309Z",
-   "sequence": 1,
+   "modified": "20261216T155926Z",
+   "sequence": 2,
    "fields": {
     "title": "Tokyo Heaven",
-    "releaseDate": "2027-05-19",
+    "releaseDate": "2027-06-09",
     "genres": [
      "Drame"
     ],
@@ -8899,11 +8918,11 @@
   },
   "216899": {
    "created": "20261204T055802Z",
-   "modified": "20261216T011309Z",
-   "sequence": 1,
+   "modified": "20261216T155926Z",
+   "sequence": 2,
    "fields": {
     "title": "Wait and see",
-    "releaseDate": "2027-05-19",
+    "releaseDate": "2027-06-09",
     "genres": [
      "Drame"
     ],

@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000033612-2027-04-07@realalion.github.io
-DTSTAMP:20261216T011309Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
+UID:sortie-cine-1000033612-2027-04-14@realalion.github.io
+DTSTAMP:20261216T155926Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
 SUMMARY:🎬 Le Masseur d'Himmler — sortie ciné
 DESCRIPTION:Drame\, Historique\n\n1952. Dans le train qui l’emmène à Os
  lo\, Felix Kersten\, accorde un entretien à une journaliste. Il lui raco
