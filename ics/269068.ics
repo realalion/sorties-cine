@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-269068-2026-12-16@realalion.github.io
-DTSTAMP:20261215T082516Z
+DTSTAMP:20261216T011309Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 Avengers: Doomsday — sortie ciné
-DESCRIPTION:Action\, Aventure · 2h31min\n\nDans ce nouveau chapitre de la 
- saga Avengers\, les héros emblématiques venus de différents univers so
- nt réunis face à une menace existentielle sans précédent.\n\nhttps://
- www.allocine.fr/film/fichefilm_gen_cfilm=269068.html
+DESCRIPTION:Action\, Aventure · 2h31min\n\nCe nouveau chapitre de la saga 
+ Avengers réunit pour la première fois sur grand écran les X-Men\, les 
+ Quatre Fantastiques et les Avengers. Le film allie une envergure spectacu
+ laire à une histoire de personnages intime\, drôle et chargée d'émoti
+ on.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-216899-2027-06-09@realalion.github.io
-DTSTAMP:20261215T082516Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+UID:sortie-cine-216899-2027-05-19@realalion.github.io
+DTSTAMP:20261216T011309Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
 SUMMARY:🎬 Wait and see — sortie ciné
 DESCRIPTION:Drame\n\nEn rentrant chez lui\, un père de famille reçoit la 
  visite de son propre père\, qu’il croyait mort. Il accueille ce dernie

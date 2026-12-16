@@ -653,18 +653,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-269068@realalion.github.io
-DTSTAMP:20261126T072129Z
+DTSTAMP:20261216T011309Z
 CREATED:20261015T054330Z
-LAST-MODIFIED:20261126T072129Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🎬 Avengers: Doomsday
 DESCRIPTION:Action\, Aventure · 2h31min\n\nDe Joe Russo\, Anthony Russo\n\
- nDans ce nouveau chapitre de la saga Avengers\, les héros emblématiques
-  venus de différents univers sont réunis face à une menace existentiel
- le sans précédent.\n\nAlloCiné : https://www.allocine.fr/film/fichefil
- m_gen_cfilm=269068.html\n\nSortie officielle au cinéma en France.
+ nCe nouveau chapitre de la saga Avengers réunit pour la première fois s
+ ur grand écran les X-Men\, les Quatre Fantastiques et les Avengers. Le f
+ ilm allie une envergure spectaculaire à une histoire de personnages inti
+ me\, drôle et chargée d'émotion.\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=269068.html\n\nSortie officielle au cinéma en
+  France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html
 CATEGORIES:Action,Aventure
 TRANSP:TRANSPARENT
@@ -795,27 +797,6 @@ DESCRIPTION:Science Fiction\, Thriller · 1h04min\n\nDe Nicolas Saada\n\nSi
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.h
  tml
 CATEGORIES:Science Fiction,Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000032465@realalion.github.io
-DTSTAMP:20261028T055256Z
-CREATED:20261028T055256Z
-LAST-MODIFIED:20261028T055256Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Linka Linka
-DESCRIPTION:Drame · 1h40min\n\nDe Kangdrun\n\nUne réalisatrice revient à
-  Lhassa pour tourner un film sur son enfance. Le temps d’une nuit\, ent
- re disputes avec son père et rencontre avec la jeune femme qui a inspir
- é son personnage\, l’été oublié de sa mémoire refait surface.\n\nA
- lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032465.ht
- ml\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032465.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -986,14 +967,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-326180@realalion.github.io
-DTSTAMP:20261027T054439Z
+DTSTAMP:20261216T011309Z
 CREATED:20261022T054313Z
-LAST-MODIFIED:20261027T054439Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🎬 Les Carnets d'Ozu
-DESCRIPTION:Documentaire · 2h20min\n\nDe Daniel Raim\n\nTokyo\, au début 
+DESCRIPTION:Documentaire · 2h17min\n\nDe Daniel Raim\n\nTokyo\, au début 
  du XXe siècle. Enfant à la santé fragile et cinéphile précoce\, ché
  ri par ses parents\, le jeune Yasujiro Ozu entre à la Shochiku – à le
  ur grande déception – pour assouvir sa passion du cinéma en tournant 
@@ -2685,20 +2666,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000043346@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261216T011309Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:🎬 Ben'imana
-DESCRIPTION:Drame · 1h41min\n\nDe Marie Clémentine Dusabejambo\n\nRwanda\
- , 2012. Après le génocide des Tutsis\, des tribunaux populaires sont mi
- s en place pour apporter justice et réconciliation. Vénéranda\, surviv
- ante\, organise des séances de discussion entre victimes et familles de 
- bourreaux\, malgré les pressions.\n\nAlloCiné : https://www.allocine.fr
- /film/fichefilm_gen_cfilm=1000043346.html\n\nSortie officielle au cinéma
-  en France.
+DESCRIPTION:Drame · 1h41min\n\nDe Marie Clementine Dusabejambo\n\nRwanda\,
+  2012. Après le génocide des Tutsis\, des tribunaux populaires sont mis
+  en place pour apporter justice et réconciliation. Vénéranda\, surviva
+ nte\, organise des séances de discussion entre victimes et familles de b
+ ourreaux\, malgré les pressions.\n\nAlloCiné : https://www.allocine.fr/
+ film/fichefilm_gen_cfilm=1000043346.html\n\nSortie officielle au cinéma 
+ en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043346.h
  tml
 CATEGORIES:Drame
@@ -4451,20 +4432,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000030693@realalion.github.io
-DTSTAMP:20261215T082516Z
+DTSTAMP:20261216T011309Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261215T082516Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 A Long Winter
-DESCRIPTION:Drame\n\nDe Andrew Haigh\n\nLouise\, la mère alcoolique de Mik
- e et Tommy\, part après une dispute avec son mari Lester — marchant av
- ec son chien jusqu’à la maison de son frère Frank\, située à plusie
- urs kilomètres de là. Lorsqu’une tempête de neige éclate et paralys
- e toute la région\, Lester et Mike…\n\nAlloCiné : https://www.allocin
- e.fr/film/fichefilm_gen_cfilm=1000030693.html\n\nSortie officielle au cin
- éma en France.
+DESCRIPTION:Drame · 1h59min\n\nDe Andrew Haigh\n\nLouise\, la mère alcool
+ ique de Mike et Tommy\, part après une dispute avec son mari Lester — 
+ marchant avec son chien jusqu’à la maison de son frère Frank\, situé
+ e à plusieurs kilomètres de là. Lorsqu’une tempête de neige éclate
+  et paralyse toute la région\, Lester et Mike…\n\nAlloCiné : https://
+ www.allocine.fr/film/fichefilm_gen_cfilm=1000030693.html\n\nSortie offici
+ elle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000030693.h
  tml
 CATEGORIES:Drame
@@ -4571,20 +4552,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000008859@realalion.github.io
-DTSTAMP:20261215T082516Z
+DTSTAMP:20261216T011309Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261215T082516Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 La Petite classe
-DESCRIPTION:Documentaire\n\nDe Laetitia Carton\n\nAlyzée\, Marwan\, Bloo\,
-  Ilyes et leurs camarades ont deux ans. Ils découvrent les mots\, les au
- tres\, et l'immense aventure de vivre ensemble. Dans leur petite classe d
- ’une école maternelle publique\, Katia\, leur enseignante\, fait vivre
-  la Communication Non Violente au quotidien.…\n\nAlloCiné : https://ww
- w.allocine.fr/film/fichefilm_gen_cfilm=1000008859.html\n\nSortie officiel
- le au cinéma en France.
+DESCRIPTION:Documentaire · 1h42min\n\nDe Laetitia Carton\n\nAlyzée\, Marw
+ an\, Bloo\, Ilyes et leurs camarades ont deux ans. Ils découvrent les mo
+ ts\, les autres\, et l'immense aventure de vivre ensemble. Dans leur peti
+ te classe d’une école maternelle publique\, Katia\, leur enseignante\,
+  fait vivre la Communication Non Violente au quotidien.…\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008859.html\n\nSort
+ ie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008859.h
  tml
 CATEGORIES:Documentaire
@@ -4722,18 +4703,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000020045@realalion.github.io
-DTSTAMP:20261215T082516Z
+DTSTAMP:20261216T011309Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261215T082516Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Un goût de cendres
-DESCRIPTION:Drame\n\nDe Diego Luna\n\nLucila\, une jeune femme de 21 ans\, 
- avec son frère Diego\, se rendent en Espagne pour retrouver leur mère\,
-  Isabel\, qui a émigré huit ans plus tôt à la recherche d'un avenir m
- eilleur.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=
- 1000020045.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame · 1h42min\n\nDe Diego Luna\n\nLucila\, une jeune femme d
+ e 21 ans\, avec son frère Diego\, se rendent en Espagne pour retrouver l
+ eur mère\, Isabel\, qui a émigré huit ans plus tôt à la recherche d'
+ un avenir meilleur.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm
+ _gen_cfilm=1000020045.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020045.h
  tml
 CATEGORIES:Drame
@@ -4742,18 +4723,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000039956@realalion.github.io
-DTSTAMP:20261215T082516Z
+DTSTAMP:20261216T011309Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261215T082516Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Un homme à la mer
-DESCRIPTION:Comédie\, Drame\n\nDe Gael García Bernal\n\nLa vie de Camilo\
- , maître-nageur cubain\, prend un tournant inattendu lorsqu’il sauve d
- e la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Comédie\, Drame · 1h56min\n\nDe Gael García Bernal\n\nLa vie
+  de Camilo\, maître-nageur cubain\, prend un tournant inattendu lorsqu
+ ’il sauve de la noyade Abel\, un homme d’affaires mexicain.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.h
  tml
 CATEGORIES:Comédie,Drame
@@ -6693,6 +6674,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-183189@realalion.github.io
+DTSTAMP:20261216T011309Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261216T011309Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 The Catch
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUn jeune homme veut gagner l’est
+ ime du père de sa copine\, un pêcheur solitaire. Celui-ci l’initie au
+ x secrets de la pêche au thon\, affrontant l’âpreté de la mer et les
+  risques du métier.\n\nAlloCiné : https://www.allocine.fr/film/fichefil
+ m_gen_cfilm=183189.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000046138@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6731,6 +6731,28 @@ DESCRIPTION:Action\, Thriller\n\nDe Ben Richardson\n\nUn ancien commando de
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024534.h
  tml
 CATEGORIES:Action,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000022350@realalion.github.io
+DTSTAMP:20261216T011309Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261216T011309Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🎬 Dragons 2
+DESCRIPTION:Aventure\, Fantastique\n\nDe Dean DeBlois\n\nDeux ans après av
+ oir pacifié Vikings et dragons\, Harold (Mason Thames)\, Krokmou\, Astri
+ d (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l
+ ’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à 
+ préparer Harold à sa succession\, même si le jeune…\n\nAlloCiné : h
+ ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html\n\nSortie
+  officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.h
+ tml
+CATEGORIES:Aventure,Fantastique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6835,6 +6857,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-216679@realalion.github.io
+DTSTAMP:20261216T011309Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261216T011309Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🎬 Tokyo Heaven
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUne jeune mannequin adulée meurt 
+ dans un accident de la route. L’occasion lui est donnée de retourner s
+ ur terre\, où elle se rapproche du publiciste qui œuvre à maquiller sa
+  mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=21
+ 6679.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000036756@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261012T073847Z
@@ -6850,6 +6891,27 @@ DESCRIPTION:Epouvante-horreur\, Fantastique\n\nDe Ian Tuason\n\nUn nouveau
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036756.h
  tml
 CATEGORIES:Epouvante-horreur,Fantastique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-216899@realalion.github.io
+DTSTAMP:20261216T011309Z
+CREATED:20261204T055802Z
+LAST-MODIFIED:20261216T011309Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🎬 Wait and see
+DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nEn rentrant chez lui\, un père de
+  famille reçoit la visite de son propre père\, qu’il croyait mort. Il
+  accueille ce dernier dans sa maison\, où sa femme\, son fils et sa bell
+ e-mère vivent ensemble. Le vieil homme\, excentrique et alcoolique\, pre
+ nd ses aises et devient vite…\n\nAlloCiné : https://www.allocine.fr/fi
+ lm/fichefilm_gen_cfilm=216899.html\n\nSortie officielle au cinéma en Fra
+ nce.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6910,28 +6972,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000022350@realalion.github.io
-DTSTAMP:20261212T071744Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261212T071744Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
-SUMMARY:🎬 Dragons 2
-DESCRIPTION:Aventure\, Fantastique\n\nDe Dean DeBlois\n\nDeux ans après av
- oir pacifié Vikings et dragons\, Harold (Mason Thames)\, Krokmou\, Astri
- d (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l
- ’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à 
- préparer Harold à sa succession\, même si le jeune…\n\nAlloCiné : h
- ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html\n\nSortie
-  officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.h
- tml
-CATEGORIES:Aventure,Fantastique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000033822@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6974,65 +7014,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-183189@realalion.github.io
-DTSTAMP:20261204T055802Z
-CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
-SUMMARY:🎬 The Catch
-DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUn jeune homme veut gagner l’est
- ime du père de sa copine\, un pêcheur solitaire. Celui-ci l’initie au
- x secrets de la pêche au thon\, affrontant l’âpreté de la mer et les
-  risques du métier.\n\nAlloCiné : https://www.allocine.fr/film/fichefil
- m_gen_cfilm=183189.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-216679@realalion.github.io
-DTSTAMP:20261208T072352Z
-CREATED:20261204T055802Z
-LAST-MODIFIED:20261208T072352Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
-SUMMARY:🎬 Tokyo Heaven
-DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nUne jeune mannequin adulée meurt 
- dans un accident de la route. L’occasion lui est donnée de retourner s
- ur terre\, où elle se rapproche du publiciste qui œuvre à maquiller sa
-  mort.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=21
- 6679.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-216899@realalion.github.io
-DTSTAMP:20261204T055802Z
-CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
-SUMMARY:🎬 Wait and see
-DESCRIPTION:Drame\n\nDe Shinji Sōmai\n\nEn rentrant chez lui\, un père de
-  famille reçoit la visite de son propre père\, qu’il croyait mort. Il
-  accueille ce dernier dans sa maison\, où sa femme\, son fils et sa bell
- e-mère vivent ensemble. Le vieil homme\, excentrique et alcoolique\, pre
- nd ses aises et devient vite…\n\nAlloCiné : https://www.allocine.fr/fi
- lm/fichefilm_gen_cfilm=216899.html\n\nSortie officielle au cinéma en Fra
- nce.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000034931@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7055,18 +7036,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-194030@realalion.github.io
-DTSTAMP:20261204T055802Z
+DTSTAMP:20261216T011309Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
+LAST-MODIFIED:20261216T011309Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:🎬 Jaguar
-DESCRIPTION:Divers\n\nDe Lino Brocka\n\nAlloCiné : https://www.allocine.fr
- /film/fichefilm_gen_cfilm=194030.html\n\nSortie officielle au cinéma en 
- France.
+DESCRIPTION:Drame\n\nDe Lino Brocka\n\nPoldo\, dit Jaguar\, accepte un post
+ e d’agent de sécurité dans un complexe d’appartements haut de gamme
+ . Cependant\, il se retrouve bientôt à protéger le fils de son employe
+ ur Sonny Gaston contre les violentes attaques du propriétaire d’une bo
+ îte de nuit.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_c
+ film=194030.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=194030.html
-CATEGORIES:Divers
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7107,6 +7091,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000056996@realalion.github.io
+DTSTAMP:20261216T011309Z
+CREATED:20261216T011309Z
+LAST-MODIFIED:20261216T011309Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🎬 Naïve
+DESCRIPTION:Comédie\, Romance\n\nDe Alison Wheeler\n\nSandra pensait trouv
+ er l’amour\, elle a trouvé un arnaqueur. Pas de chance\, il est tombé
+  sur une revancharde. Maintenant\, c’est lui qui va douiller.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056996.html\n\
+ nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056996.h
+ tml
+CATEGORIES:Comédie,Romance
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000033113@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7141,28 +7145,6 @@ DESCRIPTION:Action\, Animation\, Fantastique\n\nDe Justin Thompson\, Bob Pe
  m=299163.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=299163.html
 CATEGORIES:Action,Animation,Fantastique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000046021@realalion.github.io
-DTSTAMP:20261204T055802Z
-CREATED:20261204T055802Z
-LAST-MODIFIED:20261204T055802Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
-SUMMARY:🎬 Tinimbang
-DESCRIPTION:Drame\n\nDe Lino Brocka\n\nKuala a perdu la raison\, après avo
- ir été contrainte à avorter par son amant\, un homme marié nommé Ces
- ar. Depuis\, elle erre sans but à travers le village\, subissant les moq
- ueries de ses habitants. Junior\, contrairement à son père\, le fameux 
- Cesar\, qui n’a jamais cessé de…\n\nAlloCiné : https://www.allocine
- .fr/film/fichefilm_gen_cfilm=1000046021.html\n\nSortie officielle au cin
- éma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046021.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

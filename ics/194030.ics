@@ -5,12 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-194030-2027-06-16@realalion.github.io
-DTSTAMP:20261215T082516Z
+DTSTAMP:20261216T011309Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:🎬 Jaguar — sortie ciné
-DESCRIPTION:Divers\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1940
- 30.html
+DESCRIPTION:Drame\n\nPoldo\, dit Jaguar\, accepte un poste d’agent de sé
+ curité dans un complexe d’appartements haut de gamme. Cependant\, il s
+ e retrouve bientôt à protéger le fils de son employeur Sonny Gaston co
+ ntre les violentes attaques du propriétaire d’une boîte de nuit.\n\nh
+ ttps://www.allocine.fr/film/fichefilm_gen_cfilm=194030.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=194030.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

@@ -466,7 +466,7 @@
   },
   "1000008859": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082516Z",
+   "modified": "20261216T011309Z",
    "sequence": 0,
    "fields": {
     "title": "La Petite classe",
@@ -474,7 +474,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h42min",
     "directors": [
      "Laetitia Carton"
     ],
@@ -1786,7 +1786,7 @@
   },
   "1000020045": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082516Z",
+   "modified": "20261216T011309Z",
    "sequence": 0,
    "fields": {
     "title": "Un goût de cendres",
@@ -1794,7 +1794,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h42min",
     "directors": [
      "Diego Luna"
     ],
@@ -2182,11 +2182,11 @@
   },
   "1000022350": {
    "created": "20261123T161812Z",
-   "modified": "20261212T071744Z",
-   "sequence": 0,
+   "modified": "20261216T011309Z",
+   "sequence": 1,
    "fields": {
     "title": "Dragons 2",
-    "releaseDate": "2027-06-09",
+    "releaseDate": "2027-05-19",
     "genres": [
      "Aventure",
      "Fantastique"
@@ -3867,7 +3867,7 @@
   },
   "1000030693": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082516Z",
+   "modified": "20261216T011309Z",
    "sequence": 0,
    "fields": {
     "title": "A Long Winter",
@@ -3875,7 +3875,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h59min",
     "directors": [
      "Andrew Haigh"
     ],
@@ -4232,7 +4232,8 @@
     "synopsis": "Une réalisatrice revient à Lhassa pour tourner un film sur son enfance. Le temps d’une nuit, entre disputes avec son père et rencontre avec la jeune femme qui a inspiré son personnage, l’été oublié de sa mémoire refait surface.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032465.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-16"
   },
   "1000032798": {
    "created": "20261008T064216Z",
@@ -5682,7 +5683,7 @@
   },
   "1000039956": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082516Z",
+   "modified": "20261216T011309Z",
    "sequence": 1,
    "fields": {
     "title": "Un homme à la mer",
@@ -5691,7 +5692,7 @@
      "Comédie",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h56min",
     "directors": [
      "Gael García Bernal"
     ],
@@ -6126,7 +6127,7 @@
   },
   "1000043346": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261216T011309Z",
    "sequence": 0,
    "fields": {
     "title": "Ben'imana",
@@ -6136,7 +6137,7 @@
     ],
     "duration": "1h41min",
     "directors": [
-     "Marie Clémentine Dusabejambo"
+     "Marie Clementine Dusabejambo"
     ],
     "cast": [],
     "synopsis": "Rwanda, 2012. Après le génocide des Tutsis, des tribunaux populaires sont mis en place pour apporter justice et réconciliation. Vénéranda, survivante, organise des séances de discussion entre victimes et familles de bourreaux, malgré les pressions.",
@@ -6689,7 +6690,8 @@
     "synopsis": "Kuala a perdu la raison, après avoir été contrainte à avorter par son amant, un homme marié nommé Cesar. Depuis, elle erre sans but à travers le village, subissant les moqueries de ses habitants. Junior, contrairement à son père, le fameux Cesar, qui n’a jamais cessé de…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046021.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-16"
   },
   "1000046138": {
    "created": "20261123T161812Z",
@@ -8557,6 +8559,27 @@
    },
    "inFeed": true
   },
+  "1000056996": {
+   "created": "20261216T011309Z",
+   "modified": "20261216T011309Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Naïve",
+    "releaseDate": "2027-06-16",
+    "genres": [
+     "Comédie",
+     "Romance"
+    ],
+    "duration": null,
+    "directors": [
+     "Alison Wheeler"
+    ],
+    "cast": [],
+    "synopsis": "Sandra pensait trouver l’amour, elle a trouvé un arnaqueur. Pas de chance, il est tombé sur une revancharde. Maintenant, c’est lui qui va douiller.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056996.html"
+   },
+   "inFeed": true
+  },
   "112405": {
    "created": "20261124T155356Z",
    "modified": "20261124T155356Z",
@@ -8709,11 +8732,11 @@
   },
   "183189": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
-   "sequence": 0,
+   "modified": "20261216T011309Z",
+   "sequence": 1,
    "fields": {
     "title": "The Catch",
-    "releaseDate": "2027-06-09",
+    "releaseDate": "2027-05-05",
     "genres": [
      "Drame"
     ],
@@ -8729,20 +8752,20 @@
   },
   "194030": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261216T011309Z",
    "sequence": 0,
    "fields": {
     "title": "Jaguar",
     "releaseDate": "2027-06-16",
     "genres": [
-     "Divers"
+     "Drame"
     ],
     "duration": null,
     "directors": [
      "Lino Brocka"
     ],
     "cast": [],
-    "synopsis": "",
+    "synopsis": "Poldo, dit Jaguar, accepte un poste d’agent de sécurité dans un complexe d’appartements haut de gamme. Cependant, il se retrouve bientôt à protéger le fils de son employeur Sonny Gaston contre les violentes attaques du propriétaire d’une boîte de nuit.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=194030.html"
    },
    "inFeed": true
@@ -8856,11 +8879,11 @@
   },
   "216679": {
    "created": "20261204T055802Z",
-   "modified": "20261208T072352Z",
-   "sequence": 0,
+   "modified": "20261216T011309Z",
+   "sequence": 1,
    "fields": {
     "title": "Tokyo Heaven",
-    "releaseDate": "2027-06-09",
+    "releaseDate": "2027-05-19",
     "genres": [
      "Drame"
     ],
@@ -8876,11 +8899,11 @@
   },
   "216899": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
-   "sequence": 0,
+   "modified": "20261216T011309Z",
+   "sequence": 1,
    "fields": {
     "title": "Wait and see",
-    "releaseDate": "2027-06-09",
+    "releaseDate": "2027-05-19",
     "genres": [
      "Drame"
     ],
@@ -9202,7 +9225,7 @@
   },
   "269068": {
    "created": "20261015T054330Z",
-   "modified": "20261126T072129Z",
+   "modified": "20261216T011309Z",
    "sequence": 0,
    "fields": {
     "title": "Avengers: Doomsday",
@@ -9217,7 +9240,7 @@
      "Anthony Russo"
     ],
     "cast": [],
-    "synopsis": "Dans ce nouveau chapitre de la saga Avengers, les héros emblématiques venus de différents univers sont réunis face à une menace existentielle sans précédent.",
+    "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html"
    },
    "inFeed": true
@@ -11212,7 +11235,7 @@
   },
   "326180": {
    "created": "20261022T054313Z",
-   "modified": "20261027T054439Z",
+   "modified": "20261216T011309Z",
    "sequence": 0,
    "fields": {
     "title": "Les Carnets d'Ozu",
@@ -11220,7 +11243,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": "2h20min",
+    "duration": "2h17min",
     "directors": [
      "Daniel Raim"
     ],

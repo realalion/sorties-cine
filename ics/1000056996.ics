@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000056996-2027-06-16@realalion.github.io
+DTSTAMP:20261216T011309Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🎬 Naïve — sortie ciné
+DESCRIPTION:Comédie\, Romance\n\nSandra pensait trouver l’amour\, elle a
+  trouvé un arnaqueur. Pas de chance\, il est tombé sur une revancharde.
+  Maintenant\, c’est lui qui va douiller.\n\nhttps://www.allocine.fr/fil
+ m/fichefilm_gen_cfilm=1000056996.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056996.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
