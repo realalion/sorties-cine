@@ -1,197 +1,12 @@
 {
-  "generatedAt": "2026-12-16T15:59:26+00:00",
+  "generatedAt": "2026-12-17T07:23:28+00:00",
   "source": "AlloCiné (agenda sorties France)",
   "sourceUrl": "https://www.allocine.fr/film/agenda/",
   "region": "FR",
-  "from": "2026-12-16",
+  "from": "2026-12-23",
   "to": "2028-12-20",
-  "count": 406,
+  "count": 396,
   "films": [
-    {
-      "id": "269068",
-      "title": "Avengers: Doomsday",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Action",
-        "Aventure"
-      ],
-      "duration": "2h31min",
-      "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
-      "poster": "https://fr.web.img4.acsta.net/c_310_420/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html",
-      "color": "#736d5d"
-    },
-    {
-      "id": "319971",
-      "title": "Carmen, l’oiseau rebelle",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Animation"
-      ],
-      "duration": "1h30min",
-      "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
-      "poster": null,
-      "directors": [
-        "Sébastien Laudenbach"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=319971.html",
-      "color": "#5B8CFF"
-    },
-    {
-      "id": "1000028361",
-      "title": "Classe Libre",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Documentaire"
-      ],
-      "duration": "1h33min",
-      "synopsis": "Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs.",
-      "poster": null,
-      "directors": [
-        "Ambroise Sabbagh"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.html",
-      "color": "#FF3B5C"
-    },
-    {
-      "id": "324508",
-      "title": "Dune : Troisième partie",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Action",
-        "Aventure",
-        "Science Fiction"
-      ],
-      "duration": "2h31min",
-      "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
-      "poster": "https://fr.web.img6.acsta.net/c_310_420/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html",
-      "color": "#e07414"
-    },
-    {
-      "id": "1000022460",
-      "title": "Je vois des immeubles tomber comme la foudre",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Comédie dramatique"
-      ],
-      "duration": "1h49min",
-      "synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien.",
-      "poster": null,
-      "directors": [
-        "Clio Barnard"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022460.html",
-      "color": "#E8458B"
-    },
-    {
-      "id": "1000024810",
-      "title": "La Bola Negra",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Drame"
-      ],
-      "duration": "2h40min",
-      "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
-      "poster": null,
-      "directors": [
-        "Javier Calvo",
-        "Javier Ambrossi"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024810.html",
-      "color": "#FFD60A"
-    },
-    {
-      "id": "1000050663",
-      "title": "Le Facteur Humain",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Science Fiction",
-        "Thriller"
-      ],
-      "duration": "1h04min",
-      "synopsis": "Simon, ingénieur cognitif chez Forbin, géant du numérique, découvre que la technologie qu’il vient de concevoir permettra à l’entreprise de contrôler les cerveaux des êtres humains via leurs smartphones. Sabotant ce projet, il est poursuivi par Forbin et ses hommes.",
-      "poster": null,
-      "directors": [
-        "Nicolas Saada"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.html",
-      "color": "#FF8A5B"
-    },
-    {
-      "id": "1000053016",
-      "title": "Là où l'herbe est plus verte",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Documentaire"
-      ],
-      "duration": null,
-      "synopsis": "Sylvain est un agriculteur qui considère le bio comme un retour en arrière.En nous immergeant dans son quotidien, celui d’un homme confronté aux transformations de son métier, le film cherche à le comprendre.Il raconte non sans poésie la complexité et les contradictions du…",
-      "poster": null,
-      "directors": [
-        "Coco Tassel"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053016.html",
-      "color": "#FF6B35"
-    },
-    {
-      "id": "275256",
-      "title": "Léo, le chant des océans",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Animation",
-        "Famille"
-      ],
-      "duration": "1h31min",
-      "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter.",
-      "poster": null,
-      "directors": [
-        "Reza Memari",
-        "Steven Majaury",
-        "Pavel Hrubos"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275256.html",
-      "color": "#FF3B5C"
-    },
-    {
-      "id": "1000047461",
-      "title": "Route Algéricaine",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Drame"
-      ],
-      "duration": "1h48min",
-      "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agresser et dérober leur camion. Anna, une jeune chercheuse universitaire, et Sofiane, son compagnon…",
-      "poster": null,
-      "directors": [
-        "Rabah Ameur-Zaïmeche"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047461.html",
-      "color": "#2EE59D"
-    },
-    {
-      "id": "309190",
-      "title": "Six mois dans la maison rose et bleue",
-      "releaseDate": "2026-12-16",
-      "genres": [
-        "Comédie dramatique"
-      ],
-      "duration": "1h44min",
-      "synopsis": "Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.",
-      "poster": null,
-      "directors": [
-        "Bruno Santamaría Razo"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=309190.html",
-      "color": "#FF6B35"
-    },
     {
       "id": "1000004507",
       "title": "Angry Birds - La grande envolée",
@@ -209,7 +24,7 @@
         "John Rice"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004507.html",
-      "color": "#2EE59D"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000002678",
@@ -259,7 +74,7 @@
         "Kai Stänicke"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324671.html",
-      "color": "#E8458B"
+      "color": "#5B8CFF"
     },
     {
       "id": "326180",
@@ -275,7 +90,7 @@
         "Daniel Raim"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326180.html",
-      "color": "#FF8A5B"
+      "color": "#FF6B35"
     },
     {
       "id": "1000017272",
@@ -291,7 +106,7 @@
         "Bertrand Mandico"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017272.html",
-      "color": "#B967FF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000016431",
@@ -307,7 +122,7 @@
         "Janicke Askevold"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016431.html",
-      "color": "#FF8A5B"
+      "color": "#B967FF"
     },
     {
       "id": "1000023667",
@@ -323,7 +138,7 @@
         "Jay Duplass"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023667.html",
-      "color": "#E8458B"
+      "color": "#00C2FF"
     },
     {
       "id": "1000039482",
@@ -339,7 +154,7 @@
         "Sophie Heldman"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039482.html",
-      "color": "#FF3B5C"
+      "color": "#5B8CFF"
     },
     {
       "id": "294374",
@@ -355,7 +170,7 @@
         "Anthony Chen"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=294374.html",
-      "color": "#FF3B5C"
+      "color": "#FFD60A"
     },
     {
       "id": "1000042575",
@@ -371,7 +186,7 @@
         "Sompot Chidgasornpongse"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042575.html",
-      "color": "#00C2FF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000031926",
@@ -382,12 +197,12 @@
       ],
       "duration": "1h31min",
       "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la Culture missionné par le général de Gaulle, entame la traversée. Mais voilà, en plein…",
-      "poster": null,
+      "poster": "https://fr.web.img4.acsta.net/c_310_420/img/ea/82/ea82a83d6de64982d08541efb4ae1ca5.jpg",
       "directors": [
         "Ludovic Bernard"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031926.html",
-      "color": "#FFD60A"
+      "color": "#00b1f5"
     },
     {
       "id": "1000026193",
@@ -399,12 +214,12 @@
       ],
       "duration": "1h43min",
       "synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’arrive pas à oublier cette brève et improbable rencontre.Pendant sept ans, leurs vies suivent des…",
-      "poster": "https://fr.web.img3.acsta.net/c_310_420/img/91/ab/91abe5e588536a8e640791f469a3032a.jpg",
+      "poster": null,
       "directors": [
         "Nanni Moretti"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026193.html",
-      "color": "#8e3300"
+      "color": "#FFD60A"
     },
     {
       "id": "1000048761",
@@ -420,7 +235,7 @@
         "Hanaël El Yousfi"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048761.html",
-      "color": "#FF3B5C"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000036227",
@@ -436,7 +251,7 @@
         "Olivier Ducray"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036227.html",
-      "color": "#E8458B"
+      "color": "#FFD60A"
     },
     {
       "id": "1000022811",
@@ -452,7 +267,7 @@
         "Noah Segan"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022811.html",
-      "color": "#B967FF"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000014942",
@@ -470,7 +285,7 @@
         "Rémi Fréchette"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014942.html",
-      "color": "#FF3B5C"
+      "color": "#FFD60A"
     },
     {
       "id": "1000036365",
@@ -486,7 +301,7 @@
         "Kohei Kadowaki"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036365.html",
-      "color": "#FF6B35"
+      "color": "#00C2FF"
     },
     {
       "id": "1000022458",
@@ -504,7 +319,7 @@
         "Levin Peter"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022458.html",
-      "color": "#2EE59D"
+      "color": "#FF6B35"
     },
     {
       "id": "1000051707",
@@ -537,7 +352,7 @@
         "Tom Fontenille"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044050.html",
-      "color": "#B967FF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000028341",
@@ -569,7 +384,7 @@
         "Mathieu Denis"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028959.html",
-      "color": "#E8458B"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000018576",
@@ -601,7 +416,7 @@
         "Walter Thompson-Hernández"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037196.html",
-      "color": "#FF3B5C"
+      "color": "#B967FF"
     },
     {
       "id": "1000045262",
@@ -617,7 +432,7 @@
         "Léolo Victor-Pujebet"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045262.html",
-      "color": "#5B8CFF"
+      "color": "#E8458B"
     },
     {
       "id": "1000035477",
@@ -633,7 +448,7 @@
         "Hirokazu Kore-eda"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035477.html",
-      "color": "#FF3B5C"
+      "color": "#00C2FF"
     },
     {
       "id": "1000017996",
@@ -649,7 +464,7 @@
         "Élie Wajeman"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017996.html",
-      "color": "#FF3B5C"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000037190",
@@ -665,7 +480,7 @@
         "Stéphanie Pillonca"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037190.html",
-      "color": "#FF6B35"
+      "color": "#E8458B"
     },
     {
       "id": "1000022734",
@@ -682,7 +497,7 @@
         "Kelly O'Sullivan"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html",
-      "color": "#FF8A5B"
+      "color": "#FFD60A"
     },
     {
       "id": "1000021762",
@@ -698,7 +513,7 @@
         "Luc Picard"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021762.html",
-      "color": "#E8458B"
+      "color": "#FFD60A"
     },
     {
       "id": "1000029498",
@@ -714,7 +529,7 @@
         "Danny Boyle"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.html",
-      "color": "#7C4DFF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000033365",
@@ -730,7 +545,7 @@
         "Júlia De Paz Solvas"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033365.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000018715",
@@ -781,7 +596,7 @@
         "Roman Hüben"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051801.html",
-      "color": "#E8458B"
+      "color": "#2EE59D"
     },
     {
       "id": "312915",
@@ -797,7 +612,7 @@
         "Emily Atef"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312915.html",
-      "color": "#FFD60A"
+      "color": "#2EE59D"
     },
     {
       "id": "315018",
@@ -813,7 +628,7 @@
         "Aurélien Peilloux"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=315018.html",
-      "color": "#00C2FF"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000050258",
@@ -829,7 +644,7 @@
         "François Havez"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050258.html",
-      "color": "#E8458B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000049433",
@@ -862,7 +677,7 @@
         "Kukla Kesherović"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=325279.html",
-      "color": "#FF3B5C"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000023776",
@@ -878,7 +693,7 @@
         "Marie Kreutzer"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023776.html",
-      "color": "#B967FF"
+      "color": "#7C4DFF"
     },
     {
       "id": "327810",
@@ -894,7 +709,7 @@
         "Abel Ferry"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=327810.html",
-      "color": "#FF8A5B"
+      "color": "#E8458B"
     },
     {
       "id": "1000033616",
@@ -910,7 +725,7 @@
         "Grégoire Ludig"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033616.html",
-      "color": "#5B8CFF"
+      "color": "#FF3B5C"
     },
     {
       "id": "119263",
@@ -926,7 +741,7 @@
         "Lisa Immordino Vreeland"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=119263.html",
-      "color": "#B967FF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000024109",
@@ -953,14 +768,14 @@
         "Action",
         "Thriller"
       ],
-      "duration": "1h40min",
+      "duration": "1h46min",
       "synopsis": "Le trafiquant d'armes, Yuri Orlov, découvre qu'il a un fils, Anton. Ce dernier est en train de constituer une armée de mercenaires pour combattre les conflits au Moyen-Orient.",
       "poster": null,
       "directors": [
         "Andrew Niccol"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=316022.html",
-      "color": "#B967FF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000048256",
@@ -976,7 +791,7 @@
         "Stany Cambot"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048256.html",
-      "color": "#00C2FF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000015811",
@@ -992,7 +807,7 @@
         "Jesse Eisenberg"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015811.html",
-      "color": "#FF3B5C"
+      "color": "#FF6B35"
     },
     {
       "id": "1000047933",
@@ -1025,7 +840,7 @@
         "Edouard Pradel De Lamaze"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052052.html",
-      "color": "#FF3B5C"
+      "color": "#B967FF"
     },
     {
       "id": "1000034048",
@@ -1057,7 +872,7 @@
         "Christian Swegal"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=316461.html",
-      "color": "#00C2FF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000031477",
@@ -1074,7 +889,7 @@
         "Tiago Guedes"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031477.html",
-      "color": "#FFD60A"
+      "color": "#2EE59D"
     },
     {
       "id": "1000039330",
@@ -1091,7 +906,7 @@
         "Hakim Zouhani"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039330.html",
-      "color": "#FFD60A"
+      "color": "#7C4DFF"
     },
     {
       "id": "311446",
@@ -1107,7 +922,7 @@
         "Gilles Balbastre"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=311446.html",
-      "color": "#00C2FF"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000031768",
@@ -1123,7 +938,7 @@
         "Mads Mengel"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031768.html",
-      "color": "#5B8CFF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000031060",
@@ -1156,7 +971,7 @@
         "Radu Jude"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023483.html",
-      "color": "#5B8CFF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000047524",
@@ -1172,7 +987,7 @@
         "Vincent Chabloz"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047524.html",
-      "color": "#FF8A5B"
+      "color": "#FFD60A"
     },
     {
       "id": "1000054485",
@@ -1188,7 +1003,7 @@
         "Gérard Guerrieri"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054485.html",
-      "color": "#FFD60A"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000000503",
@@ -1205,7 +1020,7 @@
         "Leah Nelson"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000000503.html",
-      "color": "#2EE59D"
+      "color": "#00C2FF"
     },
     {
       "id": "1000034882",
@@ -1221,7 +1036,7 @@
         "Joshua Giuliano"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034882.html",
-      "color": "#E8458B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000044335",
@@ -1253,7 +1068,7 @@
         "Rostislav Kirpičenko"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027308.html",
-      "color": "#E8458B"
+      "color": "#00C2FF"
     },
     {
       "id": "1000048032",
@@ -1269,7 +1084,7 @@
         "Tudor Giurgiu"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048032.html",
-      "color": "#FFD60A"
+      "color": "#FF8A5B"
     },
     {
       "id": "310517",
@@ -1285,7 +1100,7 @@
         "Mees Peijnenburg"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=310517.html",
-      "color": "#FFD60A"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000041618",
@@ -1301,7 +1116,7 @@
         "Azlarabe Alaoui"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041618.html",
-      "color": "#00C2FF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000025577",
@@ -1334,7 +1149,7 @@
         "Andrew Goff"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050293.html",
-      "color": "#FF6B35"
+      "color": "#5B8CFF"
     },
     {
       "id": "324542",
@@ -1350,7 +1165,7 @@
         "Zou Jing"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324542.html",
-      "color": "#5B8CFF"
+      "color": "#E8458B"
     },
     {
       "id": "1000052470",
@@ -1366,7 +1181,7 @@
         "Nicolas Réglat"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052470.html",
-      "color": "#00C2FF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000039229",
@@ -1384,7 +1199,7 @@
         "Kiyoshi Kurosawa"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039229.html",
-      "color": "#E8458B"
+      "color": "#00C2FF"
     },
     {
       "id": "255111",
@@ -1402,7 +1217,7 @@
         "Gina Prince-Bythewood"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=255111.html",
-      "color": "#5B8CFF"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000023486",
@@ -1419,7 +1234,7 @@
         "Bo-Sol Kim"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023486.html",
-      "color": "#7C4DFF"
+      "color": "#00C2FF"
     },
     {
       "id": "1000025683",
@@ -1437,7 +1252,7 @@
         "Laurent Bru"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025683.html",
-      "color": "#5B8CFF"
+      "color": "#FFD60A"
     },
     {
       "id": "314259",
@@ -1453,7 +1268,7 @@
         "Bobby Moresco"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=314259.html",
-      "color": "#FF3B5C"
+      "color": "#2EE59D"
     },
     {
       "id": "1000007344",
@@ -1469,7 +1284,7 @@
         "Jacques Maillot"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000007344.html",
-      "color": "#E8458B"
+      "color": "#FF8A5B"
     },
     {
       "id": "274235",
@@ -1485,7 +1300,7 @@
         "Martha Coolidge"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=274235.html",
-      "color": "#B967FF"
+      "color": "#00C2FF"
     },
     {
       "id": "320833",
@@ -1517,7 +1332,7 @@
         "Goro Kuji"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032798.html",
-      "color": "#FF6B35"
+      "color": "#FFD60A"
     },
     {
       "id": "1000052525",
@@ -1533,7 +1348,7 @@
         "Mostafa Heravi"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052525.html",
-      "color": "#FFD60A"
+      "color": "#2EE59D"
     },
     {
       "id": "1000016340",
@@ -1549,7 +1364,7 @@
       "poster": null,
       "directors": [],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016340.html",
-      "color": "#FFD60A"
+      "color": "#FF6B35"
     },
     {
       "id": "300592",
@@ -1565,7 +1380,7 @@
         "Maxime Roy"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=300592.html",
-      "color": "#5B8CFF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000043346",
@@ -1581,7 +1396,7 @@
         "Marie Clementine Dusabejambo"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043346.html",
-      "color": "#2EE59D"
+      "color": "#FF6B35"
     },
     {
       "id": "1000041526",
@@ -1599,7 +1414,7 @@
         "Jean-Paul Guigue"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041526.html",
-      "color": "#00C2FF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000046527",
@@ -1615,7 +1430,7 @@
         "Karen Di Porto"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046527.html",
-      "color": "#7C4DFF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000014959",
@@ -1650,7 +1465,7 @@
         "Julie Bertuccelli"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043425.html",
-      "color": "#FF6B35"
+      "color": "#2EE59D"
     },
     {
       "id": "1000024790",
@@ -1666,7 +1481,7 @@
         "Hubert Caron-Guay"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024790.html",
-      "color": "#FFD60A"
+      "color": "#B967FF"
     },
     {
       "id": "21247",
@@ -1682,7 +1497,7 @@
         "Konrad Wolf"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=21247.html",
-      "color": "#5B8CFF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000045317",
@@ -1698,7 +1513,7 @@
         "Barrie Kosky"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045317.html",
-      "color": "#FF8A5B"
+      "color": "#00C2FF"
     },
     {
       "id": "327299",
@@ -1716,7 +1531,7 @@
         "Rainer Frimmel"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=327299.html",
-      "color": "#FF3B5C"
+      "color": "#00C2FF"
     },
     {
       "id": "51579",
@@ -1732,7 +1547,7 @@
         "Konrad Wolf"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=51579.html",
-      "color": "#5B8CFF"
+      "color": "#B967FF"
     },
     {
       "id": "1000040093",
@@ -1748,7 +1563,7 @@
         "Fabianny Deschamps"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040093.html",
-      "color": "#E8458B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000044865",
@@ -1764,7 +1579,7 @@
         "Linda Hambäck"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044865.html",
-      "color": "#FF6B35"
+      "color": "#7C4DFF"
     },
     {
       "id": "280074",
@@ -1781,7 +1596,7 @@
         "Julien Chheng"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=280074.html",
-      "color": "#B967FF"
+      "color": "#FF8A5B"
     },
     {
       "id": "318151",
@@ -1798,7 +1613,7 @@
         "Shahrbanoo Sadat"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=318151.html",
-      "color": "#B967FF"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000011453",
@@ -1816,7 +1631,7 @@
         "M. Night Shyamalan"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011453.html",
-      "color": "#E8458B"
+      "color": "#FF6B35"
     },
     {
       "id": "1000057018",
@@ -1832,7 +1647,7 @@
         "Julien Cayot"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057018.html",
-      "color": "#FF6B35"
+      "color": "#FFD60A"
     },
     {
       "id": "40672",
@@ -1850,7 +1665,7 @@
         "Wolfgang Kohlhaase"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=40672.html",
-      "color": "#FF3B5C"
+      "color": "#00C2FF"
     },
     {
       "id": "1000023611",
@@ -1883,7 +1698,7 @@
         "Ira Sachs"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032383.html",
-      "color": "#00C2FF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000055979",
@@ -1900,7 +1715,7 @@
         "Pauline Cabrol-Mathieu"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055979.html",
-      "color": "#FF6B35"
+      "color": "#E8458B"
     },
     {
       "id": "1000037332",
@@ -1916,7 +1731,7 @@
         "Hugo Sobelman"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037332.html",
-      "color": "#5B8CFF"
+      "color": "#E8458B"
     },
     {
       "id": "1000024585",
@@ -1933,7 +1748,7 @@
         "Kathleen Good"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024585.html",
-      "color": "#FF6B35"
+      "color": "#B967FF"
     },
     {
       "id": "1000022203",
@@ -1949,7 +1764,7 @@
         "Blerta Basholli"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022203.html",
-      "color": "#FFD60A"
+      "color": "#FF8A5B"
     },
     {
       "id": "146592",
@@ -1985,7 +1800,7 @@
         "Akira Kurosawa"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=709.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000054206",
@@ -2004,7 +1819,7 @@
         "David Serero"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054206.html",
-      "color": "#FF6B35"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000044110",
@@ -2020,7 +1835,7 @@
         "Rahma Benhamou-El Madani"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044110.html",
-      "color": "#B967FF"
+      "color": "#E8458B"
     },
     {
       "id": "1000043430",
@@ -2037,7 +1852,7 @@
         "Rahma Benhamou-El Madani"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043430.html",
-      "color": "#FF8A5B"
+      "color": "#00C2FF"
     },
     {
       "id": "1000044691",
@@ -2070,7 +1885,7 @@
         "Yann Berlier"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013358.html",
-      "color": "#FF8A5B"
+      "color": "#B967FF"
     },
     {
       "id": "1000039624",
@@ -2087,7 +1902,7 @@
         "Gilles de Maistre"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039624.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000041813",
@@ -2106,7 +1921,7 @@
         "Clémentine Campos"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041813.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000023777",
@@ -2124,7 +1939,7 @@
         "Jeremy Saulnier"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023777.html",
-      "color": "#E8458B"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000019085",
@@ -2141,7 +1956,7 @@
         "Potsy Ponciroli"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019085.html",
-      "color": "#5B8CFF"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000016291",
@@ -2158,7 +1973,7 @@
         "Raphaël Balboni"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016291.html",
-      "color": "#00C2FF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000029139",
@@ -2174,7 +1989,7 @@
         "Aina Clotet"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029139.html",
-      "color": "#7C4DFF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000041408",
@@ -2190,7 +2005,7 @@
         "Liza Guillamot"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041408.html",
-      "color": "#FF8A5B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000041162",
@@ -2222,7 +2037,7 @@
         "Emmanuel Courcol"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020507.html",
-      "color": "#B967FF"
+      "color": "#00C2FF"
     },
     {
       "id": "1000023874",
@@ -2256,7 +2071,7 @@
         "Corinne Sullivan"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034569.html",
-      "color": "#5B8CFF"
+      "color": "#7C4DFF"
     },
     {
       "id": "285136",
@@ -2272,7 +2087,7 @@
         "Wim Wenders"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=285136.html",
-      "color": "#2EE59D"
+      "color": "#FF6B35"
     },
     {
       "id": "1000008280",
@@ -2289,7 +2104,7 @@
         "Chris Nash"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008280.html",
-      "color": "#FFD60A"
+      "color": "#E8458B"
     },
     {
       "id": "1000056736",
@@ -2305,7 +2120,7 @@
         "Loup Bureau"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.html",
-      "color": "#FFD60A"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000047034",
@@ -2321,7 +2136,7 @@
         "Paul Leluc"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047034.html",
-      "color": "#2EE59D"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000055455",
@@ -2337,7 +2152,7 @@
         "Juliette Achard"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055455.html",
-      "color": "#E8458B"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000055207",
@@ -2353,7 +2168,7 @@
         "Sylvain Desclous"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055207.html",
-      "color": "#00C2FF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000004480",
@@ -2436,7 +2251,7 @@
         "Frédéric Quiring"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044851.html",
-      "color": "#FF3B5C"
+      "color": "#FFD60A"
     },
     {
       "id": "1000027133",
@@ -2452,7 +2267,7 @@
         "Sho Miyake"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027133.html",
-      "color": "#FF3B5C"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000031237",
@@ -2469,7 +2284,7 @@
         "Daniele Vicari"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031237.html",
-      "color": "#B967FF"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000014174",
@@ -2485,7 +2300,7 @@
         "Mikhaël Hers"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014174.html",
-      "color": "#5B8CFF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000047942",
@@ -2502,7 +2317,7 @@
         "Gilles Penso"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047942.html",
-      "color": "#2EE59D"
+      "color": "#B967FF"
     },
     {
       "id": "1000044052",
@@ -2518,7 +2333,7 @@
         "Karim Lakzadeh"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044052.html",
-      "color": "#E8458B"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000034898",
@@ -2534,7 +2349,7 @@
         "Gábor Holtai"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.html",
-      "color": "#FF3B5C"
+      "color": "#E8458B"
     },
     {
       "id": "1000010349",
@@ -2566,7 +2381,23 @@
         "Benson Lee"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027922.html",
-      "color": "#7C4DFF"
+      "color": "#FF3B5C"
+    },
+    {
+      "id": "1000011678",
+      "title": "Katanga - La danse des scorpions",
+      "releaseDate": "2027-02-24",
+      "genres": [
+        "Drame"
+      ],
+      "duration": "1h53min",
+      "synopsis": "Après un complot raté contre sa couronne, le roi Pazouknaam nomme son cousin Katanga au poste de chef des armées. Conscient de la lourdeur de la tâche, Katanga consulte un devin pour la réussite de sa mission. Le devin lit dans le sable que Katanga devrait être roi à la place…",
+      "poster": null,
+      "directors": [
+        "Dani Kouyaté"
+      ],
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011678.html",
+      "color": "#00C2FF"
     },
     {
       "id": "1000031694",
@@ -2582,7 +2413,7 @@
         "May el-Toukhy"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031694.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000009119",
@@ -2598,7 +2429,7 @@
         "Visar Morina"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000009119.html",
-      "color": "#E8458B"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000031017",
@@ -2630,7 +2461,7 @@
         "Tommaso Usberti"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=318141.html",
-      "color": "#FF6B35"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000055779",
@@ -2646,7 +2477,7 @@
         "Zak Kedzi"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055779.html",
-      "color": "#7C4DFF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000019577",
@@ -2662,7 +2493,7 @@
         "Mark Jenkin"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019577.html",
-      "color": "#B967FF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000056929",
@@ -2679,7 +2510,7 @@
         "Louis Morissette"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056929.html",
-      "color": "#FFD60A"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000033019",
@@ -2696,7 +2527,7 @@
         "Santiago Menghini"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033019.html",
-      "color": "#5B8CFF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000035548",
@@ -2745,7 +2576,7 @@
         "Simon Stone"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037484.html",
-      "color": "#00C2FF"
+      "color": "#E8458B"
     },
     {
       "id": "1000019670",
@@ -2761,7 +2592,7 @@
         "Mohammed Sawwaf"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019670.html",
-      "color": "#00C2FF"
+      "color": "#B967FF"
     },
     {
       "id": "1000031546",
@@ -2777,7 +2608,7 @@
         "Virgil Vernier"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031546.html",
-      "color": "#FFD60A"
+      "color": "#2EE59D"
     },
     {
       "id": "1000049221",
@@ -2793,7 +2624,7 @@
         "Maurice Hermet"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049221.html",
-      "color": "#B967FF"
+      "color": "#E8458B"
     },
     {
       "id": "1000044588",
@@ -2809,7 +2640,7 @@
         "Eric Lavaine"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044588.html",
-      "color": "#B967FF"
+      "color": "#FF8A5B"
     },
     {
       "id": "119080",
@@ -2843,7 +2674,7 @@
         "Reynold de Guenyveau"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053284.html",
-      "color": "#B967FF"
+      "color": "#E8458B"
     },
     {
       "id": "1000022994",
@@ -2859,7 +2690,7 @@
         "Antoine Giorgini"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.html",
-      "color": "#2EE59D"
+      "color": "#00C2FF"
     },
     {
       "id": "1000026045",
@@ -2878,7 +2709,7 @@
         "Enrico Casarosa"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026045.html",
-      "color": "#5B8CFF"
+      "color": "#E8458B"
     },
     {
       "id": "1000030658",
@@ -2911,7 +2742,7 @@
         "David Dufresne"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039766.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "6211",
@@ -2927,7 +2758,7 @@
         "Idrissa Ouedraogo"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html",
-      "color": "#FFD60A"
+      "color": "#FF3B5C"
     },
     {
       "id": "123695",
@@ -2944,7 +2775,7 @@
         "Fyodor Khitruk"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=123695.html",
-      "color": "#FF3B5C"
+      "color": "#7C4DFF"
     },
     {
       "id": "3082",
@@ -2960,7 +2791,7 @@
         "Idrissa Ouedraogo"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3082.html",
-      "color": "#B967FF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000053992",
@@ -2992,7 +2823,7 @@
         "Andrew Haigh"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000030693.html",
-      "color": "#00C2FF"
+      "color": "#B967FF"
     },
     {
       "id": "1000048894",
@@ -3008,7 +2839,7 @@
         "Ornella Pacchioni"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048894.html",
-      "color": "#E8458B"
+      "color": "#00C2FF"
     },
     {
       "id": "1000013602",
@@ -3017,14 +2848,14 @@
       "genres": [
         "Drame"
       ],
-      "duration": null,
+      "duration": "1h41min",
       "synopsis": "Un travailleur social se consacre à la réinsertion d’enfants qui ont abandonné l’école dans les rues de Naples grâce aux arts du cirque.",
       "poster": null,
       "directors": [
         "Cécile Allegra"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013602.html",
-      "color": "#B967FF"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000020292",
@@ -3042,7 +2873,7 @@
         "Alexandre Astier"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020292.html",
-      "color": "#FF3B5C"
+      "color": "#B967FF"
     },
     {
       "id": "294813",
@@ -3074,7 +2905,7 @@
         "Benjamin Busnel"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026623.html",
-      "color": "#FFD60A"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000008859",
@@ -3090,7 +2921,7 @@
         "Laetitia Carton"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000008859.html",
-      "color": "#E8458B"
+      "color": "#2EE59D"
     },
     {
       "id": "313959",
@@ -3099,14 +2930,14 @@
       "genres": [
         "Documentaire"
       ],
-      "duration": null,
+      "duration": "1h36min",
       "synopsis": "Et si la montée de l'extrême droite n'était pas une fatalité ?Olivier Besancenot décide de partir sur les pas de Miguel Enríquez, l’une des figures de la gauche révolutionnaire latino-américaine, mort à trente ans en combattant la dictature de Pinochet. À la recherche de ses…",
       "poster": null,
       "directors": [
         "Olivier Besancenot"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313959.html",
-      "color": "#7C4DFF"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000048613",
@@ -3132,14 +2963,14 @@
       "genres": [
         "Drame"
       ],
-      "duration": null,
+      "duration": "1h14min",
       "synopsis": "Durant la guerre civile au Myanmar, Mi-Thet, une jeune femme birmane est employée dans une usine de vêtements à Yangon. Depuis deux mois, les salaires n'ont pas été payés et un groupe d'ouvrières, dirigé par la jeune Nyein-Nyein, s'organise pour revendiquer. Mi-Thet, dont la…",
       "poster": null,
       "directors": [
         "The Maw Naing"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.html",
-      "color": "#FF6B35"
+      "color": "#2EE59D"
     },
     {
       "id": "1000036768",
@@ -3155,7 +2986,7 @@
         "Jennifer Devoldere"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036768.html",
-      "color": "#2EE59D"
+      "color": "#FFD60A"
     },
     {
       "id": "1000055151",
@@ -3164,7 +2995,7 @@
       "genres": [
         "Divers"
       ],
-      "duration": null,
+      "duration": "1h15min",
       "synopsis": "Soleil Noir est un photographe star des réseaux sociaux. Lors du tournage d’un documentaire sur lui, Soleil Noir se dévoile petit à petit à la caméra, laissant transparaître un personnage avec des zones d’ombres et de noirceur. Qui est vraiment Soleil Noir ? Que se cache-t-il…",
       "poster": null,
       "directors": [
@@ -3180,14 +3011,14 @@
       "genres": [
         "Drame"
       ],
-      "duration": null,
+      "duration": "1h49min",
       "synopsis": "Au milieu de la folie de la fin des années 1980 et de la montée de l’épidémie de sida, Boaz, 12 ans, découvre un secret dévastateur concernant le père qu’il idolâtre, un secret qui menace de déchirer sa famille.",
       "poster": null,
       "directors": [
         "Moshe Rosenthal"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html",
-      "color": "#2EE59D"
+      "color": "#E8458B"
     },
     {
       "id": "1000020045",
@@ -3203,7 +3034,7 @@
         "Diego Luna"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020045.html",
-      "color": "#FF6B35"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000039956",
@@ -3220,7 +3051,7 @@
         "Gael García Bernal"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039956.html",
-      "color": "#FF6B35"
+      "color": "#00C2FF"
     },
     {
       "id": "1000044054",
@@ -3229,7 +3060,7 @@
       "genres": [
         "Comédie"
       ],
-      "duration": null,
+      "duration": "1h29min",
       "synopsis": "Cet été, Johanna reste à Genève. Elle partage son temps entre l’usine où elle assemble des montres de luxe, ses amis et la vieille Coccinelle qu’elle retape avec une idée en tête : participer à une course en Belgique. L’occasion de prendre sa revanche sur les machos de la…",
       "poster": null,
       "directors": [
@@ -3237,7 +3068,7 @@
         "Aline Suter"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html",
-      "color": "#FF6B35"
+      "color": "#E8458B"
     },
     {
       "id": "326225",
@@ -3246,14 +3077,14 @@
       "genres": [
         "Thriller"
       ],
-      "duration": null,
+      "duration": "1h52min",
       "synopsis": "Décembre 1981. Arrivée à Varsovie pour donner une conférence, Joan Andrews, éminente professeure britannique, découvre une ville calme en apparence. Mais au petit matin, tout bascule : la loi martiale est décrétée. Téléphones coupés, frontières fermées, chars dans les rues...…",
       "poster": null,
       "directors": [
         "Kasia Adamik"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html",
-      "color": "#2EE59D"
+      "color": "#FF6B35"
     },
     {
       "id": "1000045552",
@@ -3269,7 +3100,7 @@
         "Nicolas Boukhrief"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045552.html",
-      "color": "#E8458B"
+      "color": "#FF8A5B"
     },
     {
       "id": "313042",
@@ -3286,7 +3117,7 @@
         "Liu Jian"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313042.html",
-      "color": "#00C2FF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000052461",
@@ -3302,7 +3133,7 @@
         "Roland Nurier"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052461.html",
-      "color": "#2EE59D"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000056548",
@@ -3319,7 +3150,7 @@
         "Cyril Dion"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056548.html",
-      "color": "#FF8A5B"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000047506",
@@ -3335,7 +3166,7 @@
         "Anaïs Aidoud"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047506.html",
-      "color": "#5B8CFF"
+      "color": "#E8458B"
     },
     {
       "id": "247961",
@@ -3353,7 +3184,7 @@
         "Michael Morris"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=247961.html",
-      "color": "#2EE59D"
+      "color": "#00C2FF"
     },
     {
       "id": "1000022451",
@@ -3369,7 +3200,7 @@
         "Ana Cristina Barragán"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022451.html",
-      "color": "#B967FF"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000022204",
@@ -3386,7 +3217,7 @@
         "Élise Girard"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022204.html",
-      "color": "#FF8A5B"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000034545",
@@ -3402,7 +3233,7 @@
         "Mathieu Sapin"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034545.html",
-      "color": "#FF8A5B"
+      "color": "#FF6B35"
     },
     {
       "id": "1000039177",
@@ -3418,7 +3249,7 @@
         "Vincent Mariette"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039177.html",
-      "color": "#FF8A5B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000006479",
@@ -3434,7 +3265,7 @@
         "Sara Ishaq"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000006479.html",
-      "color": "#E8458B"
+      "color": "#00C2FF"
     },
     {
       "id": "1000054824",
@@ -3450,7 +3281,7 @@
         "Bruno François-Boucher"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.html",
-      "color": "#FF3B5C"
+      "color": "#2EE59D"
     },
     {
       "id": "1000053446",
@@ -3467,7 +3298,7 @@
         "Jérémy Laval"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053446.html",
-      "color": "#FF8A5B"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000048981",
@@ -3483,7 +3314,7 @@
         "Hong Sang-soo"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048981.html",
-      "color": "#FFD60A"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000039221",
@@ -3515,7 +3346,7 @@
         "Thomas Lilti"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022207.html",
-      "color": "#2EE59D"
+      "color": "#FFD60A"
     },
     {
       "id": "1000019336",
@@ -3547,7 +3378,7 @@
         "Judd Apatow"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023178.html",
-      "color": "#5B8CFF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000039580",
@@ -3565,7 +3396,7 @@
         "Paul Negoescu"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039580.html",
-      "color": "#E8458B"
+      "color": "#00C2FF"
     },
     {
       "id": "1000054209",
@@ -3581,7 +3412,7 @@
         "Eric Baudelaire"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.html",
-      "color": "#2EE59D"
+      "color": "#00C2FF"
     },
     {
       "id": "1000028340",
@@ -3599,7 +3430,7 @@
         "Hirase Kentaro"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.html",
-      "color": "#FF6B35"
+      "color": "#FFD60A"
     },
     {
       "id": "1000027163",
@@ -3615,7 +3446,7 @@
         "Margherita Spampinato"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027163.html",
-      "color": "#00C2FF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000002997",
@@ -3627,12 +3458,12 @@
       ],
       "duration": null,
       "synopsis": "Un nouveau film du MonsterVerse.",
-      "poster": "https://fr.web.img6.acsta.net/c_310_420/img/a6/47/a647bf57e26f56f0b8a46d9079278045.jpg",
+      "poster": "https://fr.web.img3.acsta.net/c_310_420/img/c5/81/c581f6894466c0d3b9cebc11d0cff15b.jpg",
       "directors": [
         "Grant Sputore"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000002997.html",
-      "color": "#e44b03"
+      "color": "#fb5d00"
     },
     {
       "id": "1000029992",
@@ -3649,7 +3480,7 @@
         "Volker Schlöndorff"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029992.html",
-      "color": "#FF3B5C"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000050200",
@@ -3663,9 +3494,11 @@
       "duration": null,
       "synopsis": "",
       "poster": null,
-      "directors": [],
+      "directors": [
+        "Norihiro Naganuma"
+      ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.html",
-      "color": "#E8458B"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000016065",
@@ -3681,7 +3514,7 @@
         "Laïla Marrakchi"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016065.html",
-      "color": "#E8458B"
+      "color": "#FF3B5C"
     },
     {
       "id": "257274",
@@ -3700,7 +3533,7 @@
         "Léahn Vivier-Chapas"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=257274.html",
-      "color": "#FF6B35"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000036259",
@@ -3716,7 +3549,7 @@
         "Guy Nattiv"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036259.html",
-      "color": "#00C2FF"
+      "color": "#FFD60A"
     },
     {
       "id": "289083",
@@ -3733,7 +3566,7 @@
         "Konstantina Kotzamani"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=289083.html",
-      "color": "#FF3B5C"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000013719",
@@ -3749,7 +3582,7 @@
         "Radu Mihaileanu"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.html",
-      "color": "#FF8A5B"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000017999",
@@ -3782,7 +3615,7 @@
         "Cheyenne Carron"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054039.html",
-      "color": "#FF8A5B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000044861",
@@ -3798,7 +3631,7 @@
         "Louise Bagnall"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044861.html",
-      "color": "#2EE59D"
+      "color": "#00C2FF"
     },
     {
       "id": "314369",
@@ -3815,7 +3648,7 @@
         "Yann Gonzalez"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=314369.html",
-      "color": "#7C4DFF"
+      "color": "#B967FF"
     },
     {
       "id": "325263",
@@ -3831,7 +3664,7 @@
         "Guillaume Massart"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=325263.html",
-      "color": "#00C2FF"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000043418",
@@ -3847,7 +3680,7 @@
         "Frank Bellocq"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043418.html",
-      "color": "#FF8A5B"
+      "color": "#FFD60A"
     },
     {
       "id": "1000027643",
@@ -3865,7 +3698,7 @@
         "Paolo Strippoli"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027643.html",
-      "color": "#7C4DFF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000056604",
@@ -3881,7 +3714,7 @@
         "Yassine Fennane"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056604.html",
-      "color": "#00C2FF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000033759",
@@ -3915,7 +3748,7 @@
         "Anne Paulicevich"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html",
-      "color": "#FFD60A"
+      "color": "#E8458B"
     },
     {
       "id": "1000007308",
@@ -3932,7 +3765,7 @@
         "Faraz Shariat"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000007308.html",
-      "color": "#FF8A5B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000050038",
@@ -3950,7 +3783,7 @@
         "David Sarrio"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050038.html",
-      "color": "#7C4DFF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000017329",
@@ -3985,7 +3818,7 @@
         "Roshan Sethi"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024299.html",
-      "color": "#FF3B5C"
+      "color": "#FFD60A"
     },
     {
       "id": "1000034686",
@@ -4003,7 +3836,7 @@
         "Harald Zwart"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034686.html",
-      "color": "#2EE59D"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000034556",
@@ -4020,7 +3853,7 @@
         "Bastien Daret"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034556.html",
-      "color": "#FF8A5B"
+      "color": "#FF6B35"
     },
     {
       "id": "1000039576",
@@ -4052,7 +3885,7 @@
         "Dominique Cabrera"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328094.html",
-      "color": "#FF6B35"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000026727",
@@ -4100,7 +3933,7 @@
         "Clovis Cornillac"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000030646.html",
-      "color": "#7C4DFF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000024000",
@@ -4135,7 +3968,7 @@
         "Salem Massalha"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054996.html",
-      "color": "#FFD60A"
+      "color": "#B967FF"
     },
     {
       "id": "1000031289",
@@ -4151,7 +3984,7 @@
         "Frank Berry (II)"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031289.html",
-      "color": "#FF6B35"
+      "color": "#B967FF"
     },
     {
       "id": "44130",
@@ -4167,7 +4000,7 @@
         "Mamoru Oshii"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=44130.html",
-      "color": "#2EE59D"
+      "color": "#7C4DFF"
     },
     {
       "id": "326985",
@@ -4200,7 +4033,7 @@
         "Maja Ajmia Zellama"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=318243.html",
-      "color": "#FFD60A"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000046438",
@@ -4233,7 +4066,7 @@
         "Xavier Giacometti"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047793.html",
-      "color": "#E8458B"
+      "color": "#2EE59D"
     },
     {
       "id": "1000048882",
@@ -4282,7 +4115,7 @@
         "Pierre Menahem"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013357.html",
-      "color": "#2EE59D"
+      "color": "#00C2FF"
     },
     {
       "id": "32243",
@@ -4299,7 +4132,7 @@
         "Hayao Miyazaki"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=32243.html",
-      "color": "#7C4DFF"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000020504",
@@ -4316,7 +4149,7 @@
         "Lionel Samain"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020504.html",
-      "color": "#2EE59D"
+      "color": "#FFD60A"
     },
     {
       "id": "1000033612",
@@ -4333,7 +4166,7 @@
         "Felix Randau"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033612.html",
-      "color": "#00C2FF"
+      "color": "#B967FF"
     },
     {
       "id": "53230",
@@ -4349,7 +4182,7 @@
         "Taiji Yabushita"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=53230.html",
-      "color": "#00C2FF"
+      "color": "#B967FF"
     },
     {
       "id": "1000047137",
@@ -4365,7 +4198,7 @@
         "Hakim Bougheraba"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047137.html",
-      "color": "#E8458B"
+      "color": "#5B8CFF"
     },
     {
       "id": "305524",
@@ -4399,7 +4232,7 @@
         "Matt Black"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014772.html",
-      "color": "#FFD60A"
+      "color": "#2EE59D"
     },
     {
       "id": "315382",
@@ -4451,7 +4284,7 @@
         "Stephen Moyer"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=308363.html",
-      "color": "#7C4DFF"
+      "color": "#E8458B"
     },
     {
       "id": "326685",
@@ -4469,7 +4302,7 @@
         "Frederik Du Chau"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=326685.html",
-      "color": "#FF3B5C"
+      "color": "#FFD60A"
     },
     {
       "id": "1000025901",
@@ -4485,7 +4318,7 @@
         "Giuseppe Tornatore"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025901.html",
-      "color": "#7C4DFF"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000032833",
@@ -4501,7 +4334,7 @@
         "Ione Hernández"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032833.html",
-      "color": "#00C2FF"
+      "color": "#B967FF"
     },
     {
       "id": "327936",
@@ -4533,7 +4366,7 @@
         "Mari Sanders"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043234.html",
-      "color": "#FF3B5C"
+      "color": "#00C2FF"
     },
     {
       "id": "1000020416",
@@ -4549,7 +4382,7 @@
         "Chloe Domont"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020416.html",
-      "color": "#7C4DFF"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000049862",
@@ -4565,7 +4398,7 @@
         "Mathieu Cesar"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049862.html",
-      "color": "#7C4DFF"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000038833",
@@ -4582,7 +4415,7 @@
         "Franck Victor"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038833.html",
-      "color": "#FF3B5C"
+      "color": "#5B8CFF"
     },
     {
       "id": "223110",
@@ -4634,7 +4467,7 @@
         "Yulin Kuang"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=317392.html",
-      "color": "#FF3B5C"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000044866",
@@ -4650,7 +4483,7 @@
         "Cherifa Bakhti"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044866.html",
-      "color": "#7C4DFF"
+      "color": "#FFD60A"
     },
     {
       "id": "2767",
@@ -4666,7 +4499,7 @@
         "Shôhei Imamura"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=2767.html",
-      "color": "#B967FF"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000016853",
@@ -4699,7 +4532,7 @@
         "Konrad Wolf"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=27950.html",
-      "color": "#E8458B"
+      "color": "#FFD60A"
     },
     {
       "id": "248126",
@@ -4732,7 +4565,7 @@
         "Nolwenn Hervé"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042278.html",
-      "color": "#FF3B5C"
+      "color": "#B967FF"
     },
     {
       "id": "1000035793",
@@ -4750,7 +4583,7 @@
         "Gabriel Osorio Vargas"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000035793.html",
-      "color": "#2EE59D"
+      "color": "#FF6B35"
     },
     {
       "id": "183189",
@@ -4766,7 +4599,7 @@
         "Shinji Sōmai"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html",
-      "color": "#FF8A5B"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000046138",
@@ -4782,7 +4615,7 @@
         "Oliver Mears"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046138.html",
-      "color": "#2EE59D"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000024534",
@@ -4800,6 +4633,23 @@
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024534.html",
       "color": "#e0e0e0"
+    },
+    {
+      "id": "1000022350",
+      "title": "Dragons 2",
+      "releaseDate": "2027-05-19",
+      "genres": [
+        "Aventure",
+        "Fantastique"
+      ],
+      "duration": null,
+      "synopsis": "Deux ans après avoir pacifié Vikings et dragons, Harold (Mason Thames), Krokmou, Astrid (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à préparer Harold à sa succession, même si le jeune…",
+      "poster": "https://fr.web.img2.acsta.net/c_310_420/img/92/21/9221e66166a4425a31bef107bbc072da.jpg",
+      "directors": [
+        "Dean DeBlois"
+      ],
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html",
+      "color": "#cc6f1b"
     },
     {
       "id": "327599",
@@ -4835,7 +4685,7 @@
         "Olivier Staphylas"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=317063.html",
-      "color": "#7C4DFF"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000049634",
@@ -4887,6 +4737,22 @@
       "color": "#e0e0e0"
     },
     {
+      "id": "216679",
+      "title": "Tokyo Heaven",
+      "releaseDate": "2027-05-19",
+      "genres": [
+        "Drame"
+      ],
+      "duration": null,
+      "synopsis": "Une jeune mannequin adulée meurt dans un accident de la route. L’occasion lui est donnée de retourner sur terre, où elle se rapproche du publiciste qui œuvre à maquiller sa mort.",
+      "poster": null,
+      "directors": [
+        "Shinji Sōmai"
+      ],
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html",
+      "color": "#00C2FF"
+    },
+    {
       "id": "1000036756",
       "title": "Untitled James Wan Paranormal Activity",
       "releaseDate": "2027-05-19",
@@ -4901,7 +4767,23 @@
         "Ian Tuason"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036756.html",
-      "color": "#FF6B35"
+      "color": "#00C2FF"
+    },
+    {
+      "id": "216899",
+      "title": "Wait and see",
+      "releaseDate": "2027-05-19",
+      "genres": [
+        "Drame"
+      ],
+      "duration": null,
+      "synopsis": "En rentrant chez lui, un père de famille reçoit la visite de son propre père, qu’il croyait mort. Il accueille ce dernier dans sa maison, où sa femme, son fils et sa belle-mère vivent ensemble. Le vieil homme, excentrique et alcoolique, prend ses aises et devient vite…",
+      "poster": null,
+      "directors": [
+        "Shinji Sōmai"
+      ],
+      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html",
+      "color": "#00C2FF"
     },
     {
       "id": "310191",
@@ -4954,23 +4836,6 @@
       "color": "#a3180e"
     },
     {
-      "id": "1000022350",
-      "title": "Dragons 2",
-      "releaseDate": "2027-06-09",
-      "genres": [
-        "Aventure",
-        "Fantastique"
-      ],
-      "duration": null,
-      "synopsis": "Deux ans après avoir pacifié Vikings et dragons, Harold (Mason Thames), Krokmou, Astrid (Nico Parker) et leurs amis ont réussi à instaurer l’harmonie sur l’île de Beurk. Leur chef Stoïck la Brute (Gerard Butler) commence à préparer Harold à sa succession, même si le jeune…",
-      "poster": "https://fr.web.img2.acsta.net/c_310_420/img/92/21/9221e66166a4425a31bef107bbc072da.jpg",
-      "directors": [
-        "Dean DeBlois"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022350.html",
-      "color": "#cc6f1b"
-    },
-    {
       "id": "1000033822",
       "title": "Invisibles",
       "releaseDate": "2027-06-09",
@@ -5000,39 +4865,7 @@
         "Parker Finn"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004913.html",
-      "color": "#7C4DFF"
-    },
-    {
-      "id": "216679",
-      "title": "Tokyo Heaven",
-      "releaseDate": "2027-06-09",
-      "genres": [
-        "Drame"
-      ],
-      "duration": null,
-      "synopsis": "Une jeune mannequin adulée meurt dans un accident de la route. L’occasion lui est donnée de retourner sur terre, où elle se rapproche du publiciste qui œuvre à maquiller sa mort.",
-      "poster": null,
-      "directors": [
-        "Shinji Sōmai"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=216679.html",
-      "color": "#7C4DFF"
-    },
-    {
-      "id": "216899",
-      "title": "Wait and see",
-      "releaseDate": "2027-06-09",
-      "genres": [
-        "Drame"
-      ],
-      "duration": null,
-      "synopsis": "En rentrant chez lui, un père de famille reçoit la visite de son propre père, qu’il croyait mort. Il accueille ce dernier dans sa maison, où sa femme, son fils et sa belle-mère vivent ensemble. Le vieil homme, excentrique et alcoolique, prend ses aises et devient vite…",
-      "poster": null,
-      "directors": [
-        "Shinji Sōmai"
-      ],
-      "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html",
-      "color": "#E8458B"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000034931",
@@ -5048,7 +4881,7 @@
         "Florin Serban"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034931.html",
-      "color": "#00C2FF"
+      "color": "#5B8CFF"
     },
     {
       "id": "194030",
@@ -5064,7 +4897,7 @@
         "Lino Brocka"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=194030.html",
-      "color": "#FFD60A"
+      "color": "#B967FF"
     },
     {
       "id": "264579",
@@ -5096,7 +4929,7 @@
         "Hirokazu Kore-eda"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036658.html",
-      "color": "#FFD60A"
+      "color": "#2EE59D"
     },
     {
       "id": "1000056996",
@@ -5113,7 +4946,7 @@
         "Alison Wheeler"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056996.html",
-      "color": "#7C4DFF"
+      "color": "#2EE59D"
     },
     {
       "id": "1000033113",
@@ -5130,7 +4963,7 @@
         "Priscilla Kellen"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033113.html",
-      "color": "#FF3B5C"
+      "color": "#E8458B"
     },
     {
       "id": "299163",
@@ -5167,7 +5000,7 @@
         "Antoine Robert (II)"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056185.html",
-      "color": "#7C4DFF"
+      "color": "#FFD60A"
     },
     {
       "id": "1000027476",
@@ -5234,7 +5067,7 @@
         "Pascale Ferland"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041217.html",
-      "color": "#FF8A5B"
+      "color": "#FFD60A"
     },
     {
       "id": "112405",
@@ -5252,7 +5085,7 @@
         "Nobuhiro Yamashita"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=112405.html",
-      "color": "#FFD60A"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000030435",
@@ -5287,7 +5120,7 @@
         "Marcela Said"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000042796.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "227363",
@@ -5324,7 +5157,7 @@
         "Lino DiSalvo"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004736.html",
-      "color": "#FF3B5C"
+      "color": "#00C2FF"
     },
     {
       "id": "292824",
@@ -5360,7 +5193,7 @@
         "Albert Pereira Lazaro"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=310037.html",
-      "color": "#00C2FF"
+      "color": "#FF3B5C"
     },
     {
       "id": "1000041593",
@@ -5393,7 +5226,7 @@
         "Rami Kodeih"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024815.html",
-      "color": "#FFD60A"
+      "color": "#5B8CFF"
     },
     {
       "id": "1000009070",
@@ -5496,7 +5329,7 @@
         "Craig Brewer"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=310244.html",
-      "color": "#5B8CFF"
+      "color": "#7C4DFF"
     },
     {
       "id": "1000034541",
@@ -5547,7 +5380,7 @@
         "Teyana Taylor"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=328255.html",
-      "color": "#2EE59D"
+      "color": "#00C2FF"
     },
     {
       "id": "1000052825",
@@ -5703,7 +5536,7 @@
         "Rémi Chayé"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=302467.html",
-      "color": "#2EE59D"
+      "color": "#E8458B"
     },
     {
       "id": "1000034767",
@@ -5819,7 +5652,7 @@
         "Ben Falcone"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=256810.html",
-      "color": "#FF3B5C"
+      "color": "#FFD60A"
     },
     {
       "id": "324511",
@@ -5887,7 +5720,7 @@
         "Cédric Klapisch"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052762.html",
-      "color": "#2EE59D"
+      "color": "#FF8A5B"
     },
     {
       "id": "1000006596",
@@ -5904,7 +5737,7 @@
         "Siân Heder"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000006596.html",
-      "color": "#E8458B"
+      "color": "#7C4DFF"
     },
     {
       "id": "255013",
@@ -6048,7 +5881,7 @@
         "Paul Feig"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038149.html",
-      "color": "#2EE59D"
+      "color": "#FF3B5C"
     },
     {
       "id": "303428",
@@ -6081,7 +5914,7 @@
         "Caitlin Vanarsdale"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027749.html",
-      "color": "#00C2FF"
+      "color": "#FF6B35"
     },
     {
       "id": "1000054573",
@@ -6285,7 +6118,7 @@
         "Sam Mendes"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=327009.html",
-      "color": "#5B8CFF"
+      "color": "#2EE59D"
     },
     {
       "id": "327008",
@@ -6303,7 +6136,7 @@
         "Sam Mendes"
       ],
       "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=327008.html",
-      "color": "#FF8A5B"
+      "color": "#E8458B"
     },
     {
       "id": "327007",

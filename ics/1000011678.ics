@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000011678-2027-02-24@realalion.github.io
+DTSTAMP:20261217T072328Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Katanga - La danse des scorpions — sortie ciné
+DESCRIPTION:Drame · 1h53min\n\nAprès un complot raté contre sa couronne\
+ , le roi Pazouknaam nomme son cousin Katanga au poste de chef des armées
+ . Conscient de la lourdeur de la tâche\, Katanga consulte un devin pour 
+ la réussite de sa mission. Le devin lit dans le sable que Katanga devrai
+ t être roi à la place…\n\nhttps://www.allocine.fr/film/fichefilm_gen_
+ cfilm=1000011678.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011678.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

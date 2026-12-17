@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000022350-2027-06-09@realalion.github.io
-DTSTAMP:20261216T155926Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+UID:sortie-cine-1000022350-2027-05-19@realalion.github.io
+DTSTAMP:20261217T072328Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
 SUMMARY:🎬 Dragons 2 — sortie ciné
 DESCRIPTION:Aventure\, Fantastique\n\nDeux ans après avoir pacifié Viking
  s et dragons\, Harold (Mason Thames)\, Krokmou\, Astrid (Nico Parker) et 

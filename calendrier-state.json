@@ -570,7 +570,7 @@
   },
   "1000010067": {
    "created": "20261209T185830Z",
-   "modified": "20261210T205420Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "MA - Une histoire Birmane",
@@ -578,7 +578,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h14min",
     "directors": [
      "The Maw Naing"
     ],
@@ -648,6 +648,26 @@
     "cast": [],
     "synopsis": "L'architecte Tate Donovan se rend à Cape Cod pour concevoir la maison d'été de son meilleur ami. Il y rencontre Wren, une jeune femme qui lui fait remettre en question tout ce qu'il sait de son monde...",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011453.html"
+   },
+   "inFeed": true
+  },
+  "1000011678": {
+   "created": "20261217T072328Z",
+   "modified": "20261217T072328Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Katanga - La danse des scorpions",
+    "releaseDate": "2027-02-24",
+    "genres": [
+     "Drame"
+    ],
+    "duration": "1h53min",
+    "directors": [
+     "Dani Kouyaté"
+    ],
+    "cast": [],
+    "synopsis": "Après un complot raté contre sa couronne, le roi Pazouknaam nomme son cousin Katanga au poste de chef des armées. Conscient de la lourdeur de la tâche, Katanga consulte un devin pour la réussite de sa mission. Le devin lit dans le sable que Katanga devrait être roi à la place…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011678.html"
    },
    "inFeed": true
   },
@@ -775,7 +795,8 @@
     "synopsis": "Le destin de deux sœurs experte de la fabrication d’une bière ancestrale de Finlande. Leur autre sœur se marie et leur demande de faire 100 litres de bières pour son mariage. Mais les deux brasseuses boivent les 100 litres et se réveillent avec une terrible gueule de bois et…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012542.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000012644": {
    "created": "20261123T161812Z",
@@ -842,7 +863,7 @@
   },
   "1000013602": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082353Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "Criature",
@@ -850,7 +871,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Cécile Allegra"
     ],
@@ -944,7 +965,8 @@
     "synopsis": "Lièvre pour un champion de course de fond qui ne cesse de l’humilier, Ian se lance dans une course clandestine où des centaines de participants courent jusqu’à l’épuisement. À la clé, une somme qui pourrait changer la vie de sa famille. Dans un jeu où s’arrêter mène à la…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014166.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000014174": {
    "created": "20261123T161812Z",
@@ -2034,7 +2056,8 @@
     "synopsis": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, entraîne Alex dans une aventure qui le changera à jamais.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000021740.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000021751": {
    "created": "20261008T064216Z",
@@ -2182,11 +2205,11 @@
   },
   "1000022350": {
    "created": "20261123T161812Z",
-   "modified": "20261216T155926Z",
-   "sequence": 2,
+   "modified": "20261217T072328Z",
+   "sequence": 3,
    "fields": {
     "title": "Dragons 2",
-    "releaseDate": "2027-06-09",
+    "releaseDate": "2027-05-19",
     "genres": [
      "Aventure",
      "Fantastique"
@@ -2448,7 +2471,8 @@
     "synopsis": "En 2015, Irene, tout juste arrivée d’Espagne, débarque au TDB, un squat toulousain occupé par des jeunes queer radicaux, refuge dans un monde hostile. Elle y filme et partage l’euphorie, les luttes, les amours et la rage de vivre qui les animent.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023399.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000023483": {
    "created": "20261119T071407Z",
@@ -2825,7 +2849,8 @@
     "synopsis": "Années 1990 : en Seine-Saint-Denis, c'est le grand retour du tramway ! « L'Antenne est à nous », une émission de télévision locale financée par le Département, sonde l'opinion publique... quitte à la fabriquer. Quarante ans plus tard, plongée dans les rushes de l'émission à…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024935.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000025051": {
    "created": "20261123T161812Z",
@@ -3037,7 +3062,8 @@
     "synopsis": "Boca Chica, Texas. Ce hameau vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée sauvage. L’ombre qui se profile au-dessus de la plage est celle de la fusée de 50 étages de SpaceX, d’Elon Musk, en attente d’être lancée dans…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026311.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000026607": {
    "created": "20261123T161812Z",
@@ -3923,7 +3949,8 @@
     "synopsis": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031015.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000031017": {
    "created": "20261123T161812Z",
@@ -3984,7 +4011,8 @@
     "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika. Ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui lors de la prise de pouvoir du parti nazi.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031164.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000031237": {
    "created": "20261209T185830Z",
@@ -5104,7 +5132,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261212T204435Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5112,7 +5140,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h49min",
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5349,7 +5377,8 @@
     "synopsis": "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038378.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000038584": {
    "created": "20261123T161812Z",
@@ -6309,7 +6338,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082216Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6317,7 +6346,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h29min",
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -6427,7 +6456,8 @@
     "synopsis": "Le réalisateur du film « À BICYCLETTE ! », Mathias Mlekuz, embarque son ami Philippe pour une toute nouvelle aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044336.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000044588": {
    "created": "20261123T161812Z",
@@ -7482,7 +7512,7 @@
   },
   "1000050200": {
    "created": "20261215T081924Z",
-   "modified": "20261215T082516Z",
+   "modified": "20261217T072328Z",
    "sequence": 1,
    "fields": {
     "title": "Les Carnets de l'Apothicaire : Le Trésor de la dame disparue",
@@ -7493,7 +7523,9 @@
      "Policier"
     ],
     "duration": null,
-    "directors": [],
+    "directors": [
+     "Norihiro Naganuma"
+    ],
     "cast": [],
     "synopsis": "",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.html"
@@ -8253,7 +8285,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261212T204435Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8261,7 +8293,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": null,
+    "duration": "1h15min",
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -8373,7 +8405,8 @@
     "synopsis": "C’est un tout nouveau jour pour Peter Parker. Dans un monde qui ne se souvient plus de lui, il poursuit sans relâche sa lutte contre la criminalité. Mais le sentiment d’avoir été oublié par ses amis qui avancent désormais sans lui provoque un changement chez Peter qu’il n’est…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055612.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "1000055777": {
    "created": "20261123T161812Z",
@@ -8898,11 +8931,11 @@
   },
   "216679": {
    "created": "20261204T055802Z",
-   "modified": "20261216T155926Z",
-   "sequence": 2,
+   "modified": "20261217T072328Z",
+   "sequence": 3,
    "fields": {
     "title": "Tokyo Heaven",
-    "releaseDate": "2027-06-09",
+    "releaseDate": "2027-05-19",
     "genres": [
      "Drame"
     ],
@@ -8918,11 +8951,11 @@
   },
   "216899": {
    "created": "20261204T055802Z",
-   "modified": "20261216T155926Z",
-   "sequence": 2,
+   "modified": "20261217T072328Z",
+   "sequence": 3,
    "fields": {
     "title": "Wait and see",
-    "releaseDate": "2027-06-09",
+    "releaseDate": "2027-05-19",
     "genres": [
      "Drame"
     ],
@@ -9841,7 +9874,8 @@
     "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=302095.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "302467": {
    "created": "20261123T161812Z",
@@ -10335,7 +10369,8 @@
     "synopsis": "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=312651.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "312915": {
    "created": "20261112T072128Z",
@@ -10400,7 +10435,8 @@
     "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=313265.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "313309": {
    "created": "20261211T215851Z",
@@ -10446,7 +10482,7 @@
   },
   "313959": {
    "created": "20261123T161812Z",
-   "modified": "20261215T082216Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "Le Bonheur est dans la lutte",
@@ -10454,7 +10490,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h36min",
     "directors": [
      "Olivier Besancenot"
     ],
@@ -10619,7 +10655,7 @@
   },
   "316022": {
    "created": "20261112T072128Z",
-   "modified": "20261125T072036Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "Lord of War 2",
@@ -10628,7 +10664,7 @@
      "Action",
      "Thriller"
     ],
-    "duration": "1h40min",
+    "duration": "1h46min",
     "directors": [
      "Andrew Niccol"
     ],
@@ -11148,7 +11184,8 @@
     "synopsis": "À 26 ans, Aïsha, une aide à domicile soudanaise, vit dans un quartier du cœur du Caire où elle est témoin des tensions entre ses compatriotes migrants africains et les gangs locaux. Prise entre une relation ambiguë avec un jeune cuisinier égyptien, un gangster qui la fait…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324538.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "324542": {
    "created": "20261123T161812Z",
@@ -11274,7 +11311,7 @@
   },
   "326225": {
    "created": "20261123T161812Z",
-   "modified": "20261214T224109Z",
+   "modified": "20261217T072328Z",
    "sequence": 0,
    "fields": {
     "title": "Winter of the Crow",
@@ -11282,7 +11319,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": null,
+    "duration": "1h52min",
     "directors": [
      "Kasia Adamik"
     ],
@@ -11483,7 +11520,8 @@
     "synopsis": "Professeur stagiaire, Ari s’effondre dans sa classe de maternelle lors d’une inspection académique. Pour son père qui l’héberge, c’est l’échec de trop : Ari doit partir. À fleur de peau et livré à lui-même, il retrouve alors celles et ceux qu’il a perdu(e)s de vue.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=327394.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-17"
   },
   "327599": {
    "created": "20261205T071635Z",
