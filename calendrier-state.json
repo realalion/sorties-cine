@@ -631,7 +631,7 @@
   },
   "1000011453": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261217T114135Z",
    "sequence": 0,
    "fields": {
     "title": "Reste avec moi",
@@ -646,7 +646,7 @@
      "M. Night Shyamalan"
     ],
     "cast": [],
-    "synopsis": "L'architecte Tate Donovan se rend à Cape Cod pour concevoir la maison d'été de son meilleur ami. Il y rencontre Wren, une jeune femme qui lui fait remettre en question tout ce qu'il sait de son monde...",
+    "synopsis": "Tate Gordon, architecte solitaire et introverti, s'installe dans une petite ville côtière pour y mener à bien son nouveau projet. Il y fait la rencontre d'une séduisante jeune femme qui le pousse à sortir de sa réserve et l'entraîne au cœur d'un sombre secret qui hante la ville.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011453.html"
    },
    "inFeed": true
@@ -925,11 +925,11 @@
   },
   "1000013823": {
    "created": "20261123T161812Z",
-   "modified": "20261203T050255Z",
-   "sequence": 0,
+   "modified": "20261217T114135Z",
+   "sequence": 1,
    "fields": {
     "title": "Le Diable noir",
-    "releaseDate": "2027-10-13",
+    "releaseDate": "2027-06-23",
     "genres": [
      "Action",
      "Aventure",
@@ -943,8 +943,7 @@
     "synopsis": "Né esclave, rien ne prédestinait Thomas Alexandre Dumas à entrer dans l’Histoire. Pourtant, il deviendra l’un des plus grands généraux de la Révolution française. Héros de guerre au destin exceptionnel, il marquera son époque avant de sombrer dans l’oubli. Son histoire…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-06"
+   "inFeed": true
   },
   "1000014166": {
    "created": "20261008T064216Z",
@@ -1725,7 +1724,7 @@
   },
   "1000019336": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261217T114135Z",
    "sequence": 0,
    "fields": {
     "title": "Tender Loving Care",
@@ -1733,7 +1732,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h47min",
     "directors": [
      "Mike Leigh"
     ],
@@ -4383,6 +4382,26 @@
     "cast": [],
     "synopsis": "Depuis qu’une ordonnance d’éloignement a été prononcée contre son père, Carmela, 12 ans, ne peut le voir que dans un centre de médiation sociale, sous surveillance. Lui qu’elle adore, voire l’idolâtre, est accusé de violences contre sa mère qui a demandé le divorce. Prise…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033365.html"
+   },
+   "inFeed": true
+  },
+  "1000033597": {
+   "created": "20261217T114135Z",
+   "modified": "20261217T114135Z",
+   "sequence": 0,
+   "fields": {
+    "title": "La Femme du Président",
+    "releaseDate": "2027-06-09",
+    "genres": [
+     "Thriller"
+    ],
+    "duration": null,
+    "directors": [
+     "Jin-Ho Hur"
+    ],
+    "cast": [],
+    "synopsis": "15 août 1974, la tentative d’assassinat du président coréen Park Chung-hee.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033597.html"
    },
    "inFeed": true
   },

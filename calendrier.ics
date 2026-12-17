@@ -2623,19 +2623,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000011453@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261217T114135Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261217T114135Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:🎬 Reste avec moi
-DESCRIPTION:Fantastique\, Romance\, Thriller\n\nDe M. Night Shyamalan\n\nL'
- architecte Tate Donovan se rend à Cape Cod pour concevoir la maison d'é
- té de son meilleur ami. Il y rencontre Wren\, une jeune femme qui lui fa
- it remettre en question tout ce qu'il sait de son monde...\n\nAlloCiné :
-  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011453.html\n\nSort
- ie officielle au cinéma en France.
+DESCRIPTION:Fantastique\, Romance\, Thriller\n\nDe M. Night Shyamalan\n\nTa
+ te Gordon\, architecte solitaire et introverti\, s'installe dans une peti
+ te ville côtière pour y mener à bien son nouveau projet. Il y fait la 
+ rencontre d'une séduisante jeune femme qui le pousse à sortir de sa ré
+ serve et l'entraîne au cœur d'un sombre secret qui hante la ville.\n\nA
+ lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011453.ht
+ ml\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000011453.h
  tml
 CATEGORIES:Fantastique,Romance,Thriller
@@ -4842,16 +4843,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000019336@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261217T114135Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261217T114135Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Tender Loving Care
-DESCRIPTION:Comédie dramatique\n\nDe Mike Leigh\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSortie officiell
- e au cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h47min\n\nDe Mike Leigh\n\nAlloCiné : 
+ https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSorti
+ e officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.h
  tml
 CATEGORIES:Comédie dramatique
@@ -6716,6 +6717,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000033597@realalion.github.io
+DTSTAMP:20261217T114135Z
+CREATED:20261217T114135Z
+LAST-MODIFIED:20261217T114135Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:🎬 La Femme du Président
+DESCRIPTION:Thriller\n\nDe Jin-Ho Hur\n\n15 août 1974\, la tentative d’a
+ ssassinat du président coréen Park Chung-hee.\n\nAlloCiné : https://ww
+ w.allocine.fr/film/fichefilm_gen_cfilm=1000033597.html\n\nSortie officiel
+ le au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033597.h
+ tml
+CATEGORIES:Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000004913@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6889,6 +6909,28 @@ DESCRIPTION:Animation\, Comédie\n\nDe Benoît Delépine\, Antoine Robert (
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056185.h
  tml
 CATEGORIES:Animation,Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000013823@realalion.github.io
+DTSTAMP:20261217T114135Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261217T114135Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:🎬 Le Diable noir
+DESCRIPTION:Action\, Aventure\, Historique\n\nDe Ladj Ly\n\nNé esclave\, r
+ ien ne prédestinait Thomas Alexandre Dumas à entrer dans l’Histoire. 
+ Pourtant\, il deviendra l’un des plus grands généraux de la Révoluti
+ on française. Héros de guerre au destin exceptionnel\, il marquera son 
+ époque avant de sombrer dans l’oubli. Son histoire…\n\nAlloCiné : h
+ ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.html\n\nSortie
+  officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013823.h
+ tml
+CATEGORIES:Action,Aventure,Historique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
