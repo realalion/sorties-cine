@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-1000038074-2027-10-13@realalion.github.io
-DTSTAMP:20261218T071914Z
-DTSTART;VALUE=DATE:20271013
-DTEND;VALUE=DATE:20271014
+UID:sortie-cine-1000038074-2027-10-27@realalion.github.io
+DTSTAMP:20261218T111956Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
 SUMMARY:🎬 Nana — sortie ciné
 DESCRIPTION:Drame\n\nParis\, fin du XIXème siècle. Nana\, médiocre actri
  ce mais séductrice redoutable\, triomphe dans le rôle de Vénus au Thé
