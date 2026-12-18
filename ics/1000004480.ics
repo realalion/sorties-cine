@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000004480-2027-02-17@realalion.github.io
-DTSTAMP:20261217T114135Z
+DTSTAMP:20261218T071914Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 Le Clan des Fairbank — sortie ciné
-DESCRIPTION:Action\, Thriller\n\nDévorés par l’avidité\, les Fairbank 
- et leur entourage se livrent une guerre de succession impitoyable.\n\nhtt
- ps://www.allocine.fr/film/fichefilm_gen_cfilm=1000004480.html
+DESCRIPTION:Action\, Thriller · 1h54min\n\nDévorés par l’avidité\, le
+ s Fairbank et leur entourage se livrent une guerre de succession impitoya
+ ble.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000004480.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004480.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

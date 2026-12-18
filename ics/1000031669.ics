@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000031669-2027-05-05@realalion.github.io
+DTSTAMP:20261218T071914Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 La Chienne — sortie ciné
+DESCRIPTION:Drame\n\nSur une île au large des côtes chiliennes\, Silvia v
+ it de la récolte d’algues et mène une existence paisible aux côtés 
+ de son compagnon. L’arrivée d’un chiot errant\, Yuri\, illumine son 
+ quotidien. Lorsque l’animal disparaît soudainement\, son enfance refai
+ t surface.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000031669
+ .html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031669.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000024812-2027-03-31@realalion.github.io
+DTSTAMP:20261218T071914Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 L’Apaisement — sortie ciné
+DESCRIPTION:Drame\, Guerre\n\nAu début de la guerre en Irak\, la décision
+ \, prise en une fraction de seconde par un « marine » américain\, entr
+ aîne une fusillade qui dévaste une famille irakienne. Des années plus 
+ tard\, avec l’aide d’un journaliste du New Yorker\, il cherche à ret
+ rouver la femme qui a…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cf
+ ilm=1000024812.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024812.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

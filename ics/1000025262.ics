@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000025262-2027-10-20@realalion.github.io
+DTSTAMP:20261218T071914Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:🎬 Montagnes Russes — sortie ciné
+DESCRIPTION:Drame\n\nAntoine est un professeur d’art charismatique et tal
+ entueux qui vit porté par l’intensité et l’euphorie. Marion est sol
+ aire\, libre et indépendante. Ensemble ils vivent une histoire d’amour
+  passionnée et incandescente. Jusqu’au jour où\, au comble de leur bo
+ nheur\, Antoine…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=10
+ 00025262.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025262.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

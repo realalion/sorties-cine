@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000016291-2027-02-10@realalion.github.io
-DTSTAMP:20261217T114135Z
+DTSTAMP:20261218T071914Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:🎬 Un détour par Diane — sortie ciné
-DESCRIPTION:Comédie dramatique · 1h32min\n\nDiane déteste les hommes aut
- ant qu'elle les désire. Sa mère a été victime d’un viol trois ans a
- vant sa naissance. Lorsque Diane l’apprend\, elle n'a plus qu'une idée
-  en tête : venger sa mère. Mais celle-ci ne veut qu'une chose : devenir
-  enfin la femme qu'elle aurait dû être.…\n\nhttps://www.allocine.fr/f
- ilm/fichefilm_gen_cfilm=1000016291.html
+DESCRIPTION:Comédie dramatique · 1h32min\n\nDiane découvre le secret que
+  sa mère a enterré trois ans avant sa naissance. Elle décide alors de 
+ la venger\, façon western. Entre celle qui veut qu'on se souvienne et ce
+ lle qui voudrait qu'on oublie\, tout se crispe. Mais un surprenant cyclis
+ te s’immisce dans le duel…\n\nhttps://www.allocine.fr/film/fichefilm_
+ gen_cfilm=1000016291.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016291.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

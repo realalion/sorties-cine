@@ -3050,20 +3050,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000016291@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261218T071914Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261218T071914Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:🎬 Un détour par Diane
 DESCRIPTION:Comédie dramatique · 1h32min\n\nDe Ann Sirot\, Raphaël Balbo
- ni\n\nDiane déteste les hommes autant qu'elle les désire. Sa mère a é
- té victime d’un viol trois ans avant sa naissance. Lorsque Diane l’a
- pprend\, elle n'a plus qu'une idée en tête : venger sa mère. Mais cell
- e-ci ne veut qu'une chose : devenir enfin la femme qu'elle aurait dû êt
- re.…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10
- 00016291.html\n\nSortie officielle au cinéma en France.
+ ni\n\nDiane découvre le secret que sa mère a enterré trois ans avant s
+ a naissance. Elle décide alors de la venger\, façon western. Entre cell
+ e qui veut qu'on se souvienne et celle qui voudrait qu'on oublie\, tout s
+ e crispe. Mais un surprenant cycliste s’immisce dans le duel…\n\nAllo
+ Ciné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016291.html\
+ n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016291.h
  tml
 CATEGORIES:Comédie dramatique
@@ -3328,17 +3328,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000004480@realalion.github.io
-DTSTAMP:20261214T224109Z
+DTSTAMP:20261218T071914Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261214T224109Z
+LAST-MODIFIED:20261218T071914Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🎬 Le Clan des Fairbank
-DESCRIPTION:Action\, Thriller\n\nDe Guy Ritchie\n\nDévorés par l’avidit
- é\, les Fairbank et leur entourage se livrent une guerre de succession i
- mpitoyable.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfi
- lm=1000004480.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Action\, Thriller · 1h54min\n\nDe Guy Ritchie\n\nDévorés par
+  l’avidité\, les Fairbank et leur entourage se livrent une guerre de s
+ uccession impitoyable.\n\nAlloCiné : https://www.allocine.fr/film/fichef
+ ilm_gen_cfilm=1000004480.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000004480.h
  tml
 CATEGORIES:Action,Thriller
@@ -4843,16 +4843,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000019336@realalion.github.io
-DTSTAMP:20261217T114135Z
+DTSTAMP:20261218T071914Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261217T114135Z
+LAST-MODIFIED:20261218T071914Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Tender Loving Care
-DESCRIPTION:Comédie dramatique · 1h47min\n\nDe Mike Leigh\n\nAlloCiné : 
- https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSorti
- e officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\n\nDe Mike Leigh\n\nAlloCiné : https://www
+ .allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSortie officiell
+ e au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.h
  tml
 CATEGORIES:Comédie dramatique
@@ -4902,20 +4902,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000054209@realalion.github.io
-DTSTAMP:20261210T205420Z
+DTSTAMP:20261218T071914Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261210T205420Z
+LAST-MODIFIED:20261218T071914Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Car la lune
-DESCRIPTION:Documentaire\n\nDe Eric Baudelaire\n\nÀ Paris\, des élèves d
- e l'Institut national des jeunes aveugles se servent d'appareils photo et
-  de leur créativité pour exprimer leur regard singulier sur le monde. E
- ntre cinéma d'observation et création collective\, le projet interroge 
- la notion de regard et la manière dont se…\n\nAlloCiné : https://www.
- allocine.fr/film/fichefilm_gen_cfilm=1000054209.html\n\nSortie officielle
-  au cinéma en France.
+DESCRIPTION:Documentaire\n\nDe Eric Baudelaire\n\nElles ne voient pas\, ou 
+ si peu\, mais elles filment. À l'Institut national des jeunes aveugles\,
+  à Paris\, Iris\, Kadiatou\, Crystal\, Mèï et Jade prennent la caméra
+ . Guidées par d'autres sens que la vue\, elles cadrent\, racontent et d
+ écident de ce que l'on verra de leur monde. Car…\n\nAlloCiné : https:
+ //www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.html\n\nSortie offi
+ cielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.h
  tml
 CATEGORIES:Documentaire
@@ -5318,6 +5318,28 @@ DESCRIPTION:Aventure\, Drame\n\nDe Ivan Calbérac\n\nGabriel\, s’est tout
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033759.h
  tml
 CATEGORIES:Aventure,Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000024812@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:🎬 L’Apaisement
+DESCRIPTION:Drame\, Guerre\n\nDe Reed Van Dyk\n\nAu début de la guerre en 
+ Irak\, la décision\, prise en une fraction de seconde par un « marine 
+ » américain\, entraîne une fusillade qui dévaste une famille irakienn
+ e. Des années plus tard\, avec l’aide d’un journaliste du New Yorker
+ \, il cherche à retrouver la femme qui a…\n\nAlloCiné : https://www.a
+ llocine.fr/film/fichefilm_gen_cfilm=1000024812.html\n\nSortie officielle 
+ au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024812.h
+ tml
+CATEGORIES:Drame,Guerre
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5800,6 +5822,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000033263@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🎬 Diamond
+DESCRIPTION:Policier\, Thriller\n\nDe Andy Garcia\n\nJoe Diamond est un hom
+ me en décalage avec son époque\, marqué par un passé traumatique et d
+ oté d’une capacité hors du commun à résoudre des crimes. Grâce à 
+ son esprit acéré et à son sens de l’observation\, il parvient à ré
+ véler des vérités cachées.\n\nAlloCiné : https://www.allocine.fr/fil
+ m/fichefilm_gen_cfilm=1000033263.html\n\nSortie officielle au cinéma en 
+ France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033263.h
+ tml
+CATEGORIES:Policier,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-32243@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -5928,18 +5972,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000014772@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261218T071914Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261218T071914Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:🎬 Monitor
-DESCRIPTION:Epouvante-horreur\n\nDe Ryan Polly\, Matt Black\n\nUn groupe de
-  modérateurs de médias sociaux refuse de publier une vidéo affreuse\, 
- une créature démoniaque commence à les suivre sur tous les écrans de 
- leur vie.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm
- =1000014772.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Epouvante-horreur\n\nDe Ryan Polly\, Matt Black\n\nAlors qu'un 
+ groupe de modérateurs de médias sociaux refuse de publier une vidéo af
+ freuse\, une créature démoniaque commence à les suivre sur tous les é
+ crans de leur vie.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_
+ gen_cfilm=1000014772.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014772.h
  tml
 CATEGORIES:Epouvante-horreur
@@ -6335,6 +6379,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000031669@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 La Chienne
+DESCRIPTION:Drame\n\nDe Dominga Sotomayor Castillo\n\nSur une île au large
+  des côtes chiliennes\, Silvia vit de la récolte d’algues et mène un
+ e existence paisible aux côtés de son compagnon. L’arrivée d’un ch
+ iot errant\, Yuri\, illumine son quotidien. Lorsque l’animal disparaît
+  soudainement\, son enfance refait surface.\n\nAlloCiné : https://www.al
+ locine.fr/film/fichefilm_gen_cfilm=1000031669.html\n\nSortie officielle a
+ u cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031669.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-248126@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6676,6 +6742,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000024110@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:🎬 The End Of It
+DESCRIPTION:Comédie dramatique\, Science Fiction\n\nDe Maria Martinez Bayo
+ na\n\nDans un futur proche où le vieillissement peut être guéri et où
+  la mort est désormais facultative\, Claire\, une ancienne artiste appro
+ che de son 250e anniversaire\, décide qu'elle en a assez - elle veut mou
+ rir. Sa décision provoque des conflits avec son mari\, sa fille et son
+ …\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10000
+ 24110.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024110.h
+ tml
+CATEGORIES:Comédie dramatique,Science Fiction
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-326584@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -6690,6 +6778,28 @@ DESCRIPTION:Drame\n\nDe Ben Shirinian\n\n1964\, un jeune journaliste du New
   du suspect.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cf
  ilm=326584.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=326584.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000046989@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:🎬 Une vie de rêve
+DESCRIPTION:Drame\n\nDe Pierre Jolivet\n\nDans leur somptueuse villa du sud
+  de la France\, Sophie et Xander passent des vacances idylliques. Chandra
+ \, leur jeune employée indienne\, s'occupe de tout avec discrétion. En 
+ apparence\, la vie est merveilleuse. Pourtant\, un jour\, le couple est c
+ onvoqué au commissariat. C’est…\n\nAlloCiné : https://www.allocine.
+ fr/film/fichefilm_gen_cfilm=1000046989.html\n\nSortie officielle au ciné
+ ma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046989.h
+ tml
 CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -6869,6 +6979,46 @@ DESCRIPTION:Animation\, Famille\n\nDe Priscilla Kellen\n\nUne minuscule gra
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033113.h
  tml
 CATEGORIES:Animation,Famille
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000036675@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🎬 Prêtes à tout
+DESCRIPTION:Drame\, Thriller\n\nDe Amalie Næsby Fick\n\nLa vie d'une femme
+  est chamboulée quand un adolescent rapporte une agression sexuelle par 
+ deux de ses camarades.\n\nAlloCiné : https://www.allocine.fr/film/fichef
+ ilm_gen_cfilm=1000036675.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036675.h
+ tml
+CATEGORIES:Drame,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-258399@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:🎬 Prêtes à tout
+DESCRIPTION:Drame\n\nDe Thierry Petit\n\nAlice et Nadia sont deux femmes fr
+ ançaises et pourtant étrangères l'une à l'autre. Leurs univers sont 
+ étanches et tout les sépare : leurs origines\, leur classe sociale\, le
+ urs convictions\, et leur mode de vie.Face à la drogue\, elles sont pour
+ tant brutalement confrontées au…\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=258399.html\n\nSortie officielle au cinéma en
+  France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=258399.html
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7207,6 +7357,26 @@ DESCRIPTION:Epouvante-horreur\, Thriller\n\nDe Alexandre Aja\n\nSuite du fi
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000009070.h
  tml
 CATEGORIES:Epouvante-horreur,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000049565@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:🎬 L'Odeur des pommes
+DESCRIPTION:Drame\n\nDe John Trengove\n\nEn 1974\, pendant l'Apartheid en A
+ frique du Sud\, des vacances d'été sont bouleversées lorsque Marnus\, 
+ 11 ans\, déclenche une série d'événements qui mettent à mal l'équil
+ ibre de sa famille.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm
+ _gen_cfilm=1000049565.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049565.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7581,6 +7751,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000038074@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:🎬 Nana
+DESCRIPTION:Drame\n\nDe Olivier Dahan\n\nParis\, fin du XIXème siècle. Na
+ na\, médiocre actrice mais séductrice redoutable\, triomphe dans le rô
+ le de Vénus au Théâtre des Variétés. Incarnation de la tentation sol
+ aire\, elle use de ses charmes pour mener une vie de luxure et de dépens
+ e\, entraînant dans son sillage la…\n\nAlloCiné : https://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000038074.html\n\nSortie officielle au cin
+ éma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038074.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000044740@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7603,6 +7795,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000025262@realalion.github.io
+DTSTAMP:20261218T071914Z
+CREATED:20261218T071914Z
+LAST-MODIFIED:20261218T071914Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:🎬 Montagnes Russes
+DESCRIPTION:Drame\n\nDe Cyril Gelblat\n\nAntoine est un professeur d’art 
+ charismatique et talentueux qui vit porté par l’intensité et l’euph
+ orie. Marion est solaire\, libre et indépendante. Ensemble ils vivent un
+ e histoire d’amour passionnée et incandescente. Jusqu’au jour où\, 
+ au comble de leur bonheur\, Antoine…\n\nAlloCiné : https://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000025262.html\n\nSortie officielle au cin
+ éma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025262.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000056319@realalion.github.io
 DTSTAMP:20261204T055802Z
 CREATED:20261204T055802Z
@@ -7616,28 +7830,6 @@ DESCRIPTION:Divers\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_ge
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056319.h
  tml
 CATEGORIES:Divers
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000038074@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271028
-SUMMARY:🎬 Nana
-DESCRIPTION:Drame\n\nDe Olivier Dahan\n\nParis\, fin du XIXème siècle. Na
- na\, médiocre actrice mais séductrice redoutable\, triomphe dans le rô
- le de Vénus au Théâtre des Variétés. Incarnation de la tentation sol
- aire\, elle use de ses charmes pour mener une vie de luxure et de dépens
- e\, entraînant dans son sillage la…\n\nAlloCiné : https://www.allocin
- e.fr/film/fichefilm_gen_cfilm=1000038074.html\n\nSortie officielle au cin
- éma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038074.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
