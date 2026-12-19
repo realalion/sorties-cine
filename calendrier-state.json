@@ -5275,7 +5275,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261218T111956Z",
+   "modified": "20261219T071543Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5283,7 +5283,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h49min",
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5442,11 +5442,11 @@
   },
   "1000038074": {
    "created": "20261123T161812Z",
-   "modified": "20261218T111956Z",
-   "sequence": 2,
+   "modified": "20261219T071543Z",
+   "sequence": 3,
    "fields": {
     "title": "Nana",
-    "releaseDate": "2027-10-27",
+    "releaseDate": "2027-10-13",
     "genres": [
      "Drame"
     ],
@@ -6558,6 +6558,29 @@
     "cast": [],
     "synopsis": "",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044128.html"
+   },
+   "inFeed": true
+  },
+  "1000044134": {
+   "created": "20261219T071543Z",
+   "modified": "20261219T071543Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Le Loup",
+    "releaseDate": "2027-11-10",
+    "genres": [
+     "Animation",
+     "Drame",
+     "Thriller"
+    ],
+    "duration": null,
+    "directors": [
+     "Benjamin Massoubre",
+     "Fursy Teyssier"
+    ],
+    "cast": [],
+    "synopsis": "Un berger cherche à se venger après que son troupeau a été massacré pendant la nuit.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044134.html"
    },
    "inFeed": true
   },
@@ -8323,7 +8346,7 @@
   },
   "1000054209": {
    "created": "20261123T161812Z",
-   "modified": "20261218T111956Z",
+   "modified": "20261219T071543Z",
    "sequence": 0,
    "fields": {
     "title": "Car la lune",
@@ -8336,7 +8359,7 @@
      "Eric Baudelaire"
     ],
     "cast": [],
-    "synopsis": "À Paris, des élèves de l'Institut national des jeunes aveugles se servent d'appareils photo et de leur créativité pour exprimer leur regard singulier sur le monde. Entre cinéma d'observation et création collective, le projet interroge la notion de regard et la manière dont se…",
+    "synopsis": "Elles ne voient pas, ou si peu, mais elles filment. À l'Institut national des jeunes aveugles, à Paris, Iris, Kadiatou, Crystal, Mèï et Jade prennent la caméra. Guidées par d'autres sens que la vue, elles cadrent, racontent et décident de ce que l'on verra de leur monde. Car…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.html"
    },
    "inFeed": true

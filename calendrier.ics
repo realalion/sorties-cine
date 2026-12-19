@@ -4405,19 +4405,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037172@realalion.github.io
-DTSTAMP:20261218T111956Z
+DTSTAMP:20261219T071543Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261218T111956Z
+LAST-MODIFIED:20261219T071543Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père
-DESCRIPTION:Drame\n\nDe Moshe Rosenthal\n\nAu milieu de la folie de la fin 
- des années 1980 et de la montée de l’épidémie de sida\, Boaz\, 12 a
- ns\, découvre un secret dévastateur concernant le père qu’il idolât
- re\, un secret qui menace de déchirer sa famille.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame · 1h49min\n\nDe Moshe Rosenthal\n\nAu milieu de la folie
+  de la fin des années 1980 et de la montée de l’épidémie de sida\, 
+ Boaz\, 12 ans\, découvre un secret dévastateur concernant le père qu
+ ’il idolâtre\, un secret qui menace de déchirer sa famille.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.h
  tml
 CATEGORIES:Drame
@@ -4902,20 +4902,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000054209@realalion.github.io
-DTSTAMP:20261218T111956Z
+DTSTAMP:20261219T071543Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261218T111956Z
+LAST-MODIFIED:20261219T071543Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Car la lune
-DESCRIPTION:Documentaire\n\nDe Eric Baudelaire\n\nÀ Paris\, des élèves d
- e l'Institut national des jeunes aveugles se servent d'appareils photo et
-  de leur créativité pour exprimer leur regard singulier sur le monde. E
- ntre cinéma d'observation et création collective\, le projet interroge 
- la notion de regard et la manière dont se…\n\nAlloCiné : https://www.
- allocine.fr/film/fichefilm_gen_cfilm=1000054209.html\n\nSortie officielle
-  au cinéma en France.
+DESCRIPTION:Documentaire\n\nDe Eric Baudelaire\n\nElles ne voient pas\, ou 
+ si peu\, mais elles filment. À l'Institut national des jeunes aveugles\,
+  à Paris\, Iris\, Kadiatou\, Crystal\, Mèï et Jade prennent la caméra
+ . Guidées par d'autres sens que la vue\, elles cadrent\, racontent et d
+ écident de ce que l'on verra de leur monde. Car…\n\nAlloCiné : https:
+ //www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.html\n\nSortie offi
+ cielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054209.h
  tml
 CATEGORIES:Documentaire
@@ -7751,6 +7751,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000038074@realalion.github.io
+DTSTAMP:20261219T071543Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261219T071543Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:🎬 Nana
+DESCRIPTION:Drame\n\nDe Olivier Dahan\n\nParis\, fin du XIXème siècle. Na
+ na\, médiocre actrice mais séductrice redoutable\, triomphe dans le rô
+ le de Vénus au Théâtre des Variétés. Incarnation de la tentation sol
+ aire\, elle use de ses charmes pour mener une vie de luxure et de dépens
+ e\, entraînant dans son sillage la…\n\nAlloCiné : https://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000038074.html\n\nSortie officielle au cin
+ éma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038074.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000044740@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7808,28 +7830,6 @@ DESCRIPTION:Divers\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_ge
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056319.h
  tml
 CATEGORIES:Divers
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000038074@realalion.github.io
-DTSTAMP:20261218T111956Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261218T111956Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20271027
-DTEND;VALUE=DATE:20271028
-SUMMARY:🎬 Nana
-DESCRIPTION:Drame\n\nDe Olivier Dahan\n\nParis\, fin du XIXème siècle. Na
- na\, médiocre actrice mais séductrice redoutable\, triomphe dans le rô
- le de Vénus au Théâtre des Variétés. Incarnation de la tentation sol
- aire\, elle use de ses charmes pour mener une vie de luxure et de dépens
- e\, entraînant dans son sillage la…\n\nAlloCiné : https://www.allocin
- e.fr/film/fichefilm_gen_cfilm=1000038074.html\n\nSortie officielle au cin
- éma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038074.h
- tml
-CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7951,6 +7951,26 @@ DESCRIPTION:Action\, Aventure\n\nDe Ridley Scott\n\nLa vie du jeune Jim Haw
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047151.h
  tml
 CATEGORIES:Action,Aventure
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000044134@realalion.github.io
+DTSTAMP:20261219T071543Z
+CREATED:20261219T071543Z
+LAST-MODIFIED:20261219T071543Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:🎬 Le Loup
+DESCRIPTION:Animation\, Drame\, Thriller\n\nDe Benjamin Massoubre\, Fursy T
+ eyssier\n\nUn berger cherche à se venger après que son troupeau a été
+  massacré pendant la nuit.\n\nAlloCiné : https://www.allocine.fr/film/f
+ ichefilm_gen_cfilm=1000044134.html\n\nSortie officielle au cinéma en Fra
+ nce.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044134.h
+ tml
+CATEGORIES:Animation,Drame,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
