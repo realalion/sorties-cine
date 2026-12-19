@@ -570,7 +570,7 @@
   },
   "1000010067": {
    "created": "20261209T185830Z",
-   "modified": "20261217T072328Z",
+   "modified": "20261219T104705Z",
    "sequence": 0,
    "fields": {
     "title": "MA - Une histoire Birmane",
@@ -578,7 +578,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h14min",
+    "duration": null,
     "directors": [
      "The Maw Naing"
     ],
@@ -842,7 +842,7 @@
   },
   "1000013358": {
    "created": "20261123T161812Z",
-   "modified": "20261126T151820Z",
+   "modified": "20261219T104705Z",
    "sequence": 0,
    "fields": {
     "title": "Mauvaise étoile",
@@ -850,7 +850,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "2h12min",
+    "duration": "2h14min",
     "directors": [
      "Lola Cambourieu",
      "Yann Berlier"
@@ -966,6 +966,27 @@
    },
    "inFeed": false,
    "removedOn": "2026-12-17"
+  },
+  "1000014169": {
+   "created": "20261219T104705Z",
+   "modified": "20261219T104705Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Kathy déménage",
+    "releaseDate": "2027-09-08",
+    "genres": [
+     "Comédie",
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Marie Vernalde"
+    ],
+    "cast": [],
+    "synopsis": "La vie de Kathy tient à une idée fixe : récupérer sa pension alimentaire. Obstinée, elle refuse de lâcher. Entre les besoins de ses enfants et les factures qui s’accumulent, chaque euro compte. Mais son ex a refait sa vie et fait tout pour échapper à ses obligations. Kathy…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014169.html"
+   },
+   "inFeed": true
   },
   "1000014174": {
    "created": "20261123T161812Z",
@@ -4215,7 +4236,8 @@
     "synopsis": "Karl célèbre le baptême de son nouveau né dans un hôtel de luxe sur la côte, voit soudain débarquer sa mère qui n’était pas conviée et dont la présence va venir troubler la fête.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031768.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-19"
   },
   "1000031925": {
    "created": "20261008T064216Z",
@@ -5275,7 +5297,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261219T071543Z",
+   "modified": "20261219T104705Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5283,7 +5305,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h49min",
+    "duration": null,
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5894,6 +5916,26 @@
    },
    "inFeed": true
   },
+  "1000040157": {
+   "created": "20261219T104705Z",
+   "modified": "20261219T104705Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Le Refuge de l'espoir",
+    "releaseDate": "2027-12-22",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Seemab Gul"
+    ],
+    "cast": [],
+    "synopsis": "Trois femmes issues d’un foyer d’accueil — une aide-soignante, une infirmière et une gardienne — s’aventurent à l’extérieur le temps d’une journée afin d’affronter leurs familles et une société qui les a laissées tomber.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040157.html"
+   },
+   "inFeed": true
+  },
   "1000040172": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",
@@ -6481,7 +6523,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261217T072328Z",
+   "modified": "20261219T104705Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6489,7 +6531,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": "1h29min",
+    "duration": null,
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -8491,7 +8533,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261217T072328Z",
+   "modified": "20261219T104705Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8499,7 +8541,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": "1h15min",
+    "duration": null,
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -8549,6 +8591,28 @@
    },
    "inFeed": false,
    "removedOn": "2026-11-25"
+  },
+  "1000055336": {
+   "created": "20261219T104705Z",
+   "modified": "20261219T104705Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Twice: This Is For… You",
+    "releaseDate": "2027-02-03",
+    "genres": [
+     "Concert",
+     "Documentaire"
+    ],
+    "duration": null,
+    "directors": [
+     "Paul Dugdale",
+     "Hannah Lux Davis"
+    ],
+    "cast": [],
+    "synopsis": "Célébrez une décennie de musiques, de performances et de souvenirs inoubliables aux côtés de TWICE, alors que les stars planétaires portent leur tournée mondiale emblématique THIS IS FOR sur grand écran.Filmé durant le final spectaculaire londonien, ce documentaire musical…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055336.html"
+   },
+   "inFeed": true
   },
   "1000055455": {
    "created": "20261123T161812Z",
@@ -8835,6 +8899,26 @@
     "cast": [],
     "synopsis": "Retrouvez Simon et toute sa famille au cinéma avec des épisodes 100% inédits ! Simon est cet irrésistible petit lapin, drôle et coquin. Avec énergie, il croque la vie à pleine dents !",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057018.html"
+   },
+   "inFeed": true
+  },
+  "1000057187": {
+   "created": "20261219T104705Z",
+   "modified": "20261219T104705Z",
+   "sequence": 0,
+   "fields": {
+    "title": "La Maison des frères",
+    "releaseDate": "2027-08-18",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Grímur Hákonarson"
+    ],
+    "cast": [],
+    "synopsis": "Deux frères construisent une maison dans une nouvelle banlieue islandaise. Lorsque le frère aîné demande une faveur, leur vie prend un tournant inattendu.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057187.html"
    },
    "inFeed": true
   },
@@ -10297,7 +10381,8 @@
     "synopsis": "Inspiré de l’histoire vraie de Ranuccio Bandinelli, professeur d’archéologie et d’histoire de l’art antifasciste qui voulait rester à l’écart de la politique et qui s’est retrouvé nommé d’office pour devenir le guide officiel de la visite d’Hitler et Mussolini à Rome et à…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-19"
   },
   "307252": {
    "created": "20261008T064216Z",

@@ -1735,27 +1735,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000031768@realalion.github.io
-DTSTAMP:20261201T235345Z
-CREATED:20261201T235345Z
-LAST-MODIFIED:20261201T235345Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🎬 L'Invitée
-DESCRIPTION:Comédie dramatique · 1h39min\n\nDe Mads Mengel\n\nKarl célè
- bre le baptême de son nouveau né dans un hôtel de luxe sur la côte\, 
- voit soudain débarquer sa mère qui n’était pas conviée et dont la p
- résence va venir troubler la fête.\n\nAlloCiné : https://www.allocine.
- fr/film/fichefilm_gen_cfilm=1000031768.html\n\nSortie officielle au ciné
- ma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031768.h
- tml
-CATEGORIES:Comédie dramatique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000031060@realalion.github.io
 DTSTAMP:20261119T071407Z
 CREATED:20261119T071407Z
@@ -2729,6 +2708,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000055336@realalion.github.io
+DTSTAMP:20261219T104705Z
+CREATED:20261219T104705Z
+LAST-MODIFIED:20261219T104705Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🎬 Twice: This Is For… You
+DESCRIPTION:Concert\, Documentaire\n\nDe Paul Dugdale\, Hannah Lux Davis\n\
+ nCélébrez une décennie de musiques\, de performances et de souvenirs i
+ noubliables aux côtés de TWICE\, alors que les stars planétaires porte
+ nt leur tournée mondiale emblématique THIS IS FOR sur grand écran.Film
+ é durant le final spectaculaire londonien\, ce documentaire musical…\n
+ \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055336
+ .html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055336.h
+ tml
+CATEGORIES:Concert,Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000055979@realalion.github.io
 DTSTAMP:20261125T072036Z
 CREATED:20261124T155356Z
@@ -2947,14 +2948,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013358@realalion.github.io
-DTSTAMP:20261126T151820Z
+DTSTAMP:20261219T104705Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261126T151820Z
+LAST-MODIFIED:20261219T104705Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:🎬 Mauvaise étoile
-DESCRIPTION:Drame · 2h12min\n\nDe Lola Cambourieu\, Yann Berlier\n\nEn ple
+DESCRIPTION:Drame · 2h14min\n\nDe Lola Cambourieu\, Yann Berlier\n\nEn ple
  ine canicule dans une banlieue pavillonnaire du sud de la France\, Alex r
  eproche une fois de plus à Kiki d'avoir merdé. Pourtant Kiki crève d'e
  nvie de lui faire plaisir.\n\nAlloCiné : https://www.allocine.fr/film/fi
@@ -4339,20 +4340,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000010067@realalion.github.io
-DTSTAMP:20261217T072328Z
+DTSTAMP:20261219T104705Z
 CREATED:20261209T185830Z
-LAST-MODIFIED:20261217T072328Z
+LAST-MODIFIED:20261219T104705Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 MA - Une histoire Birmane
-DESCRIPTION:Drame · 1h14min\n\nDe The Maw Naing\n\nDurant la guerre civile
-  au Myanmar\, Mi-Thet\, une jeune femme birmane est employée dans une us
- ine de vêtements à Yangon. Depuis deux mois\, les salaires n'ont pas é
- té payés et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\,
-  s'organise pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe The Maw Naing\n\nDurant la guerre civile au Myanmar
+ \, Mi-Thet\, une jeune femme birmane est employée dans une usine de vêt
+ ements à Yangon. Depuis deux mois\, les salaires n'ont pas été payés 
+ et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\, s'organise
+  pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https://www.alloci
+ ne.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie officielle au ci
+ néma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.h
  tml
 CATEGORIES:Drame
@@ -4383,20 +4384,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000055151@realalion.github.io
-DTSTAMP:20261217T072328Z
+DTSTAMP:20261219T104705Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261217T072328Z
+LAST-MODIFIED:20261219T104705Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Soleil Noir
-DESCRIPTION:Divers · 1h15min\n\nDe Ana Dumitrescu\n\nSoleil Noir est un ph
- otographe star des réseaux sociaux. Lors du tournage d’un documentaire
-  sur lui\, Soleil Noir se dévoile petit à petit à la caméra\, laissan
- t transparaître un personnage avec des zones d’ombres et de noirceur. 
- Qui est vraiment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie offi
- cielle au cinéma en France.
+DESCRIPTION:Divers\n\nDe Ana Dumitrescu\n\nSoleil Noir est un photographe s
+ tar des réseaux sociaux. Lors du tournage d’un documentaire sur lui\, 
+ Soleil Noir se dévoile petit à petit à la caméra\, laissant transpara
+ ître un personnage avec des zones d’ombres et de noirceur. Qui est vra
+ iment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https://www.alloc
+ ine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie officielle au c
+ inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.h
  tml
 CATEGORIES:Divers
@@ -4405,19 +4406,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037172@realalion.github.io
-DTSTAMP:20261219T071543Z
+DTSTAMP:20261219T104705Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261219T071543Z
+LAST-MODIFIED:20261219T104705Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père
-DESCRIPTION:Drame · 1h49min\n\nDe Moshe Rosenthal\n\nAu milieu de la folie
-  de la fin des années 1980 et de la montée de l’épidémie de sida\, 
- Boaz\, 12 ans\, découvre un secret dévastateur concernant le père qu
- ’il idolâtre\, un secret qui menace de déchirer sa famille.\n\nAlloCi
- né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\
- nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Moshe Rosenthal\n\nAu milieu de la folie de la fin 
+ des années 1980 et de la montée de l’épidémie de sida\, Boaz\, 12 a
+ ns\, découvre un secret dévastateur concernant le père qu’il idolât
+ re\, un secret qui menace de déchirer sa famille.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.h
  tml
 CATEGORIES:Drame
@@ -4466,20 +4467,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000044054@realalion.github.io
-DTSTAMP:20261217T072328Z
+DTSTAMP:20261219T104705Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261217T072328Z
+LAST-MODIFIED:20261219T104705Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages
-DESCRIPTION:Comédie · 1h29min\n\nDe Céline Carridroit\, Aline Suter\n\nC
- et été\, Johanna reste à Genève. Elle partage son temps entre l’usi
- ne où elle assemble des montres de luxe\, ses amis et la vieille Coccine
- lle qu’elle retape avec une idée en tête : participer à une course e
- n Belgique. L’occasion de prendre sa revanche sur les machos de la…\n
- \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054
- .html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie\n\nDe Céline Carridroit\, Aline Suter\n\nCet été\, 
+ Johanna reste à Genève. Elle partage son temps entre l’usine où elle
+  assemble des montres de luxe\, ses amis et la vieille Coccinelle qu’el
+ le retape avec une idée en tête : participer à une course en Belgique.
+  L’occasion de prendre sa revanche sur les machos de la…\n\nAlloCiné
+  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html\n\nSo
+ rtie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.h
  tml
 CATEGORIES:Comédie
@@ -5340,27 +5341,6 @@ DESCRIPTION:Drame\, Guerre\n\nDe Reed Van Dyk\n\nAu début de la guerre en
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024812.h
  tml
 CATEGORIES:Drame,Guerre
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-307020@realalion.github.io
-DTSTAMP:20261210T072137Z
-CREATED:20261209T071657Z
-LAST-MODIFIED:20261210T072137Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:🎬 L’Homme qui aurait pu changer le monde
-DESCRIPTION:Biopic\, Historique\n\nDe Anne Paulicevich\n\nInspiré de l’h
- istoire vraie de Ranuccio Bandinelli\, professeur d’archéologie et d
- ’histoire de l’art antifasciste qui voulait rester à l’écart de l
- a politique et qui s’est retrouvé nommé d’office pour devenir le gu
- ide officiel de la visite d’Hitler et Mussolini à Rome et à…\n\nAll
- oCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html\n\n
- Sortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=307020.html
-CATEGORIES:Biopic,Historique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7538,6 +7518,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000057187@realalion.github.io
+DTSTAMP:20261219T104705Z
+CREATED:20261219T104705Z
+LAST-MODIFIED:20261219T104705Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:🎬 La Maison des frères
+DESCRIPTION:Drame\n\nDe Grímur Hákonarson\n\nDeux frères construisent un
+ e maison dans une nouvelle banlieue islandaise. Lorsque le frère aîné 
+ demande une faveur\, leur vie prend un tournant inattendu.\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057187.html\n\nSort
+ ie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057187.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000052825@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261123T161812Z
@@ -7609,6 +7609,28 @@ DESCRIPTION:Animation\, Aventure\, Comédie\n\nDe Mike B. Anderson\, Rob Ol
  en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=232136.html
 CATEGORIES:Animation,Aventure,Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000014169@realalion.github.io
+DTSTAMP:20261219T104705Z
+CREATED:20261219T104705Z
+LAST-MODIFIED:20261219T104705Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:🎬 Kathy déménage
+DESCRIPTION:Comédie\, Drame\n\nDe Marie Vernalde\n\nLa vie de Kathy tient 
+ à une idée fixe : récupérer sa pension alimentaire. Obstinée\, elle 
+ refuse de lâcher. Entre les besoins de ses enfants et les factures qui s
+ ’accumulent\, chaque euro compte. Mais son ex a refait sa vie et fait t
+ out pour échapper à ses obligations. Kathy…\n\nAlloCiné : https://ww
+ w.allocine.fr/film/fichefilm_gen_cfilm=1000014169.html\n\nSortie officiel
+ le au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014169.h
+ tml
+CATEGORIES:Comédie,Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -8201,6 +8223,27 @@ DESCRIPTION:Animation\n\nDe Caitlin Vanarsdale\n\nAlloCiné : https://www.a
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000027749.h
  tml
 CATEGORIES:Animation
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000040157@realalion.github.io
+DTSTAMP:20261219T104705Z
+CREATED:20261219T104705Z
+LAST-MODIFIED:20261219T104705Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:🎬 Le Refuge de l'espoir
+DESCRIPTION:Drame\n\nDe Seemab Gul\n\nTrois femmes issues d’un foyer d’
+ accueil — une aide-soignante\, une infirmière et une gardienne — s
+ ’aventurent à l’extérieur le temps d’une journée afin d’affron
+ ter leurs familles et une société qui les a laissées tomber.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040157.html\n\
+ nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040157.h
+ tml
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

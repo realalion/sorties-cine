@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000040157-2027-12-22@realalion.github.io
+DTSTAMP:20261219T104705Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:🎬 Le Refuge de l'espoir — sortie ciné
+DESCRIPTION:Drame\n\nTrois femmes issues d’un foyer d’accueil — une a
+ ide-soignante\, une infirmière et une gardienne — s’aventurent à l
+ ’extérieur le temps d’une journée afin d’affronter leurs familles
+  et une société qui les a laissées tomber.\n\nhttps://www.allocine.fr/
+ film/fichefilm_gen_cfilm=1000040157.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000040157.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
