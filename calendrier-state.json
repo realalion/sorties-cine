@@ -570,7 +570,7 @@
   },
   "1000010067": {
    "created": "20261209T185830Z",
-   "modified": "20261220T072105Z",
+   "modified": "20261220T105054Z",
    "sequence": 0,
    "fields": {
     "title": "MA - Une histoire Birmane",
@@ -578,7 +578,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h14min",
+    "duration": null,
     "directors": [
      "The Maw Naing"
     ],
@@ -5296,7 +5296,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261220T072105Z",
+   "modified": "20261220T105054Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5304,7 +5304,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h49min",
+    "duration": null,
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5725,6 +5725,26 @@
     "cast": [],
     "synopsis": "Moussa est un arnaqueur professionnel, avec sa complice et petite amie de toujours, Tania. Leur méthode : la séduction. Pour leur prochain coup, ils doivent infiltrer le milieu de l’art pour dérober un précieux masque Dogon. Pour y parvenir, Moussa se rapproche d’Awa, une…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039330.html"
+   },
+   "inFeed": true
+  },
+  "1000039456": {
+   "created": "20261220T105054Z",
+   "modified": "20261220T105054Z",
+   "sequence": 0,
+   "fields": {
+    "title": "À votre service",
+    "releaseDate": "2027-06-09",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Kilian Armando Friedrich"
+    ],
+    "cast": [],
+    "synopsis": "Heike, responsable du service client dans une entreprise de nettoyage en sous-effectif, doit obtenir davantage d’heures de travail et de revenus pour un sous-traitant après avoir été surprise en train de tenter de débaucher un employé de son entreprise.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039456.html"
    },
    "inFeed": true
   },
@@ -8551,7 +8571,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261220T072105Z",
+   "modified": "20261220T105054Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8559,7 +8579,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": "1h15min",
+    "duration": null,
     "directors": [
      "Ana Dumitrescu"
     ],
