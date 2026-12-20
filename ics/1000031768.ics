@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000031768-2027-01-27@realalion.github.io
+DTSTAMP:20261220T072105Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🎬 L'Invitée — sortie ciné
+DESCRIPTION:Comédie dramatique · 1h39min\n\nKarl et Emilie réunissent le
+ urs proches dans un hôtel de luxe sur la côte pour le baptême de leur 
+ nouveau-né. La veille de la célébration\, Karl voit soudain débarquer
+  Vibeke\, sa mère\, qui n’est pas invitée et avec qui il a rompu tout
+  contact depuis plusieurs années. Au fil du…\n\nhttps://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000031768.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031768.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

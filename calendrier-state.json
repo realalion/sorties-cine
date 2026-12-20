@@ -570,7 +570,7 @@
   },
   "1000010067": {
    "created": "20261209T185830Z",
-   "modified": "20261219T104705Z",
+   "modified": "20261220T072105Z",
    "sequence": 0,
    "fields": {
     "title": "MA - Une histoire Birmane",
@@ -578,7 +578,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h14min",
     "directors": [
      "The Maw Naing"
     ],
@@ -4220,11 +4220,11 @@
   },
   "1000031768": {
    "created": "20261201T235345Z",
-   "modified": "20261201T235345Z",
-   "sequence": 0,
+   "modified": "20261220T072105Z",
+   "sequence": 1,
    "fields": {
     "title": "L'Invitée",
-    "releaseDate": "2027-01-20",
+    "releaseDate": "2027-01-27",
     "genres": [
      "Comédie dramatique"
     ],
@@ -4233,11 +4233,10 @@
      "Mads Mengel"
     ],
     "cast": [],
-    "synopsis": "Karl célèbre le baptême de son nouveau né dans un hôtel de luxe sur la côte, voit soudain débarquer sa mère qui n’était pas conviée et dont la présence va venir troubler la fête.",
+    "synopsis": "Karl et Emilie réunissent leurs proches dans un hôtel de luxe sur la côte pour le baptême de leur nouveau-né. La veille de la célébration, Karl voit soudain débarquer Vibeke, sa mère, qui n’est pas invitée et avec qui il a rompu tout contact depuis plusieurs années. Au fil du…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031768.html"
    },
-   "inFeed": false,
-   "removedOn": "2026-12-19"
+   "inFeed": true
   },
   "1000031925": {
    "created": "20261008T064216Z",
@@ -5297,7 +5296,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261219T104705Z",
+   "modified": "20261220T072105Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5305,7 +5304,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h49min",
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -6523,7 +6522,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261219T104705Z",
+   "modified": "20261220T072105Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6531,7 +6530,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h29min",
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -7483,6 +7482,25 @@
     "cast": [],
     "synopsis": "",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048882.html"
+   },
+   "inFeed": true
+  },
+  "1000048887": {
+   "created": "20261220T072105Z",
+   "modified": "20261220T072105Z",
+   "sequence": 0,
+   "fields": {
+    "title": "L’Homme qui aurait pu changer le monde",
+    "releaseDate": "2027-03-31",
+    "genres": [
+     "Comédie",
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [],
+    "cast": [],
+    "synopsis": "Inspiré de l’histoire vraie de Ranuccio Bandinelli, professeur d’archéologie et d’histoire de l’art antifasciste qui voulait rester à l’écart de la politique et qui s’est retrouvé nommé d’office pour devenir le guide officiel de la visite d’Hitler et Mussolini à Rome et à…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048887.html"
    },
    "inFeed": true
   },
@@ -8533,7 +8551,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261219T104705Z",
+   "modified": "20261220T072105Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8541,7 +8559,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": null,
+    "duration": "1h15min",
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -12161,6 +12179,27 @@
     "cast": [],
     "synopsis": "Quand Saga rentre au village après une longue absence, il découvre que son père a épousé Nogma, sa fiancée. Selon les coutumes, cette union n’a rien d’anormal. Saga aurait dû l’accepter et il n’y aurait pas eu de drame. Or il refuse cette situation, car son amour pour Nogma…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html"
+   },
+   "inFeed": true
+  },
+  "62782": {
+   "created": "20261220T072105Z",
+   "modified": "20261220T072105Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Kung Fu Soccer",
+    "releaseDate": "2027-01-13",
+    "genres": [
+     "Action",
+     "Comédie"
+    ],
+    "duration": "1h46min",
+    "directors": [
+     "Stephen Chow"
+    ],
+    "cast": [],
+    "synopsis": "Considérée comme une équipe de perdantes avant même d’avoir foulé la pelouse, l’équipe féminine de football d’Emei se lance dans la prestigieuse compétition de la « Supreme Invincible Cup », déterminée à faire mentir tous les pronostics.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=62782.html"
    },
    "inFeed": true
   },

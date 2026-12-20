@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-62782-2027-01-13@realalion.github.io
+DTSTAMP:20261220T072105Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🎬 Kung Fu Soccer — sortie ciné
+DESCRIPTION:Action\, Comédie · 1h46min\n\nConsidérée comme une équipe 
+ de perdantes avant même d’avoir foulé la pelouse\, l’équipe fémin
+ ine de football d’Emei se lance dans la prestigieuse compétition de la
+  « Supreme Invincible Cup »\, déterminée à faire mentir tous les pro
+ nostics.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=62782.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=62782.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
