@@ -6542,7 +6542,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261220T072105Z",
+   "modified": "20261221T071411Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6550,7 +6550,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": "1h29min",
+    "duration": null,
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
