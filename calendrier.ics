@@ -4382,20 +4382,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000010067@realalion.github.io
-DTSTAMP:20261220T105054Z
+DTSTAMP:20261221T125952Z
 CREATED:20261209T185830Z
-LAST-MODIFIED:20261220T105054Z
+LAST-MODIFIED:20261221T125952Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 MA - Une histoire Birmane
-DESCRIPTION:Drame\n\nDe The Maw Naing\n\nDurant la guerre civile au Myanmar
- \, Mi-Thet\, une jeune femme birmane est employée dans une usine de vêt
- ements à Yangon. Depuis deux mois\, les salaires n'ont pas été payés 
- et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\, s'organise
-  pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https://www.alloci
- ne.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie officielle au ci
- néma en France.
+DESCRIPTION:Drame · 1h14min\n\nDe The Maw Naing\n\nDurant la guerre civile
+  au Myanmar\, Mi-Thet\, une jeune femme birmane est employée dans une us
+ ine de vêtements à Yangon. Depuis deux mois\, les salaires n'ont pas é
+ té payés et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\,
+  s'organise pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.h
  tml
 CATEGORIES:Drame
@@ -4426,20 +4426,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000055151@realalion.github.io
-DTSTAMP:20261220T105054Z
+DTSTAMP:20261221T125952Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261220T105054Z
+LAST-MODIFIED:20261221T125952Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Soleil Noir
-DESCRIPTION:Divers\n\nDe Ana Dumitrescu\n\nSoleil Noir est un photographe s
- tar des réseaux sociaux. Lors du tournage d’un documentaire sur lui\, 
- Soleil Noir se dévoile petit à petit à la caméra\, laissant transpara
- ître un personnage avec des zones d’ombres et de noirceur. Qui est vra
- iment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https://www.alloc
- ine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie officielle au c
- inéma en France.
+DESCRIPTION:Divers · 1h15min\n\nDe Ana Dumitrescu\n\nSoleil Noir est un ph
+ otographe star des réseaux sociaux. Lors du tournage d’un documentaire
+  sur lui\, Soleil Noir se dévoile petit à petit à la caméra\, laissan
+ t transparaître un personnage avec des zones d’ombres et de noirceur. 
+ Qui est vraiment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https:
+ //www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie offi
+ cielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.h
  tml
 CATEGORIES:Divers
@@ -4448,19 +4448,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037172@realalion.github.io
-DTSTAMP:20261220T105054Z
+DTSTAMP:20261221T125952Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261220T105054Z
+LAST-MODIFIED:20261221T125952Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père
-DESCRIPTION:Drame\n\nDe Moshe Rosenthal\n\nAu milieu de la folie de la fin 
- des années 1980 et de la montée de l’épidémie de sida\, Boaz\, 12 a
- ns\, découvre un secret dévastateur concernant le père qu’il idolât
- re\, un secret qui menace de déchirer sa famille.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame · 1h49min\n\nDe Moshe Rosenthal\n\nAu milieu de la folie
+  de la fin des années 1980 et de la montée de l’épidémie de sida\, 
+ Boaz\, 12 ans\, découvre un secret dévastateur concernant le père qu
+ ’il idolâtre\, un secret qui menace de déchirer sa famille.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.h
  tml
 CATEGORIES:Drame
@@ -4509,20 +4509,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000044054@realalion.github.io
-DTSTAMP:20261221T071411Z
+DTSTAMP:20261221T125952Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261221T071411Z
+LAST-MODIFIED:20261221T125952Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages
-DESCRIPTION:Comédie\n\nDe Céline Carridroit\, Aline Suter\n\nCet été\, 
- Johanna reste à Genève. Elle partage son temps entre l’usine où elle
-  assemble des montres de luxe\, ses amis et la vieille Coccinelle qu’el
- le retape avec une idée en tête : participer à une course en Belgique.
-  L’occasion de prendre sa revanche sur les machos de la…\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html\n\nSo
- rtie officielle au cinéma en France.
+DESCRIPTION:Comédie · 1h29min\n\nDe Céline Carridroit\, Aline Suter\n\nC
+ et été\, Johanna reste à Genève. Elle partage son temps entre l’usi
+ ne où elle assemble des montres de luxe\, ses amis et la vieille Coccine
+ lle qu’elle retape avec une idée en tête : participer à une course e
+ n Belgique. L’occasion de prendre sa revanche sur les machos de la…\n
+ \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054
+ .html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.h
  tml
 CATEGORIES:Comédie
@@ -5388,20 +5388,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000048887@realalion.github.io
-DTSTAMP:20261220T072105Z
+DTSTAMP:20261221T125952Z
 CREATED:20261220T072105Z
-LAST-MODIFIED:20261220T072105Z
+LAST-MODIFIED:20261221T125952Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:🎬 L’Homme qui aurait pu changer le monde
-DESCRIPTION:Comédie\, Drame\n\nInspiré de l’histoire vraie de Ranuccio 
- Bandinelli\, professeur d’archéologie et d’histoire de l’art antif
- asciste qui voulait rester à l’écart de la politique et qui s’est r
- etrouvé nommé d’office pour devenir le guide officiel de la visite d
- ’Hitler et Mussolini à Rome et à…\n\nAlloCiné : https://www.alloci
- ne.fr/film/fichefilm_gen_cfilm=1000048887.html\n\nSortie officielle au ci
- néma en France.
+DESCRIPTION:Comédie\, Drame\n\nDe Anne Paulicevich\n\nInspiré de l’hist
+ oire vraie de Ranuccio Bandinelli\, professeur d’archéologie et d’hi
+ stoire de l’art antifasciste qui voulait rester à l’écart de la pol
+ itique et qui s’est retrouvé nommé d’office pour devenir le guide o
+ fficiel de la visite d’Hitler et Mussolini à Rome et à…\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048887.html\n\n
+ Sortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048887.h
  tml
 CATEGORIES:Comédie,Drame
@@ -7465,20 +7465,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-303625@realalion.github.io
-DTSTAMP:20261205T071635Z
+DTSTAMP:20261221T125952Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261205T071635Z
+LAST-MODIFIED:20261221T125952Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:🎬 Anatole Latuile
-DESCRIPTION:Comédie\, Famille\n\nDe François Descraques\n\nAnatole Latuil
- e\, le roi des bêtises et star incontestée des cours de récréation ar
- rive pour la première fois au cinéma ! Anatole Latuile est un jeune gar
- çon débordant d’imagination qui enchaine les bêtises\, pour le plus 
- grand bonheur de ses copains. Son quotidien se retrouve…\n\nAlloCiné :
-  https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html\n\nSortie o
- fficielle au cinéma en France.
+DESCRIPTION:Comédie\, Famille\n\nAnatole Latuile\, le roi des bêtises et 
+ star incontestée des cours de récréation arrive pour la première fois
+  au cinéma ! Anatole Latuile est un jeune garçon débordant d’imagina
+ tion qui enchaine les bêtises\, pour le plus grand bonheur de ses copain
+ s. Son quotidien se retrouve…\n\nAlloCiné : https://www.allocine.fr/fi
+ lm/fichefilm_gen_cfilm=303625.html\n\nSortie officielle au cinéma en Fra
+ nce.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=303625.html
 CATEGORIES:Comédie,Famille
 TRANSP:TRANSPARENT
@@ -7486,17 +7486,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-300948@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261221T125952Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261221T125952Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:🎬 Sans un bruit 3
-DESCRIPTION:Epouvante-horreur\, Science Fiction\n\nDe John Krasinski\n\nTro
- isième volet de la franchise Sans un bruit.\n\nAlloCiné : https://www.a
- llocine.fr/film/fichefilm_gen_cfilm=300948.html\n\nSortie officielle au c
- inéma en France.
+DESCRIPTION:Epouvante-horreur\, Science Fiction\n\nTroisième volet de la f
+ ranchise Sans un bruit.\n\nAlloCiné : https://www.allocine.fr/film/fiche
+ film_gen_cfilm=300948.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=300948.html
 CATEGORIES:Epouvante-horreur,Science Fiction
 TRANSP:TRANSPARENT
