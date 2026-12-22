@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000014772-2027-04-14@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:🎬 Monitor — sortie ciné
-DESCRIPTION:Epouvante-horreur · 1h28min\n\nAlors qu'un groupe de modérate
- urs de médias sociaux refuse de publier une vidéo affreuse\, une créat
- ure démoniaque commence à les suivre sur tous les écrans de leur vie.\
- n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000014772.html
+DESCRIPTION:Epouvante-horreur\n\nAlors qu'un groupe de modérateurs de méd
+ ias sociaux refuse de publier une vidéo affreuse\, une créature démoni
+ aque commence à les suivre sur tous les écrans de leur vie.\n\nhttps://
+ www.allocine.fr/film/fichefilm_gen_cfilm=1000014772.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014772.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

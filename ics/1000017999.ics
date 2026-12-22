@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000017999-2027-03-24@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Voilà\, c’est fini — sortie ciné
-DESCRIPTION:Comédie dramatique\, Romance · 1h41min\n\nÎle Maurice. Une h
- istoire d’amour nait entre Pierre\, employé d’hôtel\, et Louise\, t
- ouriste française. Il lui montre une autre facette de son pays. Mais le 
- départ de Louise approche et Pierre se tend à l’idée de rester sur c
- ette île qu’il veut quitter à tout prix.\n\nhttps://www.allocine.fr/f
- ilm/fichefilm_gen_cfilm=1000017999.html
+DESCRIPTION:Comédie dramatique\, Romance\n\nÎle Maurice. Une histoire d
+ ’amour nait entre Pierre\, employé d’hôtel\, et Louise\, touriste f
+ rançaise. Il lui montre une autre facette de son pays. Mais le départ d
+ e Louise approche et Pierre se tend à l’idée de rester sur cette île
+  qu’il veut quitter à tout prix.\n\nhttps://www.allocine.fr/film/fiche
+ film_gen_cfilm=1000017999.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

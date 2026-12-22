@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000056185-2027-06-23@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:🎬 Inspecteur Croquettes — sortie ciné
-DESCRIPTION:Animation\, Comédie · 1h30min\n\nPoussé par le mystère d’
- un chat sournois qui grossit et disparait sans cesse\, Dagobert alias Ins
- pecteur Croquettes est prié de mener l’enquête et de découvrir ce qu
- e cache son trafic. Tout cela dans une ville victime de sabotages commis 
- par d’étranges « révolutionnaires »\,…\n\nhttps://www.allocine.fr
- /film/fichefilm_gen_cfilm=1000056185.html
+DESCRIPTION:Animation\, Comédie\n\nPoussé par le mystère d’un chat sou
+ rnois qui grossit et disparait sans cesse\, Dagobert alias Inspecteur Cro
+ quettes est prié de mener l’enquête et de découvrir ce que cache son
+  trafic. Tout cela dans une ville victime de sabotages commis par d’ét
+ ranges « révolutionnaires »\,…\n\nhttps://www.allocine.fr/film/fiche
+ film_gen_cfilm=1000056185.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056185.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

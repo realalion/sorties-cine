@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-304179-2027-12-08@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
-SUMMARY:🎬 Wings Of Freedom — sortie ciné
+SUMMARY:🎬 Wings — sortie ciné
 DESCRIPTION:Animation\, Aventure\, Science Fiction\n\nEn 2340\, les humains
   se sont tournés vers l'IA pour combattre le réchauffement climatique. 
  Malheureusement\, leur plan se retourne contre eux : les drones IA identi

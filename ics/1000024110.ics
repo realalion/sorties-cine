@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000024110-2027-06-02@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:🎬 The End Of It — sortie ciné
-DESCRIPTION:Comédie dramatique\, Science Fiction · 1h42min\n\nDans un fut
- ur proche où le vieillissement peut être guéri et où la mort est dés
- ormais facultative\, Claire\, une ancienne artiste approche de son 250e a
- nniversaire\, décide qu'elle en a assez - elle veut mourir. Sa décision
-  provoque des conflits avec son mari\, sa fille et son…\n\nhttps://www.
- allocine.fr/film/fichefilm_gen_cfilm=1000024110.html
+DESCRIPTION:Comédie dramatique\, Science Fiction\n\nDans un futur proche o
+ ù le vieillissement peut être guéri et où la mort est désormais facu
+ ltative\, Claire\, une ancienne artiste approche de son 250e anniversaire
+ \, décide qu'elle en a assez - elle veut mourir. Sa décision provoque d
+ es conflits avec son mari\, sa fille et son…\n\nhttps://www.allocine.fr
+ /film/fichefilm_gen_cfilm=1000024110.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024110.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

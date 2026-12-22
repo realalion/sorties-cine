@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-289083-2027-03-24@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Titanic Ocean — sortie ciné
-DESCRIPTION:Drame\, Fantastique · 2h11min\n\nAu Japon\, une adolescente en
-  décalage avec le monde qui l'entoure s'entraîne pour devenir une sirè
- ne professionnelle. Après avoir frôlé la mort\, elle est sauvée par s
- on entraîneur\, qui lui donne le baiser de la vie. Cet événement évei
- lle son désir\, lui fait découvrir sa voix…\n\nhttps://www.allocine.f
- r/film/fichefilm_gen_cfilm=289083.html
+DESCRIPTION:Drame\, Fantastique\n\nAu Japon\, une adolescente en décalage 
+ avec le monde qui l'entoure s'entraîne pour devenir une sirène professi
+ onnelle. Après avoir frôlé la mort\, elle est sauvée par son entraîn
+ eur\, qui lui donne le baiser de la vie. Cet événement éveille son dé
+ sir\, lui fait découvrir sa voix…\n\nhttps://www.allocine.fr/film/fich
+ efilm_gen_cfilm=289083.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=289083.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000033263-2027-04-14@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:🎬 Diamond — sortie ciné
-DESCRIPTION:Policier\, Thriller · 1h58min\n\nJoe Diamond est un homme en d
- écalage avec son époque\, marqué par un passé traumatique et doté d
- ’une capacité hors du commun à résoudre des crimes. Grâce à son es
- prit acéré et à son sens de l’observation\, il parvient à révéler
-  des vérités cachées.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cf
- ilm=1000033263.html
+DESCRIPTION:Policier\, Thriller\n\nJoe Diamond est un homme en décalage av
+ ec son époque\, marqué par un passé traumatique et doté d’une capac
+ ité hors du commun à résoudre des crimes. Grâce à son esprit acéré
+  et à son sens de l’observation\, il parvient à révéler des vérit
+ és cachées.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000033
+ 263.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033263.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

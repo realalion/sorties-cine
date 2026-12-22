@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-258399-2027-06-16@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261222T124244Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:🎬 Prêtes à tout — sortie ciné
-DESCRIPTION:Drame · 1h30min\n\nAlice et Nadia sont deux femmes françaises
-  et pourtant étrangères l'une à l'autre. Leurs univers sont étanches 
- et tout les sépare : leurs origines\, leur classe sociale\, leurs convic
- tions\, et leur mode de vie.Face à la drogue\, elles sont pourtant bruta
- lement confrontées au…\n\nhttps://www.allocine.fr/film/fichefilm_gen_c
- film=258399.html
+DESCRIPTION:Drame\n\nAlice et Nadia sont deux femmes françaises et pourtan
+ t étrangères l'une à l'autre. Leurs univers sont étanches et tout les
+  sépare : leurs origines\, leur classe sociale\, leurs convictions\, et 
+ leur mode de vie.Face à la drogue\, elles sont pourtant brutalement conf
+ rontées au…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=258399
+ .html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=258399.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

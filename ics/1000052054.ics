@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000052054-2027-03-24@realalion.github.io
+DTSTAMP:20261222T124244Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:🎬 #SainteJulie — sortie ciné
+DESCRIPTION:Documentaire\n\nAprès le féminicide de Julie Douib\, je revie
+ ns au village. Au café\, dans l'intime\, des voix émergent. Le martyre 
+ de Sainte Julie de Corse me hante — l'urgence de rompre avec le continu
+ um des violences s’impose.\n\nhttps://www.allocine.fr/film/fichefilm_ge
+ n_cfilm=1000052054.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052054.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
