@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-183189-2027-05-05@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:🎬 The Catch — sortie ciné
-DESCRIPTION:Drame\n\nUn jeune homme veut gagner l’estime du père de sa c
- opine\, un pêcheur solitaire. Celui-ci l’initie aux secrets de la pêc
- he au thon\, affrontant l’âpreté de la mer et les risques du métier.
- \n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html
+DESCRIPTION:Drame · 2h21min\n\nUn jeune homme veut gagner l’estime du p
+ ère de sa copine\, un pêcheur solitaire. Celui-ci l’initie aux secret
+ s de la pêche au thon\, affrontant l’âpreté de la mer et les risques
+  du métier.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=183189.h
+ tml
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=183189.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

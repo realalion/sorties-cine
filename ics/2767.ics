@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-2767-2027-05-05@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:🎬 Désir Meurtrier — sortie ciné
-DESCRIPTION:Drame\n\nAprès avoir accompagné son mari à la gare\, Sadako 
- est suivie jusque chez elle par un jeune homme\, Hiraoka. Celui-ci force 
- la porte de sa maison et la viole. Quelques jours plus tard\, Hiraoka\, r
- evient et lui explique que malade du cœur\, il ne lui reste que peu de t
- emps à…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=2767.html
+DESCRIPTION:Drame · 2h30min\n\nAprès avoir accompagné son mari à la gar
+ e\, Sadako est suivie jusque chez elle par un jeune homme\, Hiraoka. Celu
+ i-ci force la porte de sa maison et la viole. Quelques jours plus tard\, 
+ Hiraoka\, revient et lui explique que malade du cœur\, il ne lui reste q
+ ue peu de temps à…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm
+ =2767.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=2767.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-44130-2027-04-07@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:🎬 Lunettes rouges — sortie ciné
-DESCRIPTION:Divers\n\nFin du 20e siècle. La Police Métropolitaine perd le
-  contrôle de la ville : le crime augmente et les citoyens ne sont plus e
- n sécurité. La solution : la mise en place de l'Unité Spéciale d'Inve
- stigation Armée Anti-Criminalité. Composée d'hommes et de femmes extr
- êmement…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=44130.htm
- l
+DESCRIPTION:Divers · 1h56min\n\nFin du 20e siècle. La Police Métropolita
+ ine perd le contrôle de la ville : le crime augmente et les citoyens ne 
+ sont plus en sécurité. La solution : la mise en place de l'Unité Spéc
+ iale d'Investigation Armée Anti-Criminalité. Composée d'hommes et de f
+ emmes extrêmement…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm
+ =44130.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=44130.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

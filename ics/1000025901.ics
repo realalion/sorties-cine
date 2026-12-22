@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000025901-2027-04-21@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:🎬 Brunello - le visionnaire humaniste — sortie ciné
-DESCRIPTION:Documentaire\n\nLe fils d'un fermier se transforme en magnat de
-  la mode\, bâtissant un empire du luxe valant des milliards de dollars t
- out en restant fidèle à ses valeurs humanistes et à son engagement env
- ers des pratiques commerciales éthiques et un savoir-faire artisanal d'e
- xception.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000025901.
- html
+DESCRIPTION:Documentaire · 2h07min\n\nLe fils d'un fermier se transforme e
+ n magnat de la mode\, bâtissant un empire du luxe valant des milliards d
+ e dollars tout en restant fidèle à ses valeurs humanistes et à son eng
+ agement envers des pratiques commerciales éthiques et un savoir-faire ar
+ tisanal d'exception.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=
+ 1000025901.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025901.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

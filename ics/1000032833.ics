@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000032833-2027-04-21@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:🎬 Hermanas — sortie ciné
-DESCRIPTION:Drame\n\nChelo souhaite divorcer de son mari Javier et construi
- re une nouvelle vie. De son côté\, sa sœur Marta\, journaliste\, tente
-  de tout concilier\, tout en étant hantée par un passé qu’elle porte
-  en elle. Sans qu’elles ne le sachent encore\, cet été\, une fête et
-  une réunion de…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1
- 000032833.html
+DESCRIPTION:Drame · 1h42min\n\nChelo souhaite divorcer de son mari Javier 
+ et construire une nouvelle vie. De son côté\, sa sœur Marta\, journali
+ ste\, tente de tout concilier\, tout en étant hantée par un passé qu
+ ’elle porte en elle. Sans qu’elles ne le sachent encore\, cet été\,
+  une fête et une réunion de…\n\nhttps://www.allocine.fr/film/fichefil
+ m_gen_cfilm=1000032833.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000032833.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

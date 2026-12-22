@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-216899-2027-05-19@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:🎬 Wait and see — sortie ciné
-DESCRIPTION:Drame\n\nEn rentrant chez lui\, un père de famille reçoit la 
- visite de son propre père\, qu’il croyait mort. Il accueille ce dernie
- r dans sa maison\, où sa femme\, son fils et sa belle-mère vivent ensem
- ble. Le vieil homme\, excentrique et alcoolique\, prend ses aises et devi
- ent vite…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=216899.ht
- ml
+DESCRIPTION:Drame · 1h40min\n\nEn rentrant chez lui\, un père de famille 
+ reçoit la visite de son propre père\, qu’il croyait mort. Il accueill
+ e ce dernier dans sa maison\, où sa femme\, son fils et sa belle-mère v
+ ivent ensemble. Le vieil homme\, excentrique et alcoolique\, prend ses ai
+ ses et devient vite…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfil
+ m=216899.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=216899.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

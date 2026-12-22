@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-223110-2027-04-28@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:🎬 The Legend Of Zelda — sortie ciné
-DESCRIPTION:Action\, Aventure\, Comédie\n\nAdaptation du jeu vidéo La Lé
- gende de Zelda.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=22311
- 0.html
+DESCRIPTION:Action\, Aventure\, Comédie\, Fantastique\n\nAdaptation du jeu
+  vidéo La Légende de Zelda.\n\nhttps://www.allocine.fr/film/fichefilm_g
+ en_cfilm=223110.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=223110.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

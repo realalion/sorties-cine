@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000039456-2027-06-09@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:🎬 À votre service — sortie ciné
-DESCRIPTION:Drame\n\nHeike\, responsable du service client dans une entrepr
- ise de nettoyage en sous-effectif\, doit obtenir davantage d’heures de 
- travail et de revenus pour un sous-traitant après avoir été surprise e
- n train de tenter de débaucher un employé de son entreprise.\n\nhttps:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000039456.html
+DESCRIPTION:Drame · 1h33min\n\nHeike\, responsable du service client dans 
+ une entreprise de nettoyage en sous-effectif\, doit obtenir davantage d
+ ’heures de travail et de revenus pour un sous-traitant après avoir ét
+ é surprise en train de tenter de débaucher un employé de son entrepris
+ e.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000039456.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000039456.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

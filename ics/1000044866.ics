@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000044866-2027-05-05@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:🎬 Dudley\, l’invasion cosmique — sortie ciné
-DESCRIPTION:Animation\n\nDudley\, une grenouille adolescente insouciante\, 
- a toujours été source de déception pour son père Arthur\, le maire po
- mpeux de FrogTown. La vie de Dudley change à jamais lorsqu'un vaisseau s
- patial extraterrestre s'écrase dans l'étang où il vit. La mission des 
- extraterrestres…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=10
- 00044866.html
+DESCRIPTION:Animation · 1h30min\n\nDudley\, une grenouille adolescente ins
+ ouciante\, a toujours été source de déception pour son père Arthur\, 
+ le maire pompeux de FrogTown. La vie de Dudley change à jamais lorsqu'un
+  vaisseau spatial extraterrestre s'écrase dans l'étang où il vit. La m
+ ission des extraterrestres…\n\nhttps://www.allocine.fr/film/fichefilm_g
+ en_cfilm=1000044866.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044866.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

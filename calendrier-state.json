@@ -257,7 +257,7 @@
   },
   "1000004736": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Twisted",
@@ -265,7 +265,9 @@
     "genres": [
      "Animation",
      "Aventure",
-     "Comédie"
+     "Comédie",
+     "Famille",
+     "Fantastique"
     ],
     "duration": null,
     "directors": [
@@ -363,7 +365,7 @@
   },
   "1000006479": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Les femmes de la station",
@@ -371,7 +373,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h52min",
     "directors": [
      "Sara Ishaq"
     ],
@@ -570,7 +572,7 @@
   },
   "1000010067": {
    "created": "20261209T185830Z",
-   "modified": "20261221T125952Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "MA - Une histoire Birmane",
@@ -578,7 +580,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h14min",
+    "duration": null,
     "directors": [
      "The Maw Naing"
     ],
@@ -905,7 +907,7 @@
   },
   "1000013719": {
    "created": "20261123T161812Z",
-   "modified": "20261212T071744Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Tu me diras",
@@ -913,7 +915,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Radu Mihaileanu"
     ],
@@ -1113,7 +1115,7 @@
   },
   "1000014772": {
    "created": "20261123T161812Z",
-   "modified": "20261218T071914Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Monitor",
@@ -1121,7 +1123,7 @@
     "genres": [
      "Epouvante-horreur"
     ],
-    "duration": null,
+    "duration": "1h28min",
     "directors": [
      "Ryan Polly",
      "Matt Black"
@@ -1241,7 +1243,7 @@
   },
   "1000016065": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Les Fraises",
@@ -1249,7 +1251,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Laïla Marrakchi"
     ],
@@ -1365,7 +1367,7 @@
   },
   "1000016853": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Forêt Ivre",
@@ -1373,7 +1375,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h42min",
     "directors": [
      "Manon Coubia"
     ],
@@ -1536,7 +1538,7 @@
   },
   "1000017999": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Voilà, c’est fini",
@@ -1545,7 +1547,7 @@
      "Comédie dramatique",
      "Romance"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Gustave Kervern"
     ],
@@ -1745,7 +1747,7 @@
   },
   "1000019336": {
    "created": "20261123T161812Z",
-   "modified": "20261218T071914Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Tender Loving Care",
@@ -1753,7 +1755,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h47min",
     "directors": [
      "Mike Leigh"
     ],
@@ -2246,7 +2248,7 @@
   },
   "1000022451": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Le Lierre - Hiedra",
@@ -2254,7 +2256,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h35min",
     "directors": [
      "Ana Cristina Barragán"
     ],
@@ -2661,7 +2663,7 @@
   },
   "1000024000": {
    "created": "20261209T185830Z",
-   "modified": "20261209T185830Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "La Violoniste",
@@ -2670,7 +2672,7 @@
      "Animation",
      "Historique"
     ],
-    "duration": null,
+    "duration": "1h42min",
     "directors": [
      "Ervin Han",
      "Raul Garcia"
@@ -2704,7 +2706,7 @@
   },
   "1000024110": {
    "created": "20261218T071914Z",
-   "modified": "20261218T071914Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "The End Of It",
@@ -2713,7 +2715,7 @@
      "Comédie dramatique",
      "Science Fiction"
     ],
-    "duration": null,
+    "duration": "1h42min",
     "directors": [
      "Maria Martinez Bayona"
     ],
@@ -2750,7 +2752,7 @@
   },
   "1000024299": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "The Surgeon",
@@ -2759,7 +2761,7 @@
      "Action",
      "Thriller"
     ],
-    "duration": null,
+    "duration": "1h32min",
     "directors": [
      "Roshan Sethi"
     ],
@@ -3064,7 +3066,7 @@
   },
   "1000025901": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Brunello - le visionnaire humaniste",
@@ -3072,7 +3074,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "2h07min",
     "directors": [
      "Giuseppe Tornatore"
     ],
@@ -3234,7 +3236,7 @@
   },
   "1000026727": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Dora",
@@ -3242,7 +3244,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "2h17min",
     "directors": [
      "July Jung"
     ],
@@ -3317,7 +3319,7 @@
   },
   "1000027163": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Gioia Mia",
@@ -3325,7 +3327,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h30min",
     "directors": [
      "Margherita Spampinato"
     ],
@@ -3460,7 +3462,7 @@
   },
   "1000027643": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "La Spirale",
@@ -3470,7 +3472,7 @@
      "Epouvante-horreur",
      "Thriller"
     ],
-    "duration": null,
+    "duration": "1h55min",
     "directors": [
      "Paolo Strippoli"
     ],
@@ -3610,7 +3612,7 @@
   },
   "1000028340": {
    "created": "20261123T161812Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "Disaster",
@@ -3619,7 +3621,7 @@
      "Drame",
      "Policier"
     ],
-    "duration": null,
+    "duration": "2h08min",
     "directors": [
      "Yutaro Seki",
      "Hirase Kentaro"
@@ -3853,7 +3855,7 @@
   },
   "1000029992": {
    "created": "20261123T161812Z",
-   "modified": "20261125T153706Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Le Bois de Klara",
@@ -3862,7 +3864,7 @@
      "Drame",
      "Historique"
     ],
-    "duration": null,
+    "duration": "2h01min",
     "directors": [
      "Volker Schlöndorff"
     ],
@@ -4119,7 +4121,7 @@
   },
   "1000031289": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Les disparus de Tuam",
@@ -4127,7 +4129,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h24min",
     "directors": [
      "Frank Berry (II)"
     ],
@@ -4220,13 +4222,13 @@
   },
   "1000031768": {
    "created": "20261201T235345Z",
-   "modified": "20261220T072105Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "L'Invitée",
     "releaseDate": "2027-01-27",
     "genres": [
-     "Comédie dramatique"
+     "Drame"
     ],
     "duration": "1h39min",
     "directors": [
@@ -4387,7 +4389,7 @@
   },
   "1000032833": {
    "created": "20261209T071657Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "Hermanas",
@@ -4395,7 +4397,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h42min",
     "directors": [
      "Ione Hernández"
     ],
@@ -4449,7 +4451,7 @@
   },
   "1000033113": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Papaya",
@@ -4458,7 +4460,7 @@
      "Animation",
      "Famille"
     ],
-    "duration": null,
+    "duration": "1h15min",
     "directors": [
      "Priscilla Kellen"
     ],
@@ -4470,7 +4472,7 @@
   },
   "1000033263": {
    "created": "20261218T071914Z",
-   "modified": "20261218T071914Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Diamond",
@@ -4479,7 +4481,7 @@
      "Policier",
      "Thriller"
     ],
-    "duration": null,
+    "duration": "1h58min",
     "directors": [
      "Andy Garcia"
     ],
@@ -4511,7 +4513,7 @@
   },
   "1000033597": {
    "created": "20261217T114135Z",
-   "modified": "20261217T114135Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "La Femme du Président",
@@ -4519,7 +4521,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": null,
+    "duration": "2h11min",
     "directors": [
      "Jin-Ho Hur"
     ],
@@ -4634,7 +4636,7 @@
   },
   "1000033822": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Invisibles",
@@ -4642,7 +4644,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h34min",
     "directors": [
      "Junna Chif"
     ],
@@ -4780,7 +4782,7 @@
   },
   "1000034686": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "ViQueens",
@@ -4788,9 +4790,10 @@
     "genres": [
      "Animation",
      "Aventure",
-     "Comédie"
+     "Comédie",
+     "Famille"
     ],
-    "duration": null,
+    "duration": "1h27min",
     "directors": [
      "Harald Zwart"
     ],
@@ -5152,7 +5155,7 @@
   },
   "1000036658": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Look Back",
@@ -5160,7 +5163,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h40min",
     "directors": [
      "Hirokazu Kore-eda"
     ],
@@ -5276,7 +5279,7 @@
   },
   "1000037155": {
    "created": "20261209T071657Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "Retour à Buenos Aires",
@@ -5284,7 +5287,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h44min",
     "directors": [
      "Marco Bechis"
     ],
@@ -5296,7 +5299,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261221T125952Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5304,7 +5307,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h49min",
+    "duration": null,
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5730,7 +5733,7 @@
   },
   "1000039456": {
    "created": "20261220T105054Z",
-   "modified": "20261220T105054Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "À votre service",
@@ -5738,7 +5741,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h33min",
     "directors": [
      "Kilian Armando Friedrich"
     ],
@@ -5812,7 +5815,7 @@
   },
   "1000039576": {
    "created": "20261123T161812Z",
-   "modified": "20261209T185830Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "De l'autre côté du monde",
@@ -5820,7 +5823,7 @@
     "genres": [
      "Animation"
     ],
-    "duration": null,
+    "duration": "1h38min",
     "directors": [
      "Yûsuke Hirota"
     ],
@@ -6258,7 +6261,7 @@
   },
   "1000042278": {
    "created": "20261209T185830Z",
-   "modified": "20261209T185830Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Le Cordon",
@@ -6266,7 +6269,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Nolwenn Hervé"
     ],
@@ -6340,7 +6343,7 @@
   },
   "1000043234": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Stand Up",
@@ -6348,7 +6351,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h36min",
     "directors": [
      "Mari Sanders"
     ],
@@ -6830,7 +6833,7 @@
   },
   "1000044866": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Dudley, l’invasion cosmique",
@@ -6838,7 +6841,7 @@
     "genres": [
      "Animation"
     ],
-    "duration": null,
+    "duration": "1h30min",
     "directors": [
      "Cherifa Bakhti"
     ],
@@ -7178,7 +7181,7 @@
   },
   "1000047506": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Josèphe",
@@ -7186,7 +7189,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h28min",
     "directors": [
      "Anaïs Aidoud"
     ],
@@ -7571,7 +7574,7 @@
   },
   "1000048981": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Nulle part où poser mes yeux",
@@ -7579,7 +7582,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h12min",
     "directors": [
      "Hong Sang-soo"
     ],
@@ -8160,7 +8163,7 @@
   },
   "1000052461": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Bakri 48 (Je suis plus fort qu'Israël)",
@@ -8168,7 +8171,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h30min",
     "directors": [
      "Roland Nurier"
     ],
@@ -8323,7 +8326,7 @@
   },
   "1000053446": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Noise",
@@ -8332,7 +8335,7 @@
      "Fantastique",
      "Policier"
     ],
-    "duration": null,
+    "duration": "1h40min",
     "directors": [
      "Jérémy Laval"
     ],
@@ -8552,7 +8555,7 @@
   },
   "1000054996": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Les Chiffonniers du Caire",
@@ -8560,7 +8563,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": null,
+    "duration": "1h29min",
     "directors": [
      "Rani Massalha",
      "Salem Massalha"
@@ -8573,7 +8576,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261221T125952Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8581,7 +8584,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": "1h15min",
+    "duration": null,
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -8781,7 +8784,7 @@
   },
   "1000056185": {
    "created": "20261127T071909Z",
-   "modified": "20261127T071909Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Inspecteur Croquettes",
@@ -8790,7 +8793,7 @@
      "Animation",
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h30min",
     "directors": [
      "Benoît Delépine",
      "Antoine Robert (II)"
@@ -8842,7 +8845,7 @@
   },
   "1000056604": {
    "created": "20261208T072352Z",
-   "modified": "20261209T071657Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "Les Fourmis",
@@ -8850,7 +8853,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h30min",
     "directors": [
      "Yassine Fennane"
     ],
@@ -8964,7 +8967,7 @@
   },
   "112405": {
    "created": "20261124T155356Z",
-   "modified": "20261124T155356Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Linda Linda Linda",
@@ -8974,7 +8977,7 @@
      "Drame",
      "Musical"
     ],
-    "duration": null,
+    "duration": "1h54min",
     "directors": [
      "Nobuhiro Yamashita"
     ],
@@ -9114,7 +9117,7 @@
   },
   "183189": {
    "created": "20261204T055802Z",
-   "modified": "20261216T011309Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "The Catch",
@@ -9122,7 +9125,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "2h21min",
     "directors": [
      "Shinji Sōmai"
     ],
@@ -9134,7 +9137,7 @@
   },
   "194030": {
    "created": "20261204T055802Z",
-   "modified": "20261216T011309Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Jaguar",
@@ -9142,7 +9145,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h40min",
     "directors": [
      "Lino Brocka"
     ],
@@ -9281,7 +9284,7 @@
   },
   "216899": {
    "created": "20261204T055802Z",
-   "modified": "20261217T072328Z",
+   "modified": "20261222T072338Z",
    "sequence": 3,
    "fields": {
     "title": "Wait and see",
@@ -9289,7 +9292,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h40min",
     "directors": [
      "Shinji Sōmai"
     ],
@@ -9301,7 +9304,7 @@
   },
   "223110": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "The Legend Of Zelda",
@@ -9309,7 +9312,8 @@
     "genres": [
      "Action",
      "Aventure",
-     "Comédie"
+     "Comédie",
+     "Fantastique"
     ],
     "duration": null,
     "directors": [
@@ -9323,7 +9327,7 @@
   },
   "227363": {
    "created": "20261123T161812Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261222T072338Z",
    "sequence": 3,
    "fields": {
     "title": "Shrek 5",
@@ -9331,7 +9335,9 @@
     "genres": [
      "Animation",
      "Aventure",
-     "Comédie"
+     "Comédie",
+     "Famille",
+     "Fantastique"
     ],
     "duration": null,
     "directors": [
@@ -9565,7 +9571,7 @@
   },
   "258399": {
    "created": "20261218T071914Z",
-   "modified": "20261218T071914Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Prêtes à tout",
@@ -9573,7 +9579,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h30min",
     "directors": [
      "Thierry Petit"
     ],
@@ -9756,7 +9762,7 @@
   },
   "2767": {
    "created": "20261204T055802Z",
-   "modified": "20261204T055802Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Désir Meurtrier",
@@ -9764,7 +9770,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "2h30min",
     "directors": [
      "Shôhei Imamura"
     ],
@@ -9925,7 +9931,7 @@
   },
   "289083": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Titanic Ocean",
@@ -9934,7 +9940,7 @@
      "Drame",
      "Fantastique"
     ],
-    "duration": null,
+    "duration": "2h11min",
     "directors": [
      "Konstantina Kotzamani"
     ],
@@ -10463,7 +10469,7 @@
   },
   "308363": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Un rayon de lumière",
@@ -10471,7 +10477,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h38min",
     "directors": [
      "Stephen Moyer"
     ],
@@ -10741,7 +10747,7 @@
   },
   "313042": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Art College 1994",
@@ -10750,7 +10756,7 @@
      "Animation",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h58min",
     "directors": [
      "Liu Jian"
     ],
@@ -10787,7 +10793,7 @@
   },
   "313309": {
    "created": "20261211T215851Z",
-   "modified": "20261211T215851Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Un talent pour le crime",
@@ -10796,7 +10802,7 @@
      "Drame",
      "Policier"
     ],
-    "duration": null,
+    "duration": "1h46min",
     "directors": [
      "Anton Corbijn"
     ],
@@ -10955,7 +10961,7 @@
   },
   "315382": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Pas si seuls",
@@ -10963,7 +10969,8 @@
     "genres": [
      "Animation",
      "Aventure",
-     "Comédie"
+     "Comédie",
+     "Science Fiction"
     ],
     "duration": null,
     "directors": [
@@ -11045,7 +11052,7 @@
   },
   "316140": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Cliffhanger",
@@ -11054,7 +11061,7 @@
      "Action",
      "Thriller"
     ],
-    "duration": null,
+    "duration": "1h52min",
     "directors": [
      "Jaume Collet-Serra"
     ],
@@ -11215,7 +11222,7 @@
   },
   "318243": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Têtes brûlées",
@@ -11223,7 +11230,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h24min",
     "directors": [
      "Maja Ajmia Zellama"
     ],
@@ -11359,7 +11366,7 @@
   },
   "32243": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Horus, prince du soleil",
@@ -11367,7 +11374,7 @@
     "genres": [
      "Animation"
     ],
-    "duration": null,
+    "duration": "1h22min",
     "directors": [
      "Isao Takahata",
      "Hayao Miyazaki"
@@ -11576,7 +11583,7 @@
   },
   "325263": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "La Détention",
@@ -11584,7 +11591,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "2h12min",
     "directors": [
      "Guillaume Massart"
     ],
@@ -11913,7 +11920,7 @@
   },
   "327936": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261222T072338Z",
    "sequence": 0,
    "fields": {
     "title": "Quelques jours à Nagi",
@@ -11921,7 +11928,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h50min",
     "directors": [
      "Kôji Fukada"
     ],
@@ -12100,7 +12107,7 @@
   },
   "44130": {
    "created": "20261204T055802Z",
-   "modified": "20261210T072137Z",
+   "modified": "20261222T072338Z",
    "sequence": 1,
    "fields": {
     "title": "Lunettes rouges",
@@ -12108,7 +12115,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": null,
+    "duration": "1h56min",
     "directors": [
      "Mamoru Oshii"
     ],

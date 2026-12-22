@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000024299-2027-03-31@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:🎬 The Surgeon — sortie ciné
-DESCRIPTION:Action\, Thriller\n\nUne chirurgienne à la retraite est enlev
- ée et forcée d'opérer un patient mystérieux. Bien qu'en infériorité
-  numérique\, ses ravisseurs ont négligé sa plus grande arme : 35 ans d
- 'expérience chirurgicale.\n\nhttps://www.allocine.fr/film/fichefilm_gen_
- cfilm=1000024299.html
+DESCRIPTION:Action\, Thriller · 1h32min\n\nUne chirurgienne à la retraite
+  est enlevée et forcée d'opérer un patient mystérieux. Bien qu'en inf
+ ériorité numérique\, ses ravisseurs ont négligé sa plus grande arme 
+ : 35 ans d'expérience chirurgicale.\n\nhttps://www.allocine.fr/film/fich
+ efilm_gen_cfilm=1000024299.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024299.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

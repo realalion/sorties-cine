@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000052461-2027-03-17@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Bakri 48 (Je suis plus fort qu'Israël) — sortie ciné
-DESCRIPTION:Documentaire\n\nFilm-hommage à Mohammad Bakri. Acteur-réalisa
- teur palestinien d'Israél. Portrait en 3 chapitres d'un homme marqué à
-  jamais par la tragédie de son peuple.\n\nhttps://www.allocine.fr/film/f
- ichefilm_gen_cfilm=1000052461.html
+DESCRIPTION:Documentaire · 1h30min\n\nFilm-hommage à Mohammad Bakri. Acte
+ ur-réalisateur palestinien d'Israél. Portrait en 3 chapitres d'un homme
+  marqué à jamais par la tragédie de son peuple.\n\nhttps://www.allocin
+ e.fr/film/fichefilm_gen_cfilm=1000052461.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052461.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

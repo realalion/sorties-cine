@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000031289-2027-04-07@realalion.github.io
-DTSTAMP:20261221T125952Z
+DTSTAMP:20261222T072338Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:🎬 Les disparus de Tuam — sortie ciné
-DESCRIPTION:Drame\n\nCatherine Corless mène des recherches sur le foyer po
- ur mères et enfants Bon Secours à Tuam\, dans le comté de Galway. Elle
-  met au jour que jusqu’à 796 enfants auraient été enterrés dans des
-  tombes anonymes sur le site.\n\nhttps://www.allocine.fr/film/fichefilm_g
- en_cfilm=1000031289.html
+DESCRIPTION:Drame · 1h24min\n\nCatherine Corless mène des recherches sur 
+ le foyer pour mères et enfants Bon Secours à Tuam\, dans le comté de G
+ alway. Elle met au jour que jusqu’à 796 enfants auraient été enterr
+ és dans des tombes anonymes sur le site.\n\nhttps://www.allocine.fr/film
+ /fichefilm_gen_cfilm=1000031289.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031289.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
