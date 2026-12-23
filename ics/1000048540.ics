@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000048540-2027-12-01@realalion.github.io
+DTSTAMP:20261223T072308Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:🎬 Les Trois filles d'Eleonore Wagner — sortie ciné
+DESCRIPTION:Comédie dramatique\n\nC’est Noël. Stéphanie\, Caroline et 
+ Maxime ont hâte de retrouver le cocon familial. Chez Paul et Eléonore\,
+  leurs parents\, l’ambiance est tout autre. Paul sent que son épouse e
+ st contrariée. Son intuition se confirme lorsqu’Eléonore lui annonce
+ … qu’elle veut divorcer.\n\nhttps://www.allocine.fr/film/fichefilm_ge
+ n_cfilm=1000048540.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048540.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

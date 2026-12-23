@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000049007-2027-02-17@realalion.github.io
+DTSTAMP:20261223T072308Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🎬 Ivry Who ? — sortie ciné
+DESCRIPTION:Documentaire · 1h53min\n\nParis\, 2016. 2 heures du matin. Un 
+ jeune réalisateur rencontre son voisin de palier de 93 ans qui se révè
+ le être un des plus grands violonistes du monde. Leur lien lance le coup
+  d’envoi d’une odyssée de dix ans au coeur de l’âme d’un génie
+  oublié.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000049007.
+ html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049007.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

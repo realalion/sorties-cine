@@ -1756,20 +1756,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000031060@realalion.github.io
-DTSTAMP:20261119T071407Z
+DTSTAMP:20261223T072308Z
 CREATED:20261119T071407Z
-LAST-MODIFIED:20261119T071407Z
+LAST-MODIFIED:20261223T072308Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎬 La Troisième nuit
 DESCRIPTION:Drame\, Historique · 1h40min\n\nDe Daniel Auteuil\n\nAoût 194
  2. En pleine occupation\, le gouvernement de Vichy organise une rafle mas
- sive de Juifs étrangers. Gilbert Lesage\, jeune fonctionnaire au Service
-  Social des Étrangers\, est chargé d’organiser une commission de crib
- lage pour statuer sur le sort des Juifs arrêtés\, tandis…\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031060.html\n\n
- Sortie officielle au cinéma en France.
+ sive\, durant laquelle des centaines de familles juives sont arrêtées. 
+ Un jeune fonctionnaire et un abbé vont devoir unir leurs forces dans l
+ ’espoir de sauver la vie de centaines d’innocents.\n\nAlloCiné : htt
+ ps://www.allocine.fr/film/fichefilm_gen_cfilm=1000031060.html\n\nSortie o
+ fficielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031060.h
  tml
 CATEGORIES:Drame,Historique
@@ -2432,20 +2432,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000043425@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261223T072308Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261223T072308Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:🎬 La Leçon de violon
-DESCRIPTION:Documentaire · 1h25min\n\nDe Julie Bertuccelli\n\nApprendre le
-  violon pour apprendre la vie. C’est la philosophie lumineuse de Rachel
-  Routier\, pour qui la musique est un langage qui nous lie et nous fait g
- randir. Durant une année\, nous suivons cette professeure passionnée et
-  ses jeunes élèves\, dans une aventure pédagogique…\n\nAlloCiné : h
- ttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000043425.html\n\nSortie
-  officielle au cinéma en France.
+DESCRIPTION:Documentaire · 1h25min\n\nDe Julie Bertuccelli\n\nDurant une a
+ nnée\, nous suivons une professeure de violon passionnée et ses jeunes 
+ élèves\, dans une aventure pédagogique iconoclaste\, inspirante et joy
+ euse.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100
+ 0043425.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043425.h
  tml
 CATEGORIES:Documentaire
@@ -3283,6 +3281,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000049007@realalion.github.io
+DTSTAMP:20261223T072308Z
+CREATED:20261223T072308Z
+LAST-MODIFIED:20261223T072308Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🎬 Ivry Who ?
+DESCRIPTION:Documentaire · 1h53min\n\nDe Gaï Tordjman\n\nParis\, 2016. 2 
+ heures du matin. Un jeune réalisateur rencontre son voisin de palier de 
+ 93 ans qui se révèle être un des plus grands violonistes du monde. Leu
+ r lien lance le coup d’envoi d’une odyssée de dix ans au coeur de l
+ ’âme d’un génie oublié.\n\nAlloCiné : https://www.allocine.fr/fil
+ m/fichefilm_gen_cfilm=1000049007.html\n\nSortie officielle au cinéma en 
+ France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049007.h
+ tml
+CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000056736@realalion.github.io
 DTSTAMP:20261212T071744Z
 CREATED:20261210T205420Z
@@ -3301,6 +3321,27 @@ DESCRIPTION:Divers · 1h18min\n\nDe Loup Bureau\n\nDans les montagnes recul
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056736.h
  tml
 CATEGORIES:Divers
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000038832@realalion.github.io
+DTSTAMP:20261223T072308Z
+CREATED:20261223T072308Z
+LAST-MODIFIED:20261223T072308Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:🎬 La Face cachée de la Terre
+DESCRIPTION:Documentaire · 1h08min\n\nDe Arnaud Alain\n\nDimitri\, un phot
+ ographe passionné capture les moments intimes des personnes qui l’ento
+ urent\, tout en perdant progressivement la vue. À travers son objectif\,
+  il révèle une beauté invisible et des liens insoupçonnés dans le mo
+ nde.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000
+ 038832.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038832.h
+ tml
+CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4024,28 +4065,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000022994@realalion.github.io
-DTSTAMP:20261203T050255Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261203T050255Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
-SUMMARY:🎬 Les Princes
-DESCRIPTION:Comédie · 1h27min\n\nDe Antoine Giorgini\n\nLors d’un chant
- ier\, trois jeunes maçons\, Enzo\, Pierrot et Sully\, découvrent un cof
- fre rempli de Louis d’or. Ils savent qu’ils doivent le partager avec 
- le propriétaire des lieux\, mais décident de garder le silence pour emp
- ocher le plus d’argent possible. Ils s’imaginent déjà…\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.html\n\n
- Sortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.h
- tml
-CATEGORIES:Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000026045@realalion.github.io
 DTSTAMP:20261203T050255Z
 CREATED:20261123T161812Z
@@ -4340,20 +4359,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-313959@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261223T072308Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261223T072308Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Le Bonheur est dans la lutte
-DESCRIPTION:Documentaire\n\nDe Olivier Besancenot\n\nEt si la montée de l'
- extrême droite n'était pas une fatalité ?Olivier Besancenot décide de
-  partir sur les pas de Miguel Enríquez\, l’une des figures de la gauch
- e révolutionnaire latino-américaine\, mort à trente ans en combattant 
- la dictature de Pinochet. À la recherche de ses…\n\nAlloCiné : https:
- //www.allocine.fr/film/fichefilm_gen_cfilm=313959.html\n\nSortie officiel
- le au cinéma en France.
+DESCRIPTION:Documentaire · 1h36min\n\nDe Olivier Besancenot\n\nEt si la mo
+ ntée de l'extrême droite n'était pas une fatalité ?Olivier Besancenot
+  décide de partir sur les pas de Miguel Enríquez\, l’une des figures 
+ de la gauche révolutionnaire latino-américaine\, mort à trente ans en 
+ combattant la dictature de Pinochet. À la recherche de ses…\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=313959.html\n\nSort
+ ie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=313959.html
 CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
@@ -4448,19 +4467,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037172@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261223T072308Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T072338Z
+LAST-MODIFIED:20261223T072308Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Tout sur mon père
-DESCRIPTION:Drame\n\nDe Moshe Rosenthal\n\nAu milieu de la folie de la fin 
- des années 1980 et de la montée de l’épidémie de sida\, Boaz\, 12 a
- ns\, découvre un secret dévastateur concernant le père qu’il idolât
- re\, un secret qui menace de déchirer sa famille.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame · 1h49min\n\nDe Moshe Rosenthal\n\nAu milieu de la folie
+  de la fin des années 1980 et de la montée de l’épidémie de sida\, 
+ Boaz\, 12 ans\, découvre un secret dévastateur concernant le père qu
+ ’il idolâtre\, un secret qui menace de déchirer sa famille.\n\nAlloCi
+ né : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.html\n\
+ nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037172.h
  tml
 CATEGORIES:Drame
@@ -4509,20 +4528,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000044054@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261223T072308Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261223T072308Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Virages
-DESCRIPTION:Comédie\n\nDe Céline Carridroit\, Aline Suter\n\nCet été\, 
- Johanna reste à Genève. Elle partage son temps entre l’usine où elle
-  assemble des montres de luxe\, ses amis et la vieille Coccinelle qu’el
- le retape avec une idée en tête : participer à une course en Belgique.
-  L’occasion de prendre sa revanche sur les machos de la…\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.html\n\nSo
- rtie officielle au cinéma en France.
+DESCRIPTION:Comédie · 1h29min\n\nDe Céline Carridroit\, Aline Suter\n\nC
+ et été\, Johanna reste à Genève. Elle partage son temps entre l’usi
+ ne où elle assemble des montres de luxe\, ses amis et la vieille Coccine
+ lle qu’elle retape avec une idée en tête : participer à une course e
+ n Belgique. L’occasion de prendre sa revanche sur les machos de la…\n
+ \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054
+ .html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044054.h
  tml
 CATEGORIES:Comédie
@@ -6180,6 +6199,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000022994@realalion.github.io
+DTSTAMP:20261223T072308Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261223T072308Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:🎬 Les Princes
+DESCRIPTION:Comédie · 1h27min\n\nDe Antoine Giorgini\n\nLors d’un chant
+ ier\, trois jeunes maçons\, Enzo\, Pierrot et Sully\, découvrent un cof
+ fre rempli de Louis d’or. Ils savent qu’ils doivent le partager avec 
+ le propriétaire des lieux\, mais décident de garder le silence pour emp
+ ocher le plus d’argent possible. Ils s’imaginent déjà…\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.html\n\n
+ Sortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.h
+ tml
+CATEGORIES:Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-327936@realalion.github.io
 DTSTAMP:20261222T124244Z
 CREATED:20261123T161812Z
@@ -7780,6 +7821,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000031887@realalion.github.io
+DTSTAMP:20261223T072308Z
+CREATED:20261223T072308Z
+LAST-MODIFIED:20261223T072308Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:🎬 La Troisième main
+DESCRIPTION:Drame\, Historique\n\nDe Michel Hazanavicius\n\nPendant la Prem
+ ière Guerre mondiale\, un garçon de 14 ans est sous le feu des bombes d
+ ans la région de Besançon. Grièvement blessé\, il se retrouve dans la
+  cave d’un savant fou qui pratique des greffes abominables\, et découv
+ re bientôt une troisième main qui pousse de son nombril.\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031887.html\n\nSort
+ ie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031887.h
+ tml
+CATEGORIES:Drame,Historique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000003283@realalion.github.io
 DTSTAMP:20261203T050255Z
 CREATED:20261123T161812Z
@@ -8197,6 +8260,28 @@ DESCRIPTION:Animation\, Famille\, Fantastique\n\nDe Mette Tange\, Rasmus A.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041050.h
  tml
 CATEGORIES:Animation,Famille,Fantastique
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000048540@realalion.github.io
+DTSTAMP:20261223T072308Z
+CREATED:20261223T072308Z
+LAST-MODIFIED:20261223T072308Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:🎬 Les Trois filles d'Eleonore Wagner
+DESCRIPTION:Comédie dramatique\n\nDe Nathan Ambrosioni\n\nC’est Noël. S
+ téphanie\, Caroline et Maxime ont hâte de retrouver le cocon familial. 
+ Chez Paul et Eléonore\, leurs parents\, l’ambiance est tout autre. Pau
+ l sent que son épouse est contrariée. Son intuition se confirme lorsqu
+ ’Eléonore lui annonce… qu’elle veut divorcer.\n\nAlloCiné : https
+ ://www.allocine.fr/film/fichefilm_gen_cfilm=1000048540.html\n\nSortie off
+ icielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048540.h
+ tml
+CATEGORIES:Comédie dramatique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

@@ -2349,11 +2349,11 @@
   },
   "1000022994": {
    "created": "20261123T161812Z",
-   "modified": "20261203T050255Z",
-   "sequence": 0,
+   "modified": "20261223T072308Z",
+   "sequence": 1,
    "fields": {
     "title": "Les Princes",
-    "releaseDate": "2027-03-03",
+    "releaseDate": "2027-04-21",
     "genres": [
      "Comédie"
     ],
@@ -4056,7 +4056,7 @@
   },
   "1000031060": {
    "created": "20261119T071407Z",
-   "modified": "20261119T071407Z",
+   "modified": "20261223T072308Z",
    "sequence": 0,
    "fields": {
     "title": "La Troisième nuit",
@@ -4070,7 +4070,7 @@
      "Daniel Auteuil"
     ],
     "cast": [],
-    "synopsis": "Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive de Juifs étrangers. Gilbert Lesage, jeune fonctionnaire au Service Social des Étrangers, est chargé d’organiser une commission de criblage pour statuer sur le sort des Juifs arrêtés, tandis…",
+    "synopsis": "Août 1942. En pleine occupation, le gouvernement de Vichy organise une rafle massive, durant laquelle des centaines de familles juives sont arrêtées. Un jeune fonctionnaire et un abbé vont devoir unir leurs forces dans l’espoir de sauver la vie de centaines d’innocents.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031060.html"
    },
    "inFeed": true
@@ -4234,6 +4234,27 @@
     "cast": [],
     "synopsis": "Karl et Emilie réunissent leurs proches dans un hôtel de luxe sur la côte pour le baptême de leur nouveau-né. La veille de la célébration, Karl voit soudain débarquer Vibeke, sa mère, qui n’est pas invitée et avec qui il a rompu tout contact depuis plusieurs années. Au fil du…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031768.html"
+   },
+   "inFeed": true
+  },
+  "1000031887": {
+   "created": "20261223T072308Z",
+   "modified": "20261223T072308Z",
+   "sequence": 0,
+   "fields": {
+    "title": "La Troisième main",
+    "releaseDate": "2027-09-29",
+    "genres": [
+     "Drame",
+     "Historique"
+    ],
+    "duration": null,
+    "directors": [
+     "Michel Hazanavicius"
+    ],
+    "cast": [],
+    "synopsis": "Pendant la Première Guerre mondiale, un garçon de 14 ans est sous le feu des bombes dans la région de Besançon. Grièvement blessé, il se retrouve dans la cave d’un savant fou qui pratique des greffes abominables, et découvre bientôt une troisième main qui pousse de son nombril.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031887.html"
    },
    "inFeed": true
   },
@@ -5295,7 +5316,7 @@
   },
   "1000037172": {
    "created": "20261123T161812Z",
-   "modified": "20261222T072338Z",
+   "modified": "20261223T072308Z",
    "sequence": 0,
    "fields": {
     "title": "Tout sur mon père",
@@ -5303,7 +5324,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h49min",
     "directors": [
      "Moshe Rosenthal"
     ],
@@ -5622,6 +5643,26 @@
    },
    "inFeed": false,
    "removedOn": "2026-11-02"
+  },
+  "1000038832": {
+   "created": "20261223T072308Z",
+   "modified": "20261223T072308Z",
+   "sequence": 0,
+   "fields": {
+    "title": "La Face cachée de la Terre",
+    "releaseDate": "2027-02-17",
+    "genres": [
+     "Documentaire"
+    ],
+    "duration": "1h08min",
+    "directors": [
+     "Arnaud Alain"
+    ],
+    "cast": [],
+    "synopsis": "Dimitri, un photographe passionné capture les moments intimes des personnes qui l’entourent, tout en perdant progressivement la vue. À travers son objectif, il révèle une beauté invisible et des liens insoupçonnés dans le monde.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000038832.html"
+   },
+   "inFeed": true
   },
   "1000038833": {
    "created": "20261210T072137Z",
@@ -6399,7 +6440,7 @@
   },
   "1000043425": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261223T072308Z",
    "sequence": 0,
    "fields": {
     "title": "La Leçon de violon",
@@ -6412,7 +6453,7 @@
      "Julie Bertuccelli"
     ],
     "cast": [],
-    "synopsis": "Apprendre le violon pour apprendre la vie. C’est la philosophie lumineuse de Rachel Routier, pour qui la musique est un langage qui nous lie et nous fait grandir. Durant une année, nous suivons cette professeure passionnée et ses jeunes élèves, dans une aventure pédagogique…",
+    "synopsis": "Durant une année, nous suivons une professeure de violon passionnée et ses jeunes élèves, dans une aventure pédagogique iconoclaste, inspirante et joyeuse.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043425.html"
    },
    "inFeed": true
@@ -6541,7 +6582,7 @@
   },
   "1000044054": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261223T072308Z",
    "sequence": 0,
    "fields": {
     "title": "Virages",
@@ -6549,7 +6590,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h29min",
     "directors": [
      "Céline Carridroit",
      "Aline Suter"
@@ -7422,6 +7463,26 @@
    },
    "inFeed": true
   },
+  "1000048540": {
+   "created": "20261223T072308Z",
+   "modified": "20261223T072308Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Les Trois filles d'Eleonore Wagner",
+    "releaseDate": "2027-12-01",
+    "genres": [
+     "Comédie dramatique"
+    ],
+    "duration": null,
+    "directors": [
+     "Nathan Ambrosioni"
+    ],
+    "cast": [],
+    "synopsis": "C’est Noël. Stéphanie, Caroline et Maxime ont hâte de retrouver le cocon familial. Chez Paul et Eléonore, leurs parents, l’ambiance est tout autre. Paul sent que son épouse est contrariée. Son intuition se confirme lorsqu’Eléonore lui annonce… qu’elle veut divorcer.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048540.html"
+   },
+   "inFeed": true
+  },
   "1000048613": {
    "created": "20261123T161812Z",
    "modified": "20261123T161812Z",
@@ -7585,6 +7646,26 @@
     "cast": [],
     "synopsis": "Sang-hee rend visite à sa mère avec son jeune frère, installé sur l'île de Jeju avec son beau-père.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048981.html"
+   },
+   "inFeed": true
+  },
+  "1000049007": {
+   "created": "20261223T072308Z",
+   "modified": "20261223T072308Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Ivry Who ?",
+    "releaseDate": "2027-02-17",
+    "genres": [
+     "Documentaire"
+    ],
+    "duration": "1h53min",
+    "directors": [
+     "Gaï Tordjman"
+    ],
+    "cast": [],
+    "synopsis": "Paris, 2016. 2 heures du matin. Un jeune réalisateur rencontre son voisin de palier de 93 ans qui se révèle être un des plus grands violonistes du monde. Leur lien lance le coup d’envoi d’une odyssée de dix ans au coeur de l’âme d’un génie oublié.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049007.html"
    },
    "inFeed": true
   },
@@ -10852,7 +10933,7 @@
   },
   "313959": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261223T072308Z",
    "sequence": 0,
    "fields": {
     "title": "Le Bonheur est dans la lutte",
@@ -10860,7 +10941,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h36min",
     "directors": [
      "Olivier Besancenot"
     ],

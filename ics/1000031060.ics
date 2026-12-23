@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000031060-2027-01-20@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261223T072308Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🎬 La Troisième nuit — sortie ciné
 DESCRIPTION:Drame\, Historique · 1h40min\n\nAoût 1942. En pleine occupati
- on\, le gouvernement de Vichy organise une rafle massive de Juifs étrang
- ers. Gilbert Lesage\, jeune fonctionnaire au Service Social des Étranger
- s\, est chargé d’organiser une commission de criblage pour statuer sur
-  le sort des Juifs arrêtés\, tandis…\n\nhttps://www.allocine.fr/film/
- fichefilm_gen_cfilm=1000031060.html
+ on\, le gouvernement de Vichy organise une rafle massive\, durant laquell
+ e des centaines de familles juives sont arrêtées. Un jeune fonctionnair
+ e et un abbé vont devoir unir leurs forces dans l’espoir de sauver la 
+ vie de centaines d’innocents.\n\nhttps://www.allocine.fr/film/fichefilm
+ _gen_cfilm=1000031060.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031060.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
