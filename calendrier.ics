@@ -6200,20 +6200,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000022994@realalion.github.io
-DTSTAMP:20261223T072308Z
+DTSTAMP:20261223T121951Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261223T072308Z
+LAST-MODIFIED:20261223T121951Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:🎬 Les Princes
-DESCRIPTION:Comédie · 1h27min\n\nDe Antoine Giorgini\n\nLors d’un chant
- ier\, trois jeunes maçons\, Enzo\, Pierrot et Sully\, découvrent un cof
- fre rempli de Louis d’or. Ils savent qu’ils doivent le partager avec 
- le propriétaire des lieux\, mais décident de garder le silence pour emp
- ocher le plus d’argent possible. Ils s’imaginent déjà…\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.html\n\n
- Sortie officielle au cinéma en France.
+DESCRIPTION:Comédie\n\nDe Antoine Giorgini\n\nLors d’un chantier\, trois
+  jeunes maçons\, Enzo\, Pierrot et Sully\, découvrent un coffre rempli 
+ de Louis d’or. Ils savent qu’ils doivent le partager avec le proprié
+ taire des lieux\, mais décident de garder le silence pour empocher le pl
+ us d’argent possible. Ils s’imaginent déjà…\n\nAlloCiné : https:
+ //www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.html\n\nSortie offi
+ cielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022994.h
  tml
 CATEGORIES:Comédie

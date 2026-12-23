@@ -2349,7 +2349,7 @@
   },
   "1000022994": {
    "created": "20261123T161812Z",
-   "modified": "20261223T072308Z",
+   "modified": "20261223T121951Z",
    "sequence": 1,
    "fields": {
     "title": "Les Princes",
@@ -2357,7 +2357,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": "1h27min",
+    "duration": null,
     "directors": [
      "Antoine Giorgini"
     ],
