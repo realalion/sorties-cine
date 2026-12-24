@@ -4165,7 +4165,7 @@
   },
   "1000031546": {
    "created": "20261123T161812Z",
-   "modified": "20261203T050255Z",
+   "modified": "20261224T122837Z",
    "sequence": 0,
    "fields": {
     "title": "Hidden Hills",
@@ -4178,7 +4178,7 @@
      "Virgil Vernier"
     ],
     "cast": [],
-    "synopsis": "Trois histoires s’entrecroisent à Los Angeles : Jason et son entreprise de traitement de nuisibles, Mira venue fêter son enterrement de vie de jeune fille et Alex qui travaille comme employé dans un funérarium.",
+    "synopsis": "À Los Angeles, aux portes du quartier privé de Hidden Hills, Laura extermine des rats pour payer son école de maquilleuse, Mira fête son enterrement de vie de jeune fille et Alex, employé dans un funérarium, propose des stages d'entraînement à la mort.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031546.html"
    },
    "inFeed": true
@@ -4454,11 +4454,11 @@
   },
   "1000033019": {
    "created": "20261012T073847Z",
-   "modified": "20261224T072005Z",
-   "sequence": 0,
+   "modified": "20261224T122837Z",
+   "sequence": 1,
    "fields": {
     "title": "La Vengeance de la Dame Blanche",
-    "releaseDate": "2027-02-24",
+    "releaseDate": "2027-05-19",
     "genres": [
      "Epouvante-horreur",
      "Thriller"
@@ -9070,6 +9070,26 @@
     "cast": [],
     "synopsis": "Deux frères construisent une maison dans une nouvelle banlieue islandaise. Lorsque le frère aîné demande une faveur, leur vie prend un tournant inattendu.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057187.html"
+   },
+   "inFeed": true
+  },
+  "1000057437": {
+   "created": "20261224T122837Z",
+   "modified": "20261224T122837Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Untitled M. Night Shyamalan Event Film 2028",
+    "releaseDate": "2028-09-20",
+    "genres": [
+     "Divers"
+    ],
+    "duration": null,
+    "directors": [
+     "M. Night Shyamalan"
+    ],
+    "cast": [],
+    "synopsis": "",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057437.html"
    },
    "inFeed": true
   },

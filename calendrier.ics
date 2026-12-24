@@ -3456,25 +3456,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000033019@realalion.github.io
-DTSTAMP:20261224T072005Z
-CREATED:20261012T073847Z
-LAST-MODIFIED:20261224T072005Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:🎬 La Vengeance de la Dame Blanche
-DESCRIPTION:Epouvante-horreur\, Thriller\n\nDe Santiago Menghini\n\nLe reto
- ur de l’esprit vengeur de La Llorona...\n\nAlloCiné : https://www.allo
- cine.fr/film/fichefilm_gen_cfilm=1000033019.html\n\nSortie officielle au 
- cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033019.h
- tml
-CATEGORIES:Epouvante-horreur,Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000009119@realalion.github.io
 DTSTAMP:20261203T050255Z
 CREATED:20261123T161812Z
@@ -3724,19 +3705,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000031546@realalion.github.io
-DTSTAMP:20261203T050255Z
+DTSTAMP:20261224T122837Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261203T050255Z
+LAST-MODIFIED:20261224T122837Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Hidden Hills
-DESCRIPTION:Drame · 1h18min\n\nDe Virgil Vernier\n\nTrois histoires s’en
- trecroisent à Los Angeles : Jason et son entreprise de traitement de nui
- sibles\, Mira venue fêter son enterrement de vie de jeune fille et Alex 
- qui travaille comme employé dans un funérarium.\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000031546.html\n\nSortie offici
- elle au cinéma en France.
+DESCRIPTION:Drame · 1h18min\n\nDe Virgil Vernier\n\nÀ Los Angeles\, aux p
+ ortes du quartier privé de Hidden Hills\, Laura extermine des rats pour 
+ payer son école de maquilleuse\, Mira fête son enterrement de vie de je
+ une fille et Alex\, employé dans un funérarium\, propose des stages d'e
+ ntraînement à la mort.\n\nAlloCiné : https://www.allocine.fr/film/fich
+ efilm_gen_cfilm=1000031546.html\n\nSortie officielle au cinéma en France
+ .
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031546.h
  tml
 CATEGORIES:Drame
@@ -6458,6 +6440,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000033019@realalion.github.io
+DTSTAMP:20261224T122837Z
+CREATED:20261012T073847Z
+LAST-MODIFIED:20261224T122837Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:🎬 La Vengeance de la Dame Blanche
+DESCRIPTION:Epouvante-horreur\, Thriller\n\nDe Santiago Menghini\n\nLe reto
+ ur de l’esprit vengeur de La Llorona...\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000033019.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033019.h
+ tml
+CATEGORIES:Epouvante-horreur,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-317063@realalion.github.io
 DTSTAMP:20261201T235345Z
 CREATED:20261123T161812Z
@@ -8797,6 +8798,24 @@ DESCRIPTION:Action\, Animation\, Aventure\n\nDe Arthur Mintz\n\nLes débuts
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012644.h
  tml
 CATEGORIES:Action,Animation,Aventure
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000057437@realalion.github.io
+DTSTAMP:20261224T122837Z
+CREATED:20261224T122837Z
+LAST-MODIFIED:20261224T122837Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280920
+DTEND;VALUE=DATE:20280921
+SUMMARY:🎬 Untitled M. Night Shyamalan Event Film 2028
+DESCRIPTION:Divers\n\nDe M. Night Shyamalan\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000057437.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000057437.h
+ tml
+CATEGORIES:Divers
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
