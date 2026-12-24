@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000033019-2027-02-24@realalion.github.io
-DTSTAMP:20261223T121951Z
+DTSTAMP:20261224T072005Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:🎬 The Revenge Of La Llorona — sortie ciné
+SUMMARY:🎬 La Vengeance de la Dame Blanche — sortie ciné
 DESCRIPTION:Epouvante-horreur\, Thriller\n\nLe retour de l’esprit vengeur
   de La Llorona...\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=100
  0033019.html

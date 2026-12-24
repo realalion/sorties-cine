@@ -142,7 +142,8 @@
     "synopsis": "Nagez avec les phoques, survolez les colonies de manchots, croisez les géants des mers. Une aventure en immersion totale au cœur de la banquise.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000003266.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000003283": {
    "created": "20261123T161812Z",
@@ -570,7 +571,7 @@
   },
   "1000010067": {
    "created": "20261209T185830Z",
-   "modified": "20261222T072338Z",
+   "modified": "20261224T072005Z",
    "sequence": 0,
    "fields": {
     "title": "MA - Une histoire Birmane",
@@ -578,7 +579,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h14min",
     "directors": [
      "The Maw Naing"
     ],
@@ -775,7 +776,8 @@
     "synopsis": "La vidéo virale d’une artiste bulgare de 8 ans, prodige de la peinture, circule sur Internet. Ce phénomène attire l’attention d’un collectionneur. Mihail sera dépêché sur place pour évaluer la valeur de la production de la jeune fille. Il devra retourner pour la première fois…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000012542": {
    "created": "20261008T064216Z",
@@ -1027,7 +1029,8 @@
     "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014226.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000014492": {
    "created": "20261008T064216Z",
@@ -1279,7 +1282,8 @@
     "synopsis": "Dans une société gouvernée par une IA sensible, un détective privé enquêtant sur un meurtre tombe sur un groupe rebelle capable d'ébranler le chef numérique.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016226.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000016291": {
    "created": "20261123T161812Z",
@@ -1592,7 +1596,8 @@
     "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier,…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000018384": {
    "created": "20261008T064216Z",
@@ -1745,7 +1750,7 @@
   },
   "1000019336": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261224T072005Z",
    "sequence": 0,
    "fields": {
     "title": "Tender Loving Care",
@@ -1753,7 +1758,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h47min",
     "directors": [
      "Mike Leigh"
     ],
@@ -1936,11 +1941,11 @@
   },
   "1000020312": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
-   "sequence": 0,
+   "modified": "20261224T072005Z",
+   "sequence": 1,
    "fields": {
     "title": "Moscas",
-    "releaseDate": "2027-05-19",
+    "releaseDate": "2027-05-05",
     "genres": [
      "Drame"
     ],
@@ -2997,7 +3002,8 @@
     "synopsis": "Lily, jeune romancière en devenir, procrastine à l'approche de l'obtention de son diplôme. À mesure que les frontières entre les rêves de Lily, sa réalité et le roman qu'elle écrit commencent à se brouiller, elle devra affronter ses peurs les plus profondes — et décider si…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025551.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000025577": {
    "created": "20261123T161812Z",
@@ -4448,10 +4454,10 @@
   },
   "1000033019": {
    "created": "20261012T073847Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261224T072005Z",
    "sequence": 0,
    "fields": {
-    "title": "The Revenge Of La Llorona",
+    "title": "La Vengeance de la Dame Blanche",
     "releaseDate": "2027-02-24",
     "genres": [
      "Epouvante-horreur",
@@ -4629,7 +4635,8 @@
     "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033622.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000033759": {
    "created": "20261123T161812Z",
@@ -6518,7 +6525,8 @@
     "synopsis": "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrements sonores, elle traverse plus…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043825.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000044048": {
    "created": "20261008T064216Z",
@@ -6538,7 +6546,8 @@
     "synopsis": "L’été de leurs dix-huit ans, Emile, Paul, Hascoët et Léo partent à Barcelone, la Mecque du skateboard, pour leurs premières vacances entre potes. Dix ans plus tard, ils s’appellent et se refont le film.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044048.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000044050": {
    "created": "20261105T061113Z",
@@ -7113,7 +7122,8 @@
     "synopsis": "Elsa Delcourt, une avocate en pleine crise, voit son monde s'effondrer. Après une confrontation violente avec son compagnon, elle décide de partir seule à Tanger. Déterminée à échapper aux attentes qui l'étouffent, son voyage devient plus qu'une simple fuite : c'est une quête…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046828.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000046989": {
    "created": "20261218T071914Z",
@@ -7218,7 +7228,7 @@
   },
   "1000047506": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261224T072005Z",
    "sequence": 0,
    "fields": {
     "title": "Josèphe",
@@ -7226,7 +7236,7 @@
     "genres": [
      "Comédie"
     ],
-    "duration": null,
+    "duration": "1h28min",
     "directors": [
      "Anaïs Aidoud"
     ],
@@ -8127,7 +8137,8 @@
     "synopsis": "Des Aînées suisses attaquent leur pays pour son inaction climatique et gagnent devant la justice européenne.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051781.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "1000051801": {
    "created": "20261112T072128Z",
@@ -8673,7 +8684,7 @@
   },
   "1000055151": {
    "created": "20261123T161812Z",
-   "modified": "20261222T072338Z",
+   "modified": "20261224T072005Z",
    "sequence": 0,
    "fields": {
     "title": "Soleil Noir",
@@ -8681,7 +8692,7 @@
     "genres": [
      "Divers"
     ],
-    "duration": null,
+    "duration": "1h15min",
     "directors": [
      "Ana Dumitrescu"
     ],
@@ -9316,7 +9327,8 @@
     "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "208528": {
    "created": "20261123T161812Z",
@@ -10149,7 +10161,8 @@
     "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=296439.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-24"
   },
   "296642": {
    "created": "20261008T064216Z",
@@ -11531,6 +11544,27 @@
    "inFeed": false,
    "removedOn": "2026-11-19"
   },
+  "323636": {
+   "created": "20261224T072005Z",
+   "modified": "20261224T072005Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Le Syndrome de l’été sans fin",
+    "releaseDate": "2027-02-24",
+    "genres": [
+     "Drame",
+     "Thriller"
+    ],
+    "duration": "1h38min",
+    "directors": [
+     "Kaveh Daneshmand"
+    ],
+    "cast": [],
+    "synopsis": "C'est la fin de l'été, des vacances en famille, des rires. Et soudain un coup de fil anonyme : Delphine apprend que son mari Antoine, sous l'emprise de l'alcool, aurait avoué avoir une liaison avec un de leurs enfants adoptifs.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=323636.html"
+   },
+   "inFeed": true
+  },
   "323956": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",
@@ -11715,6 +11749,27 @@
     "cast": [],
     "synopsis": "Slovénie. Mihrije, Sina et Jasna sont trois amies inséparables d’une vingtaine d'années. Chacune à leur façon, elles refusent de se conformer au système patriarcal dans lequel elles ont grandi. Lorsqu'elles rencontrent Fantasy, une femme libre et transgenre, leur monde…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=325279.html"
+   },
+   "inFeed": true
+  },
+  "325351": {
+   "created": "20261224T072005Z",
+   "modified": "20261224T072005Z",
+   "sequence": 0,
+   "fields": {
+    "title": "OBEX",
+    "releaseDate": "2027-02-24",
+    "genres": [
+     "Aventure",
+     "Fantastique"
+    ],
+    "duration": "1h30min",
+    "directors": [
+     "Albert Birney"
+    ],
+    "cast": [],
+    "synopsis": "Connor Marsh vit reclus avec son chien Sandy. Un jour, il commence à jouer à l'Obex, un jeu informatique. Lorsque Sandy disparaît, la frontière entre la réalité et le jeu s'estompe et Connor doit s'aventurer dans le monde étrange de l'Obex pour retrouver son chien.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=325351.html"
    },
    "inFeed": true
   },

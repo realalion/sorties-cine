@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-323636-2027-02-24@realalion.github.io
+DTSTAMP:20261224T072005Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Le Syndrome de l’été sans fin — sortie ciné
+DESCRIPTION:Drame\, Thriller · 1h38min\n\nC'est la fin de l'été\, des va
+ cances en famille\, des rires. Et soudain un coup de fil anonyme : Delphi
+ ne apprend que son mari Antoine\, sous l'emprise de l'alcool\, aurait avo
+ ué avoir une liaison avec un de leurs enfants adoptifs.\n\nhttps://www.a
+ llocine.fr/film/fichefilm_gen_cfilm=323636.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=323636.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

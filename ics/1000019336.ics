@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000019336-2027-03-17@realalion.github.io
-DTSTAMP:20261223T121951Z
+DTSTAMP:20261224T072005Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Tender Loving Care — sortie ciné
-DESCRIPTION:Comédie dramatique\n\nhttps://www.allocine.fr/film/fichefilm_g
- en_cfilm=1000019336.html
+DESCRIPTION:Comédie dramatique · 1h47min\n\nhttps://www.allocine.fr/film/
+ fichefilm_gen_cfilm=1000019336.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

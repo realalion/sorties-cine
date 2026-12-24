@@ -33,283 +33,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000003266@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Antarctique : Une aventure au cœur de la banquise
-DESCRIPTION:Documentaire · 45min\n\nDe Fredi Devas\n\nNagez avec les phoqu
- es\, survolez les colonies de manchots\, croisez les géants des mers. Un
- e aventure en immersion totale au cœur de la banquise.\n\nAlloCiné : ht
- tps://www.allocine.fr/film/fichefilm_gen_cfilm=1000003266.html\n\nSortie 
- officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000003266.h
- tml
-CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000044048@realalion.github.io
-DTSTAMP:20261118T072419Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261118T072419Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Barça Zou
-DESCRIPTION:Comédie · 1h26min\n\nDe Paul Nouhet\n\nL’été de leurs dix
- -huit ans\, Emile\, Paul\, Hascoët et Léo partent à Barcelone\, la Mec
- que du skateboard\, pour leurs premières vacances entre potes. Dix ans p
- lus tard\, ils s’appellent et se refont le film.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000044048.html\n\nSortie offic
- ielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000044048.h
- tml
-CATEGORIES:Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000018371@realalion.github.io
-DTSTAMP:20261204T055802Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261204T055802Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Changer l'eau des fleurs
-DESCRIPTION:Drame · 2h18min\n\nDe Jean-Pierre Jeunet\n\nViolette\, la quar
- antaine\, est garde-cimetière dans une petite ville de Bourgogne. Son qu
- otidien est rythmé par les confidences des personnes de passage ou habit
- ués du lieu\, qui viennent trouver un peu de réconfort dans sa loge. Un
-  jour\, elle reçoit la visite d'un policier\,…\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.html\n\nSortie offici
- elle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000018371.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000014226@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Everybody Digs Bill Evans
-DESCRIPTION:Biopic\, Musical · 1h42min\n\nDe Grant Gee\n\nJuin 1961\, New 
- York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix music
- ale et a créé le trio parfait\, comprenant le bassiste Scott LaFaro. Un
- e résidence au Village Vanguard de New York culmine avec l'enregistremen
- t en direct de deux des plus grands disques de…\n\nAlloCiné : https://
- www.allocine.fr/film/fichefilm_gen_cfilm=1000014226.html\n\nSortie offici
- elle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000014226.h
- tml
-CATEGORIES:Biopic,Musical
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000016226@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Hot Spot
-DESCRIPTION:Action\, Science Fiction\, Thriller · 1h41min\n\nDe Agnieszka 
- Smoczyńska\n\nDans une société gouvernée par une IA sensible\, un dé
- tective privé enquêtant sur un meurtre tombe sur un groupe rebelle capa
- ble d'ébranler le chef numérique.\n\nAlloCiné : https://www.allocine.f
- r/film/fichefilm_gen_cfilm=1000016226.html\n\nSortie officielle au ciném
- a en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000016226.h
- tml
-CATEGORIES:Action,Science Fiction,Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000025551@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 I'm Still Kind of a Daydreamer
-DESCRIPTION:Drame · 1h30min\n\nDe Eva Chen\n\nLily\, jeune romancière en 
- devenir\, procrastine à l'approche de l'obtention de son diplôme. À me
- sure que les frontières entre les rêves de Lily\, sa réalité et le ro
- man qu'elle écrit commencent à se brouiller\, elle devra affronter ses 
- peurs les plus profondes — et décider si…\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000025551.html\n\nSortie officiell
- e au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000025551.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-204864@realalion.github.io
-DTSTAMP:20261205T071635Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261205T071635Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Le Chat chapeauté
-DESCRIPTION:Animation\, Aventure\, Comédie · 1h47min\n\nDe Alessandro Car
- loni\, Erica Rivinoja\n\nLe Chat Chapeauté s’embarque pour sa mission 
- la plus délicate de sa carrière : redonner le sourire à Gabby et Sebas
- tian\, tous deux frère et sœur\, qui ont beaucoup de mal à s’adapter
-  à leur nouvelle vie depuis qu’ils ont déménagé.\n\nAlloCiné : htt
- ps://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html\n\nSortie offic
- ielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=204864.html
-CATEGORIES:Animation,Aventure,Comédie
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000033622@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Mariage au goût d'orange
-DESCRIPTION:Comédie dramatique · 1h55min\n\nDe Christophe Honoré\n\nLa f
- ratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie
-  le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs 
- de Nantes. Le père n’assiste pas aux noces\, il a été banni de la fa
- mille. Les frères et les sœurs eux sont tous là\, heureux de se…\n\n
- AlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033622.h
- tml\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033622.h
- tml
-CATEGORIES:Comédie dramatique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000012486@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Nina Roza
-DESCRIPTION:Drame · 1h43min\n\nDe Geneviève Dulude-De Celles\n\nLa vidéo
-  virale d’une artiste bulgare de 8 ans\, prodige de la peinture\, circu
- le sur Internet. Ce phénomène attire l’attention d’un collectionneu
- r. Mihail sera dépêché sur place pour évaluer la valeur de la product
- ion de la jeune fille. Il devra retourner pour la première fois…\n\nAl
- loCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.htm
- l\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012486.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000046828@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Tanger blues
-DESCRIPTION:Comédie dramatique\, Thriller · 1h42min\n\nDe Ali Mesbahi\n\n
- Elsa Delcourt\, une avocate en pleine crise\, voit son monde s'effondrer.
-  Après une confrontation violente avec son compagnon\, elle décide de p
- artir seule à Tanger. Déterminée à échapper aux attentes qui l'étou
- ffent\, son voyage devient plus qu'une simple fuite : c'est une quête…
- \n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10000468
- 28.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000046828.h
- tml
-CATEGORIES:Comédie dramatique,Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000051781@realalion.github.io
-DTSTAMP:20261008T064216Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261008T064216Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Trop chaud ! Le combat des Aînées pour le climat
-DESCRIPTION:Documentaire · 1h19min\n\nDe Benjamin Weiss\n\nDes Aînées su
- isses attaquent leur pays pour son inaction climatique et gagnent devant 
- la justice européenne.\n\nAlloCiné : https://www.allocine.fr/film/fiche
- film_gen_cfilm=1000051781.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051781.h
- tml
-CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000043825@realalion.github.io
-DTSTAMP:20261122T071419Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261122T071419Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Viendra la révolution
-DESCRIPTION:Documentaire · 1h42min\n\nDe Pegah Ahangarani\n\nÀ travers ci
- nq portraits de ses proches\, autant de figures de résistance\, Pegah Ah
- angarani trace le récit intime de sa vie. Puisant dans ses archives pers
- onnelles\, vidéos familiales\, images de manifestations\, articles de pr
- esse et enregistrements sonores\, elle traverse plus…\n\nAlloCiné : ht
- tps://www.allocine.fr/film/fichefilm_gen_cfilm=1000043825.html\n\nSortie 
- officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000043825.h
- tml
-CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-296439@realalion.github.io
-DTSTAMP:20261029T055410Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261029T055410Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:🎬 Wildwood la prophétie de la forêt
-DESCRIPTION:Animation\, Aventure\, Famille\, Fantastique · 2h11min\n\nDe T
- ravis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche 
- de son petit frère\, enlevé et retenu dans la forêt interdite peuplée
-  de créatures enchantées\, d’alliés inattendus et d’adversaires re
- doutables. Ce qui débute comme une quête intime se transforme rapidemen
- t en une aventure…\n\nAlloCiné : https://www.allocine.fr/film/fichefil
- m_gen_cfilm=296439.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=296439.html
-CATEGORIES:Animation,Aventure,Famille,Fantastique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-269068@realalion.github.io
 DTSTAMP:20261216T011309Z
 CREATED:20261015T054330Z
@@ -3733,6 +3456,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000033019@realalion.github.io
+DTSTAMP:20261224T072005Z
+CREATED:20261012T073847Z
+LAST-MODIFIED:20261224T072005Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 La Vengeance de la Dame Blanche
+DESCRIPTION:Epouvante-horreur\, Thriller\n\nDe Santiago Menghini\n\nLe reto
+ ur de l’esprit vengeur de La Llorona...\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000033019.html\n\nSortie officielle au 
+ cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033019.h
+ tml
+CATEGORIES:Epouvante-horreur,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000009119@realalion.github.io
 DTSTAMP:20261203T050255Z
 CREATED:20261123T161812Z
@@ -3755,6 +3497,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-323636@realalion.github.io
+DTSTAMP:20261224T072005Z
+CREATED:20261224T072005Z
+LAST-MODIFIED:20261224T072005Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 Le Syndrome de l’été sans fin
+DESCRIPTION:Drame\, Thriller · 1h38min\n\nDe Kaveh Daneshmand\n\nC'est la 
+ fin de l'été\, des vacances en famille\, des rires. Et soudain un coup 
+ de fil anonyme : Delphine apprend que son mari Antoine\, sous l'emprise d
+ e l'alcool\, aurait avoué avoir une liaison avec un de leurs enfants ado
+ ptifs.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=32
+ 3636.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=323636.html
+CATEGORIES:Drame,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000031017@realalion.github.io
 DTSTAMP:20261204T055802Z
 CREATED:20261123T161812Z
@@ -3773,6 +3535,27 @@ DESCRIPTION:Comédie · 1h45min\n\nDe Emile Gaudreault\n\nQuand deux famill
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031017.h
  tml
 CATEGORIES:Comédie
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-325351@realalion.github.io
+DTSTAMP:20261224T072005Z
+CREATED:20261224T072005Z
+LAST-MODIFIED:20261224T072005Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 OBEX
+DESCRIPTION:Aventure\, Fantastique · 1h30min\n\nDe Albert Birney\n\nConnor
+  Marsh vit reclus avec son chien Sandy. Un jour\, il commence à jouer à
+  l'Obex\, un jeu informatique. Lorsque Sandy disparaît\, la frontière e
+ ntre la réalité et le jeu s'estompe et Connor doit s'aventurer dans le 
+ monde étrange de l'Obex pour retrouver son chien.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=325351.html\n\nSortie officiell
+ e au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=325351.html
+CATEGORIES:Aventure,Fantastique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3859,25 +3642,6 @@ DESCRIPTION:Divers\n\nDe Rachel Graton\, Louis Morissette\n\nAmélie Corbei
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000056929.h
  tml
 CATEGORIES:Divers
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000033019@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261012T073847Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:🎬 The Revenge Of La Llorona
-DESCRIPTION:Epouvante-horreur\, Thriller\n\nDe Santiago Menghini\n\nLe reto
- ur de l’esprit vengeur de La Llorona...\n\nAlloCiné : https://www.allo
- cine.fr/film/fichefilm_gen_cfilm=1000033019.html\n\nSortie officielle au 
- cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033019.h
- tml
-CATEGORIES:Epouvante-horreur,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4401,20 +4165,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000010067@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261224T072005Z
 CREATED:20261209T185830Z
-LAST-MODIFIED:20261222T072338Z
+LAST-MODIFIED:20261224T072005Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 MA - Une histoire Birmane
-DESCRIPTION:Drame\n\nDe The Maw Naing\n\nDurant la guerre civile au Myanmar
- \, Mi-Thet\, une jeune femme birmane est employée dans une usine de vêt
- ements à Yangon. Depuis deux mois\, les salaires n'ont pas été payés 
- et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\, s'organise
-  pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https://www.alloci
- ne.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie officielle au ci
- néma en France.
+DESCRIPTION:Drame · 1h14min\n\nDe The Maw Naing\n\nDurant la guerre civile
+  au Myanmar\, Mi-Thet\, une jeune femme birmane est employée dans une us
+ ine de vêtements à Yangon. Depuis deux mois\, les salaires n'ont pas é
+ té payés et un groupe d'ouvrières\, dirigé par la jeune Nyein-Nyein\,
+  s'organise pour revendiquer. Mi-Thet\, dont la…\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000010067.h
  tml
 CATEGORIES:Drame
@@ -4445,20 +4209,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000055151@realalion.github.io
-DTSTAMP:20261222T072338Z
+DTSTAMP:20261224T072005Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T072338Z
+LAST-MODIFIED:20261224T072005Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:🎬 Soleil Noir
-DESCRIPTION:Divers\n\nDe Ana Dumitrescu\n\nSoleil Noir est un photographe s
- tar des réseaux sociaux. Lors du tournage d’un documentaire sur lui\, 
- Soleil Noir se dévoile petit à petit à la caméra\, laissant transpara
- ître un personnage avec des zones d’ombres et de noirceur. Qui est vra
- iment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https://www.alloc
- ine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie officielle au c
- inéma en France.
+DESCRIPTION:Divers · 1h15min\n\nDe Ana Dumitrescu\n\nSoleil Noir est un ph
+ otographe star des réseaux sociaux. Lors du tournage d’un documentaire
+  sur lui\, Soleil Noir se dévoile petit à petit à la caméra\, laissan
+ t transparaître un personnage avec des zones d’ombres et de noirceur. 
+ Qui est vraiment Soleil Noir ? Que se cache-t-il…\n\nAlloCiné : https:
+ //www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.html\n\nSortie offi
+ cielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000055151.h
  tml
 CATEGORIES:Divers
@@ -4653,20 +4417,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000047506@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261224T072005Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261224T072005Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Josèphe
-DESCRIPTION:Comédie\n\nDe Anaïs Aidoud\n\nJosèphe\, 35 ans\, célibatair
- e\, gagne un voyage au Japon et décide de tout plaquer pour s’installe
- r là-bas. En attendant son départ\, elle est hébergée à Paris par Je
- annette\, tenancière d’un club libertin. Elle s’inscrit à des cours
-  de Japonais où elle fait la rencontre de…\n\nAlloCiné : https://www.
- allocine.fr/film/fichefilm_gen_cfilm=1000047506.html\n\nSortie officielle
-  au cinéma en France.
+DESCRIPTION:Comédie · 1h28min\n\nDe Anaïs Aidoud\n\nJosèphe\, 35 ans\, 
+ célibataire\, gagne un voyage au Japon et décide de tout plaquer pour s
+ ’installer là-bas. En attendant son départ\, elle est hébergée à P
+ aris par Jeannette\, tenancière d’un club libertin. Elle s’inscrit 
+ à des cours de Japonais où elle fait la rencontre de…\n\nAlloCiné : 
+ https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047506.html\n\nSorti
+ e officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047506.h
  tml
 CATEGORIES:Comédie
@@ -4905,16 +4669,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000019336@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261224T072005Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261224T072005Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Tender Loving Care
-DESCRIPTION:Comédie dramatique\n\nDe Mike Leigh\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSortie officiell
- e au cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h47min\n\nDe Mike Leigh\n\nAlloCiné : 
+ https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSorti
+ e officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.h
  tml
 CATEGORIES:Comédie dramatique
@@ -6569,6 +6333,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000020312@realalion.github.io
+DTSTAMP:20261224T072005Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261224T072005Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🎬 Moscas
+DESCRIPTION:Drame\n\nDe Fernando Eimbcke\n\nOlga loue une chambre dans son 
+ appartement à un père\, accompagné de son fils. Elle noue alors un lie
+ n improbable avec ce dernier\, âgé de neuf ans. De façon inattendue\, 
+ leurs vies vont s'entremêler.\n\nAlloCiné : https://www.allocine.fr/fil
+ m/fichefilm_gen_cfilm=1000020312.html\n\nSortie officielle au cinéma en 
+ France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020312.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-183189@realalion.github.io
 DTSTAMP:20261222T124244Z
 CREATED:20261204T055802Z
@@ -6707,27 +6492,6 @@ DESCRIPTION:Drame\n\nDe Phuttiphong Aroonpheng\n\nUne fumée mystérieuse e
  /www.allocine.fr/film/fichefilm_gen_cfilm=1000049634.html\n\nSortie offic
  ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049634.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000020312@realalion.github.io
-DTSTAMP:20261123T161812Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-SUMMARY:🎬 Moscas
-DESCRIPTION:Drame\n\nDe Fernando Eimbcke\n\nOlga loue une chambre dans son 
- appartement à un père\, accompagné de son fils. Elle noue alors un lie
- n improbable avec ce dernier\, âgé de neuf ans. De façon inattendue\, 
- leurs vies vont s'entremêler.\n\nAlloCiné : https://www.allocine.fr/fil
- m/fichefilm_gen_cfilm=1000020312.html\n\nSortie officielle au cinéma en 
- France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000020312.h
  tml
 CATEGORIES:Drame
 TRANSP:TRANSPARENT

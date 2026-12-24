@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-325351-2027-02-24@realalion.github.io
+DTSTAMP:20261224T072005Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎬 OBEX — sortie ciné
+DESCRIPTION:Aventure\, Fantastique · 1h30min\n\nConnor Marsh vit reclus av
+ ec son chien Sandy. Un jour\, il commence à jouer à l'Obex\, un jeu inf
+ ormatique. Lorsque Sandy disparaît\, la frontière entre la réalité et
+  le jeu s'estompe et Connor doit s'aventurer dans le monde étrange de l'
+ Obex pour retrouver son chien.\n\nhttps://www.allocine.fr/film/fichefilm_
+ gen_cfilm=325351.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=325351.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
