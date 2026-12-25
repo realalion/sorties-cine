@@ -4528,20 +4528,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000006479@realalion.github.io
-DTSTAMP:20261225T071502Z
+DTSTAMP:20261225T121430Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261225T071502Z
+LAST-MODIFIED:20261225T121430Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Les femmes de la station
-DESCRIPTION:Drame · 1h52min\n\nDe Sara Ishaq\n\nAu Yémen\, Layal gère un
- e station-service exclusivement réservée aux femmes\, un havre de paix 
- dans un pays déchiré par la guerre. Les règles y sont simples : pas d
- ’hommes\, pas d’armes\, pas de politique. Quand son tout jeune frère
-  est mobilisé\, Layal doit renouer avec sa sœur.…\n\nAlloCiné : http
- s://www.allocine.fr/film/fichefilm_gen_cfilm=1000006479.html\n\nSortie of
- ficielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Sara Ishaq\n\nAu Yémen\, Layal gère une station-s
+ ervice exclusivement réservée aux femmes\, un havre de paix dans un pay
+ s déchiré par la guerre. Les règles y sont simples : pas d’hommes\, 
+ pas d’armes\, pas de politique. Quand son tout jeune frère est mobilis
+ é\, Layal doit renouer avec sa sœur.…\n\nAlloCiné : https://www.allo
+ cine.fr/film/fichefilm_gen_cfilm=1000006479.html\n\nSortie officielle au 
+ cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000006479.h
  tml
 CATEGORIES:Drame

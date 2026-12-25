@@ -364,7 +364,7 @@
   },
   "1000006479": {
    "created": "20261123T161812Z",
-   "modified": "20261225T071502Z",
+   "modified": "20261225T121430Z",
    "sequence": 0,
    "fields": {
     "title": "Les femmes de la station",
@@ -372,7 +372,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h52min",
+    "duration": null,
     "directors": [
      "Sara Ishaq"
     ],
