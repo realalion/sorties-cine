@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000036227-2026-12-30@realalion.github.io
-DTSTAMP:20261224T122837Z
+DTSTAMP:20261225T071502Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 L’Homme qui s’envola — sortie ciné
-DESCRIPTION:Thriller · 1h37min\n\nQuand Paul Chardonnet\, riche et charism
- atique entrepreneur\, meurt dans le crash de son jet privé\, sa veuve Sa
- rah se retrouve brutalement seule à la tête de l’empire familial. Mai
- s pour cette mère de trois enfants\, la situation s'aggrave encore avec 
- l'arrivée de François…\n\nhttps://www.allocine.fr/film/fichefilm_gen_
- cfilm=1000036227.html
+DESCRIPTION:Thriller · 1h37min\n\nQuand son mari\, un riche et charismatiq
+ ue entrepreneur\, meurt dans le crash de son jet privé\, sa veuve Sarah 
+ se retrouve brutalement seule à la tête de l’empire familial. La situ
+ ation s'aggrave avec l'arrivée d'un détective mandaté par une compagni
+ e d’assurance.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000
+ 036227.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036227.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

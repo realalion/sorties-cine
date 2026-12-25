@@ -364,7 +364,7 @@
   },
   "1000006479": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261225T071502Z",
    "sequence": 0,
    "fields": {
     "title": "Les femmes de la station",
@@ -372,7 +372,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h52min",
     "directors": [
      "Sara Ishaq"
     ],
@@ -3113,7 +3113,7 @@
   },
   "1000026193": {
    "created": "20261029T055410Z",
-   "modified": "20261117T072306Z",
+   "modified": "20261225T071502Z",
    "sequence": 0,
    "fields": {
     "title": "Les Cœurs affamés",
@@ -3127,7 +3127,7 @@
      "Nanni Moretti"
     ],
     "cast": [],
-    "synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue.Matteo n’arrive pas à oublier cette brève et improbable rencontre.Pendant sept ans, leurs vies suivent des…",
+    "synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue. Matteo n’arrive pas à oublier cette brève et improbable rencontre.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000026193.html"
    },
    "inFeed": true
@@ -5078,7 +5078,7 @@
   },
   "1000036227": {
    "created": "20261029T055410Z",
-   "modified": "20261111T124414Z",
+   "modified": "20261225T071502Z",
    "sequence": 0,
    "fields": {
     "title": "L’Homme qui s’envola",
@@ -5091,7 +5091,7 @@
      "Olivier Ducray"
     ],
     "cast": [],
-    "synopsis": "Quand Paul Chardonnet, riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François…",
+    "synopsis": "Quand son mari, un riche et charismatique entrepreneur, meurt dans le crash de son jet privé, sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. La situation s'aggrave avec l'arrivée d'un détective mandaté par une compagnie d’assurance.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000036227.html"
    },
    "inFeed": true
