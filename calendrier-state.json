@@ -364,7 +364,7 @@
   },
   "1000006479": {
    "created": "20261123T161812Z",
-   "modified": "20261226T072101Z",
+   "modified": "20261226T114159Z",
    "sequence": 0,
    "fields": {
     "title": "Les femmes de la station",
@@ -372,7 +372,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h52min",
+    "duration": null,
     "directors": [
      "Sara Ishaq"
     ],
@@ -1750,7 +1750,7 @@
   },
   "1000019336": {
    "created": "20261123T161812Z",
-   "modified": "20261224T072005Z",
+   "modified": "20261226T114159Z",
    "sequence": 0,
    "fields": {
     "title": "Tender Loving Care",
@@ -1758,7 +1758,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": "1h47min",
+    "duration": null,
     "directors": [
      "Mike Leigh"
     ],
