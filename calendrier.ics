@@ -4650,16 +4650,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000019336@realalion.github.io
-DTSTAMP:20261226T114159Z
+DTSTAMP:20261227T114905Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261226T114159Z
+LAST-MODIFIED:20261227T114905Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Tender Loving Care
-DESCRIPTION:Comédie dramatique\n\nDe Mike Leigh\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSortie officiell
- e au cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h47min\n\nDe Mike Leigh\n\nAlloCiné : 
+ https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSorti
+ e officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.h
  tml
 CATEGORIES:Comédie dramatique
