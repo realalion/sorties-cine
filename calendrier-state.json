@@ -7641,7 +7641,7 @@
   },
   "1000048981": {
    "created": "20261204T055802Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261228T071917Z",
    "sequence": 0,
    "fields": {
     "title": "Nulle part où poser mes yeux",
@@ -7649,7 +7649,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h12min",
     "directors": [
      "Hong Sang-soo"
     ],
