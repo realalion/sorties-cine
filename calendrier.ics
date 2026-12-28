@@ -3347,28 +3347,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000034898@realalion.github.io
-DTSTAMP:20261203T050255Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261203T050255Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:🎬 Feels Like Home
-DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
-  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
- trainte d’accepter ce rôle\, tout en cherchant désespérément à s
- ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
- t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
- fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
- ma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
- tml
-CATEGORIES:Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000010349@realalion.github.io
 DTSTAMP:20261126T072129Z
 CREATED:20261123T161812Z
@@ -4591,17 +4569,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000048981@realalion.github.io
-DTSTAMP:20261228T071917Z
+DTSTAMP:20261228T141901Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261228T071917Z
+LAST-MODIFIED:20261228T141901Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Nulle part où poser mes yeux
-DESCRIPTION:Drame · 1h12min\n\nDe Hong Sang-soo\n\nSang-hee rend visite à
-  sa mère avec son jeune frère\, installé sur l'île de Jeju avec son b
- eau-père.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfil
- m=1000048981.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Hong Sang-soo\n\nSang-hee rend visite à sa mère a
+ vec son jeune frère\, installé sur l'île de Jeju avec son beau-père.\
+ n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100004898
+ 1.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048981.h
  tml
 CATEGORIES:Drame
@@ -4650,16 +4628,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000019336@realalion.github.io
-DTSTAMP:20261227T114905Z
+DTSTAMP:20261228T141901Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261227T114905Z
+LAST-MODIFIED:20261228T141901Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Tender Loving Care
-DESCRIPTION:Comédie dramatique · 1h47min\n\nDe Mike Leigh\n\nAlloCiné : 
- https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSorti
- e officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\n\nDe Mike Leigh\n\nAlloCiné : https://www
+ .allocine.fr/film/fichefilm_gen_cfilm=1000019336.html\n\nSortie officiell
+ e au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000019336.h
  tml
 CATEGORIES:Comédie dramatique
@@ -5669,6 +5647,28 @@ DESCRIPTION:Policier\, Thriller\n\nDe Andy Garcia\n\nJoe Diamond est un hom
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033263.h
  tml
 CATEGORIES:Policier,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000034898@realalion.github.io
+DTSTAMP:20261228T141901Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261228T141901Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🎬 Feels Like Home
+DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
+  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
+ trainte d’accepter ce rôle\, tout en cherchant désespérément à s
+ ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
+ t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
+ fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
+ ma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
+ tml
+CATEGORIES:Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

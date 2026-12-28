@@ -1750,7 +1750,7 @@
   },
   "1000019336": {
    "created": "20261123T161812Z",
-   "modified": "20261227T114905Z",
+   "modified": "20261228T141901Z",
    "sequence": 0,
    "fields": {
     "title": "Tender Loving Care",
@@ -1758,7 +1758,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": "1h47min",
+    "duration": null,
     "directors": [
      "Mike Leigh"
     ],
@@ -4871,11 +4871,11 @@
   },
   "1000034898": {
    "created": "20261123T161812Z",
-   "modified": "20261203T050255Z",
-   "sequence": 0,
+   "modified": "20261228T141901Z",
+   "sequence": 1,
    "fields": {
     "title": "Feels Like Home",
-    "releaseDate": "2027-02-24",
+    "releaseDate": "2027-04-14",
     "genres": [
      "Thriller"
     ],
@@ -7641,7 +7641,7 @@
   },
   "1000048981": {
    "created": "20261204T055802Z",
-   "modified": "20261228T071917Z",
+   "modified": "20261228T141901Z",
    "sequence": 0,
    "fields": {
     "title": "Nulle part où poser mes yeux",
@@ -7649,7 +7649,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h12min",
+    "duration": null,
     "directors": [
      "Hong Sang-soo"
     ],
