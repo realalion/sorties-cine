@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000051707-2026-12-30@realalion.github.io
-DTSTAMP:20261229T072025Z
+DTSTAMP:20261229T133243Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 You Can See Everything — sortie ciné
-DESCRIPTION:Documentaire · 2h54min\n\nTrente-quatre jours avant son incarc
- ération\, la célèbre fondatrice de Theranos\, Elizabeth Holmes\, invit
- e une équipe de tournage sceptique à documenter ses moindres faits et g
- estes. Ce qui commence comme un portrait intime devient un voyage époust
- ouflant de trois ans.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm
- =1000051707.html
+DESCRIPTION:Documentaire · 2h54min\n\n34 jours avant son incarcération\, 
+ la célèbre fondatrice de Theranos\, Elizabeth Holmes\, invite une équi
+ pe de tournage sceptique à documenter ses moindres faits et gestes. Ce q
+ ui commence comme un portrait intime devient un voyage époustouflant de 
+ 3 ans.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.htm
+ l
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

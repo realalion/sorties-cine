@@ -4871,11 +4871,11 @@
   },
   "1000034898": {
    "created": "20261123T161812Z",
-   "modified": "20261229T072025Z",
-   "sequence": 2,
+   "modified": "20261229T133243Z",
+   "sequence": 3,
    "fields": {
     "title": "Feels Like Home",
-    "releaseDate": "2027-02-24",
+    "releaseDate": "2027-04-14",
     "genres": [
      "Thriller"
     ],
@@ -8057,7 +8057,7 @@
   },
   "1000051707": {
    "created": "20261029T055410Z",
-   "modified": "20261029T055410Z",
+   "modified": "20261229T133243Z",
    "sequence": 0,
    "fields": {
     "title": "You Can See Everything",
@@ -8071,7 +8071,7 @@
      "Lance Oppenheim"
     ],
     "cast": [],
-    "synopsis": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans.",
+    "synopsis": "34 jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de 3 ans.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html"
    },
    "inFeed": true

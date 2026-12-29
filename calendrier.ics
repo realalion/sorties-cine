@@ -668,20 +668,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000051707@realalion.github.io
-DTSTAMP:20261029T055410Z
+DTSTAMP:20261229T133243Z
 CREATED:20261029T055410Z
-LAST-MODIFIED:20261029T055410Z
+LAST-MODIFIED:20261229T133243Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 You Can See Everything
 DESCRIPTION:Documentaire · 2h54min\n\nDe Nathan Fielder\, Lance Oppenheim\
- n\nTrente-quatre jours avant son incarcération\, la célèbre fondatrice
-  de Theranos\, Elizabeth Holmes\, invite une équipe de tournage sceptiqu
- e à documenter ses moindres faits et gestes. Ce qui commence comme un po
- rtrait intime devient un voyage époustouflant de trois ans.\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.html\n\nSo
- rtie officielle au cinéma en France.
+ n\n34 jours avant son incarcération\, la célèbre fondatrice de Therano
+ s\, Elizabeth Holmes\, invite une équipe de tournage sceptique à docume
+ nter ses moindres faits et gestes. Ce qui commence comme un portrait inti
+ me devient un voyage époustouflant de 3 ans.\n\nAlloCiné : https://www.
+ allocine.fr/film/fichefilm_gen_cfilm=1000051707.html\n\nSortie officielle
+  au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000051707.h
  tml
 CATEGORIES:Documentaire
@@ -3347,28 +3347,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-1000034898@realalion.github.io
-DTSTAMP:20261229T072025Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261229T072025Z
-SEQUENCE:2
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:🎬 Feels Like Home
-DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
-  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
- trainte d’accepter ce rôle\, tout en cherchant désespérément à s
- ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
- t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
- fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
- ma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
- tml
-CATEGORIES:Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000010349@realalion.github.io
 DTSTAMP:20261126T072129Z
 CREATED:20261123T161812Z
@@ -5669,6 +5647,28 @@ DESCRIPTION:Policier\, Thriller\n\nDe Andy Garcia\n\nJoe Diamond est un hom
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000033263.h
  tml
 CATEGORIES:Policier,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000034898@realalion.github.io
+DTSTAMP:20261229T133243Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261229T133243Z
+SEQUENCE:3
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:🎬 Feels Like Home
+DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
+  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
+ trainte d’accepter ce rôle\, tout en cherchant désespérément à s
+ ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
+ t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
+ fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
+ ma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
+ tml
+CATEGORIES:Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
