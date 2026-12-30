@@ -426,7 +426,7 @@
   },
   "1000007344": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261230T071543Z",
    "sequence": 0,
    "fields": {
     "title": "Nos Réparations",
@@ -434,7 +434,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h59min",
     "directors": [
      "Jacques Maillot"
     ],
@@ -5363,7 +5363,7 @@
   },
   "1000037196": {
    "created": "20261105T061113Z",
-   "modified": "20261106T071827Z",
+   "modified": "20261230T071543Z",
    "sequence": 0,
    "fields": {
     "title": "If I Go",
@@ -5371,7 +5371,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h35min",
+    "duration": "1h31min",
     "directors": [
      "Walter Thompson-Hernández"
     ],
@@ -8291,13 +8291,13 @@
   },
   "1000052470": {
    "created": "20261119T071407Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261230T071543Z",
    "sequence": 2,
    "fields": {
     "title": "La Lutte armée n'est pas un jeu d'enfant",
     "releaseDate": "2027-01-27",
     "genres": [
-     "Divers"
+     "Documentaire"
     ],
     "duration": "1h05min",
     "directors": [

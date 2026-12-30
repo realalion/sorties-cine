@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000007344-2027-01-27@realalion.github.io
-DTSTAMP:20261229T133243Z
+DTSTAMP:20261230T071543Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 Nos Réparations — sortie ciné
-DESCRIPTION:Documentaire\n\nNos Réparations est une plongée au cœur d’
- une démarche unique au monde\, celle de la Commission Reconnaissance et 
- Réparation (CRR)\, créée en 2021 pour accompagner les victimes d’agr
- essions sexuelles commises au sein de l’Église de France.\n\nhttps://w
- ww.allocine.fr/film/fichefilm_gen_cfilm=1000007344.html
+DESCRIPTION:Documentaire · 1h59min\n\nNos Réparations est une plongée au
+  cœur d’une démarche unique au monde\, celle de la Commission Reconna
+ issance et Réparation (CRR)\, créée en 2021 pour accompagner les victi
+ mes d’agressions sexuelles commises au sein de l’Église de France.\n
+ \nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=1000007344.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000007344.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

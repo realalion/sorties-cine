@@ -777,14 +777,14 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037196@realalion.github.io
-DTSTAMP:20261106T071827Z
+DTSTAMP:20261230T071543Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261106T071827Z
+LAST-MODIFIED:20261230T071543Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 If I Go
-DESCRIPTION:Drame · 1h35min\n\nDe Walter Thompson-Hernández\n\nDu haut de
+DESCRIPTION:Drame · 1h31min\n\nDe Walter Thompson-Hernández\n\nDu haut de
   ses douze ans\, Lil Ant trans­forme son quar­tier popu­laire\, situé
   sous un cou­loir aérien de l’aéroport de Los Angeles\, en une mytho
  ­lo­gie vivante où les siens deviennent des dieux et le ciel un bal­l
@@ -1792,23 +1792,23 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000052470@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261230T071543Z
 CREATED:20261119T071407Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261230T071543Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 La Lutte armée n'est pas un jeu d'enfant
-DESCRIPTION:Divers · 1h05min\n\nDe Nicolas Réglat\n\nC’est l’histoire
-  d’un gamin qui grandit à la fin du XXème siècle avec la certitude q
- u’un jour il reprendra le flambeau de la lutte armée. Il fera la révo
- lution pour que se dessine un monde meilleur. Mais les choses ne se passe
- nt pas comme prévues... Aujourd’hui il regarde…\n\nAlloCiné : https
- ://www.allocine.fr/film/fichefilm_gen_cfilm=1000052470.html\n\nSortie off
- icielle au cinéma en France.
+DESCRIPTION:Documentaire · 1h05min\n\nDe Nicolas Réglat\n\nC’est l’hi
+ stoire d’un gamin qui grandit à la fin du XXème siècle avec la certi
+ tude qu’un jour il reprendra le flambeau de la lutte armée. Il fera la
+  révolution pour que se dessine un monde meilleur. Mais les choses ne se
+  passent pas comme prévues... Aujourd’hui il regarde…\n\nAlloCiné :
+  https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052470.html\n\nSort
+ ie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052470.h
  tml
-CATEGORIES:Divers
+CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1920,19 +1920,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000007344@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261230T071543Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261230T071543Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 Nos Réparations
-DESCRIPTION:Documentaire\n\nDe Jacques Maillot\n\nNos Réparations est une 
- plongée au cœur d’une démarche unique au monde\, celle de la Commiss
- ion Reconnaissance et Réparation (CRR)\, créée en 2021 pour accompagne
- r les victimes d’agressions sexuelles commises au sein de l’Église d
- e France.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm
- =1000007344.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Documentaire · 1h59min\n\nDe Jacques Maillot\n\nNos Réparatio
+ ns est une plongée au cœur d’une démarche unique au monde\, celle de
+  la Commission Reconnaissance et Réparation (CRR)\, créée en 2021 pour
+  accompagner les victimes d’agressions sexuelles commises au sein de l
+ ’Église de France.\n\nAlloCiné : https://www.allocine.fr/film/fichefi
+ lm_gen_cfilm=1000007344.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000007344.h
  tml
 CATEGORIES:Documentaire

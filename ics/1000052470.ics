@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000052470-2027-01-27@realalion.github.io
-DTSTAMP:20261229T133243Z
+DTSTAMP:20261230T071543Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 La Lutte armée n'est pas un jeu d'enfant — sortie ciné
-DESCRIPTION:Divers · 1h05min\n\nC’est l’histoire d’un gamin qui gran
- dit à la fin du XXème siècle avec la certitude qu’un jour il reprend
- ra le flambeau de la lutte armée. Il fera la révolution pour que se des
- sine un monde meilleur. Mais les choses ne se passent pas comme prévues.
- .. Aujourd’hui il regarde…\n\nhttps://www.allocine.fr/film/fichefilm_
- gen_cfilm=1000052470.html
+DESCRIPTION:Documentaire · 1h05min\n\nC’est l’histoire d’un gamin qu
+ i grandit à la fin du XXème siècle avec la certitude qu’un jour il r
+ eprendra le flambeau de la lutte armée. Il fera la révolution pour que 
+ se dessine un monde meilleur. Mais les choses ne se passent pas comme pr
+ évues... Aujourd’hui il regarde…\n\nhttps://www.allocine.fr/film/fic
+ hefilm_gen_cfilm=1000052470.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052470.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
