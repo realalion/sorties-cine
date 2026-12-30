@@ -647,22 +647,22 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000022458@realalion.github.io
-DTSTAMP:20261031T055016Z
+DTSTAMP:20261230T125142Z
 CREATED:20261031T055016Z
-LAST-MODIFIED:20261031T055016Z
+LAST-MODIFIED:20261230T125142Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🎬 White Snail
-DESCRIPTION:Drame\, Romance · 1h55min\n\nDe Elsa Kremser\, Levin Peter\n\n
- Une mannequin biélorusse rêvant d’une carrière en Chine est attirée
-  par un homme mystérieux et solitaire qui travaille de nuit dans une mor
- gue. Cette rencontre bouleverse son rapport à son corps\, sa beauté et 
- sa mortalité.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_
- cfilm=1000022458.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame · 1h55min\n\nDe Elsa Kremser\, Levin Peter\n\nUne manneq
+ uin biélorusse rêvant d’une carrière en Chine est attirée par un ho
+ mme mystérieux et solitaire qui travaille de nuit dans une morgue. Cette
+  rencontre bouleverse son rapport à son corps\, sa beauté et sa mortali
+ té.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000
+ 022458.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022458.h
  tml
-CATEGORIES:Drame,Romance
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1068,28 +1068,6 @@ DESCRIPTION:Drame · 1h49min\n\nDe Aurélien Peilloux\n\nAgathe\, 23 ans\,
  cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=315018.html
 CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000050258@realalion.github.io
-DTSTAMP:20261112T072128Z
-CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🎬 Chronique d'une pension de famille
-DESCRIPTION:Documentaire · 1h38min\n\nDe François Havez\n\nChronique d'un
- e pension de famille raconte comment retrouver un chez-soi ouvre peu à p
- eu le chemin vers les autres. Pendant plus d'une année\, François Havez
-  a partagé le quotidien des habitants de cette pension de famille à Nev
- ers. Entre repas et fêtes\, échanges et…\n\nAlloCiné : https://www.a
- llocine.fr/film/fichefilm_gen_cfilm=1000050258.html\n\nSortie officielle 
- au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050258.h
- tml
-CATEGORIES:Documentaire
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3704,19 +3682,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000049221@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261230T125142Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261230T125142Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Instinct de famille
-DESCRIPTION:Comédie\n\nDe Maurice Hermet\n\nJulie et Christel souhaitent a
- voir un enfant. Lorsque Julie demande à deux de ses anciens compagnons d
- 'être donneur\, un dîner fait resurgir blessures\, jalousies et espoirs
- . Un huis clos intense sur la famille\, la filiation et la rédemption.\n
- \nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049221
- .html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie\n\nDe Maurice Hermet\n\nJulie invite ses deux anciens 
+ compagnons à dîner pour leur présenter celle avec qui elle partage dé
+ sormais sa vie. Elle a une annonce à faire : les deux femmes souhaitent 
+ avoir un enfant. Entre les anciens amours\, sa fille majeure et l’arriv
+ ée inattendue de sa mère\, les…\n\nAlloCiné : https://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000049221.html\n\nSortie officielle au ciném
+ a en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049221.h
  tml
 CATEGORIES:Comédie
@@ -3747,21 +3726,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-119080@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261230T125142Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261230T125142Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 L'Affaire Thomas Crown
-DESCRIPTION:Romance\, Thriller\n\nDe Michael B. Jordan\n\nLauréat d'un Osc
- ar®\, Michael B. Jordan réalise\, produit et incarne Thomas Crown dans 
- un nouveau thriller de braquage audacieux\, vibrant et visuellement épou
- stouflant\, où l'homme le plus redoutable est celui qu'on ne remarque pa
- s.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=119080
- .html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Action\, Espionnage\, Thriller\n\nDe Michael B. Jordan\n\nLaur
+ éat d'un Oscar®\, Michael B. Jordan réalise\, produit et incarne Thoma
+ s Crown dans un nouveau thriller de braquage audacieux\, vibrant et visue
+ llement époustouflant\, où l'homme le plus redoutable est celui qu'on n
+ e remarque pas.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen
+ _cfilm=119080.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=119080.html
-CATEGORIES:Romance,Thriller
+CATEGORIES:Action,Espionnage,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4272,27 +4251,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-326225@realalion.github.io
-DTSTAMP:20261217T072328Z
-CREATED:20261123T161812Z
-LAST-MODIFIED:20261217T072328Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
-SUMMARY:🎬 Winter of the Crow
-DESCRIPTION:Thriller · 1h52min\n\nDe Kasia Adamik\n\nDécembre 1981. Arriv
- ée à Varsovie pour donner une conférence\, Joan Andrews\, éminente pr
- ofesseure britannique\, découvre une ville calme en apparence. Mais au p
- etit matin\, tout bascule : la loi martiale est décrétée. Téléphones
-  coupés\, frontières fermées\, chars dans les rues...…\n\nAlloCiné 
- : https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie 
- officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html
-CATEGORIES:Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000045552@realalion.github.io
 DTSTAMP:20261204T055802Z
 CREATED:20261203T050255Z
@@ -4569,17 +4527,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000048981@realalion.github.io
-DTSTAMP:20261228T141901Z
+DTSTAMP:20261230T125142Z
 CREATED:20261204T055802Z
-LAST-MODIFIED:20261228T141901Z
+LAST-MODIFIED:20261230T125142Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Nulle part où poser mes yeux
-DESCRIPTION:Drame\n\nDe Hong Sang-soo\n\nSang-hee rend visite à sa mère a
- vec son jeune frère\, installé sur l'île de Jeju avec son beau-père.\
- n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100004898
- 1.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame · 1h12min\n\nDe Hong Sang-soo\n\nSang-hee rend visite à
+  sa mère avec son jeune frère\, installé sur l'île de Jeju avec son b
+ eau-père.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfil
+ m=1000048981.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000048981.h
  tml
 CATEGORIES:Drame
@@ -5504,6 +5462,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-325503@realalion.github.io
+DTSTAMP:20261230T125142Z
+CREATED:20261230T125142Z
+LAST-MODIFIED:20261230T125142Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🎬 Peter Hujar's Day
+DESCRIPTION:Biopic\, Drame\n\nDe Ira Sachs\n\nEn décembre 1974\, l’écri
+ vaine Linda Rosenkrantz et le photographe Peter Hujar enregistrent une co
+ nversation dans le cadre d'un projet de livre qui consiste à demander à
+  des artistes de raconter leur journée de la veille.\n\nAlloCiné : http
+ s://www.allocine.fr/film/fichefilm_gen_cfilm=325503.html\n\nSortie offici
+ elle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=325503.html
+CATEGORIES:Biopic,Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-318243@realalion.github.io
 DTSTAMP:20261222T124244Z
 CREATED:20261123T161812Z
@@ -5652,20 +5630,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000034898@realalion.github.io
-DTSTAMP:20261229T133243Z
+DTSTAMP:20261230T125142Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261229T133243Z
+LAST-MODIFIED:20261230T125142Z
 SEQUENCE:3
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:🎬 Feels Like Home
-DESCRIPTION:Thriller · 2h05min\n\nDe Gábor Holtai\n\nSéquestrée par une
-  famille prétendant qu’elle est leur fille disparue\, Rita se voit con
- trainte d’accepter ce rôle\, tout en cherchant désespérément à s
- ’échapper. C’est alors qu’elle ne tarde pas à découvrir le secre
- t qui unit cette étrange famille…\n\nAlloCiné : https://www.allocine.
- fr/film/fichefilm_gen_cfilm=1000034898.html\n\nSortie officielle au ciné
- ma en France.
+DESCRIPTION:Thriller\n\nDe Gábor Holtai\n\nSéquestrée par une famille pr
+ étendant qu’elle est leur fille disparue\, Rita se voit contrainte d
+ ’accepter ce rôle\, tout en cherchant désespérément à s’échappe
+ r. C’est alors qu’elle ne tarde pas à découvrir le secret qui unit 
+ cette étrange famille…\n\nAlloCiné : https://www.allocine.fr/film/fic
+ hefilm_gen_cfilm=1000034898.html\n\nSortie officielle au cinéma en Franc
+ e.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000034898.h
  tml
 CATEGORIES:Thriller
@@ -6107,6 +6085,27 @@ DESCRIPTION:Drame\, Policier\n\nDe Anton Corbijn\n\nPatricia Highsmith\, re
  lle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=313309.html
 CATEGORIES:Drame,Policier
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-326225@realalion.github.io
+DTSTAMP:20261230T125142Z
+CREATED:20261123T161812Z
+LAST-MODIFIED:20261230T125142Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:🎬 Winter of the Crow
+DESCRIPTION:Thriller · 1h52min\n\nDe Kasia Adamik\n\nDécembre 1981. Arriv
+ ée à Varsovie pour donner une conférence\, Joan Andrews\, éminente pr
+ ofesseure britannique\, découvre une ville calme en apparence. Mais au p
+ etit matin\, tout bascule : la loi martiale est décrétée. Téléphones
+  coupés\, frontières fermées\, chars dans les rues...…\n\nAlloCiné 
+ : https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie 
+ officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html
+CATEGORIES:Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6592,6 +6591,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000031766@realalion.github.io
+DTSTAMP:20261230T125142Z
+CREATED:20261230T125142Z
+LAST-MODIFIED:20261230T125142Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:🎬 Glaxo
+DESCRIPTION:Drame\n\nDe Benjamín Naishtat\n\nDans une petite ville de prov
+ ince entre la fin des années 1950 et les années 1980\, quatre jeunes ho
+ mmes voient leur amitié voler en éclats lorsqu’un ancien policier et 
+ sa magnifique épouse arrivent dans la ville où se trouve l’usine du m
+ ême nom.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm
+ =1000031766.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031766.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-1000037155@realalion.github.io
 DTSTAMP:20261222T124244Z
 CREATED:20261209T071657Z
@@ -7013,6 +7033,28 @@ DESCRIPTION:Action\, Comédie\, Thriller\n\nDe Bradley Cooper\n\nPrequel de
  ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=304749.html
 CATEGORIES:Action,Comédie,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000006468@realalion.github.io
+DTSTAMP:20261230T125142Z
+CREATED:20261230T125142Z
+LAST-MODIFIED:20261230T125142Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:🎬 Dust
+DESCRIPTION:Drame\, Thriller\n\nDe Anke Blondé\n\nÀ la fin des années 19
+ 90\, deux dirigeants à la tête d’une entreprise technologique floriss
+ ante apprennent que les dissimulations sur lesquelles ils ont construit l
+ eur réussite seront révélées dans la presse le lendemain. En vingt-qu
+ atre heures\, le temps d’un dimanche\, se…\n\nAlloCiné : https://www
+ .allocine.fr/film/fichefilm_gen_cfilm=1000006468.html\n\nSortie officiell
+ e au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000006468.h
+ tml
+CATEGORIES:Drame,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7506,6 +7548,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-1000012540@realalion.github.io
+DTSTAMP:20261230T125142Z
+CREATED:20261230T125142Z
+LAST-MODIFIED:20261230T125142Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:🎬 Leila et la nuit
+DESCRIPTION:Drame\n\nDe Fellipe Barbosa\n\nLe 18 janvier 2016\, Leila Alaou
+ i\, jeune photographe de talent franco-marocaine\, succombait des suites 
+ de ses blessures\, victime d'un attentat à Ouagadougou\, au Burkina Faso
+ \, alors qu'elle était en reportage pour Amnesty International.\n\nAlloC
+ iné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012540.html\n
+ \nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012540.h
+ tml
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-232136@realalion.github.io
 DTSTAMP:20261209T185830Z
 CREATED:20261123T161812Z
@@ -7581,6 +7644,27 @@ DESCRIPTION:Documentaire\n\nDe Elsa Amiel\n\nPrison de Volterra en Toscane.
  lle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=328103.html
 CATEGORIES:Documentaire
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-225837@realalion.github.io
+DTSTAMP:20261230T125142Z
+CREATED:20261230T125142Z
+LAST-MODIFIED:20261230T125142Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:🎬 L'Enfance d'un chef
+DESCRIPTION:Drame\n\nDe Brady Corbet\n\nCette douce fable à propos de la m
+ ontée de l’autoritarisme au XXe siècle\, raconte l’histoire d’un 
+ jeune homme vivant en France en 1918 dont le père travaille\, pour le go
+ uvernement Woodrow Wilson\, sur la rédaction du traité de Versailles. C
+ e dont il sera témoin forgera ses…\n\nAlloCiné : https://www.allocine
+ .fr/film/fichefilm_gen_cfilm=225837.html\n\nSortie officielle au cinéma 
+ en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=225837.html
+CATEGORIES:Drame
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

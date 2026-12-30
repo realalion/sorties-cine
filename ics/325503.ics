@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-325503-2027-04-07@realalion.github.io
+DTSTAMP:20261230T125142Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🎬 Peter Hujar's Day — sortie ciné
+DESCRIPTION:Biopic\, Drame\n\nEn décembre 1974\, l’écrivaine Linda Rose
+ nkrantz et le photographe Peter Hujar enregistrent une conversation dans 
+ le cadre d'un projet de livre qui consiste à demander à des artistes de
+  raconter leur journée de la veille.\n\nhttps://www.allocine.fr/film/fic
+ hefilm_gen_cfilm=325503.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=325503.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

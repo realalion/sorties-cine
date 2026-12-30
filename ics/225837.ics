@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-225837-2027-09-22@realalion.github.io
+DTSTAMP:20261230T125142Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:🎬 L'Enfance d'un chef — sortie ciné
+DESCRIPTION:Drame\n\nCette douce fable à propos de la montée de l’autor
+ itarisme au XXe siècle\, raconte l’histoire d’un jeune homme vivant 
+ en France en 1918 dont le père travaille\, pour le gouvernement Woodrow 
+ Wilson\, sur la rédaction du traité de Versailles. Ce dont il sera tém
+ oin forgera ses…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=22
+ 5837.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=225837.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

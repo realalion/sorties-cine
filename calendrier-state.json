@@ -362,6 +362,27 @@
    },
    "inFeed": true
   },
+  "1000006468": {
+   "created": "20261230T125142Z",
+   "modified": "20261230T125142Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Dust",
+    "releaseDate": "2027-06-30",
+    "genres": [
+     "Drame",
+     "Thriller"
+    ],
+    "duration": null,
+    "directors": [
+     "Anke Blondé"
+    ],
+    "cast": [],
+    "synopsis": "À la fin des années 1990, deux dirigeants à la tête d’une entreprise technologique florissante apprennent que les dissimulations sur lesquelles ils ont construit leur réussite seront révélées dans la presse le lendemain. En vingt-quatre heures, le temps d’un dimanche, se…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000006468.html"
+   },
+   "inFeed": true
+  },
   "1000006479": {
    "created": "20261123T161812Z",
    "modified": "20261226T114159Z",
@@ -778,6 +799,26 @@
    },
    "inFeed": false,
    "removedOn": "2026-12-24"
+  },
+  "1000012540": {
+   "created": "20261230T125142Z",
+   "modified": "20261230T125142Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Leila et la nuit",
+    "releaseDate": "2027-09-01",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Fellipe Barbosa"
+    ],
+    "cast": [],
+    "synopsis": "Le 18 janvier 2016, Leila Alaoui, jeune photographe de talent franco-marocaine, succombait des suites de ses blessures, victime d'un attentat à Ouagadougou, au Burkina Faso, alors qu'elle était en reportage pour Amnesty International.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000012540.html"
+   },
+   "inFeed": true
   },
   "1000012542": {
    "created": "20261008T064216Z",
@@ -2271,14 +2312,13 @@
   },
   "1000022458": {
    "created": "20261031T055016Z",
-   "modified": "20261031T055016Z",
+   "modified": "20261230T125142Z",
    "sequence": 0,
    "fields": {
     "title": "White Snail",
     "releaseDate": "2026-12-30",
     "genres": [
-     "Drame",
-     "Romance"
+     "Drame"
     ],
     "duration": "1h55min",
     "directors": [
@@ -4223,6 +4263,26 @@
    },
    "inFeed": true
   },
+  "1000031766": {
+   "created": "20261230T125142Z",
+   "modified": "20261230T125142Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Glaxo",
+    "releaseDate": "2027-06-02",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Benjamín Naishtat"
+    ],
+    "cast": [],
+    "synopsis": "Dans une petite ville de province entre la fin des années 1950 et les années 1980, quatre jeunes hommes voient leur amitié voler en éclats lorsqu’un ancien policier et sa magnifique épouse arrivent dans la ville où se trouve l’usine du même nom.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031766.html"
+   },
+   "inFeed": true
+  },
   "1000031768": {
    "created": "20261201T235345Z",
    "modified": "20261222T072338Z",
@@ -4871,7 +4931,7 @@
   },
   "1000034898": {
    "created": "20261123T161812Z",
-   "modified": "20261229T133243Z",
+   "modified": "20261230T125142Z",
    "sequence": 3,
    "fields": {
     "title": "Feels Like Home",
@@ -4879,7 +4939,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": "2h05min",
+    "duration": null,
     "directors": [
      "Gábor Holtai"
     ],
@@ -7641,7 +7701,7 @@
   },
   "1000048981": {
    "created": "20261204T055802Z",
-   "modified": "20261228T141901Z",
+   "modified": "20261230T125142Z",
    "sequence": 0,
    "fields": {
     "title": "Nulle part où poser mes yeux",
@@ -7649,7 +7709,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h12min",
     "directors": [
      "Hong Sang-soo"
     ],
@@ -7681,7 +7741,7 @@
   },
   "1000049221": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261230T125142Z",
    "sequence": 0,
    "fields": {
     "title": "Instinct de famille",
@@ -7694,7 +7754,7 @@
      "Maurice Hermet"
     ],
     "cast": [],
-    "synopsis": "Julie et Christel souhaitent avoir un enfant. Lorsque Julie demande à deux de ses anciens compagnons d'être donneur, un dîner fait resurgir blessures, jalousies et espoirs. Un huis clos intense sur la famille, la filiation et la rédemption.",
+    "synopsis": "Julie invite ses deux anciens compagnons à dîner pour leur présenter celle avec qui elle partage désormais sa vie. Elle a une annonce à faire : les deux femmes souhaitent avoir un enfant. Entre les anciens amours, sa fille majeure et l’arrivée inattendue de sa mère, les…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049221.html"
    },
    "inFeed": true
@@ -7928,7 +7988,8 @@
     "synopsis": "Chronique d'une pension de famille raconte comment retrouver un chez-soi ouvre peu à peu le chemin vers les autres. Pendant plus d'une année, François Havez a partagé le quotidien des habitants de cette pension de famille à Nevers. Entre repas et fêtes, échanges et…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050258.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-30"
   },
   "1000050293": {
    "created": "20261123T161812Z",
@@ -9117,13 +9178,14 @@
   },
   "119080": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261230T125142Z",
    "sequence": 0,
    "fields": {
     "title": "L'Affaire Thomas Crown",
     "releaseDate": "2027-03-03",
     "genres": [
-     "Romance",
+     "Action",
+     "Espionnage",
      "Thriller"
     ],
     "duration": null,
@@ -9450,6 +9512,26 @@
     "cast": [],
     "synopsis": "Adaptation du jeu vidéo La Légende de Zelda.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=223110.html"
+   },
+   "inFeed": true
+  },
+  "225837": {
+   "created": "20261230T125142Z",
+   "modified": "20261230T125142Z",
+   "sequence": 0,
+   "fields": {
+    "title": "L'Enfance d'un chef",
+    "releaseDate": "2027-09-22",
+    "genres": [
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Brady Corbet"
+    ],
+    "cast": [],
+    "synopsis": "Cette douce fable à propos de la montée de l’autoritarisme au XXe siècle, raconte l’histoire d’un jeune homme vivant en France en 1918 dont le père travaille, pour le gouvernement Woodrow Wilson, sur la rédaction du traité de Versailles. Ce dont il sera témoin forgera ses…",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=225837.html"
    },
    "inFeed": true
   },
@@ -11793,6 +11875,27 @@
    },
    "inFeed": true
   },
+  "325503": {
+   "created": "20261230T125142Z",
+   "modified": "20261230T125142Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Peter Hujar's Day",
+    "releaseDate": "2027-04-07",
+    "genres": [
+     "Biopic",
+     "Drame"
+    ],
+    "duration": null,
+    "directors": [
+     "Ira Sachs"
+    ],
+    "cast": [],
+    "synopsis": "En décembre 1974, l’écrivaine Linda Rosenkrantz et le photographe Peter Hujar enregistrent une conversation dans le cadre d'un projet de livre qui consiste à demander à des artistes de raconter leur journée de la veille.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=325503.html"
+   },
+   "inFeed": true
+  },
   "326160": {
    "created": "20261008T064216Z",
    "modified": "20261008T064216Z",
@@ -11837,11 +11940,11 @@
   },
   "326225": {
    "created": "20261123T161812Z",
-   "modified": "20261217T072328Z",
-   "sequence": 0,
+   "modified": "20261230T125142Z",
+   "sequence": 1,
    "fields": {
     "title": "Winter of the Crow",
-    "releaseDate": "2027-03-10",
+    "releaseDate": "2027-04-28",
     "genres": [
      "Thriller"
     ],

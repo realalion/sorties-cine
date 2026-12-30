@@ -4,10 +4,10 @@ PRODID:-//Sorties Cine France//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:sortie-cine-326225-2027-03-10@realalion.github.io
-DTSTAMP:20261230T071543Z
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
+UID:sortie-cine-326225-2027-04-28@realalion.github.io
+DTSTAMP:20261230T125142Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
 SUMMARY:🎬 Winter of the Crow — sortie ciné
 DESCRIPTION:Thriller · 1h52min\n\nDécembre 1981. Arrivée à Varsovie pou
  r donner une conférence\, Joan Andrews\, éminente professeure britanniq

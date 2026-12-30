@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-1000031766-2027-06-02@realalion.github.io
+DTSTAMP:20261230T125142Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:🎬 Glaxo — sortie ciné
+DESCRIPTION:Drame\n\nDans une petite ville de province entre la fin des ann
+ ées 1950 et les années 1980\, quatre jeunes hommes voient leur amitié 
+ voler en éclats lorsqu’un ancien policier et sa magnifique épouse arr
+ ivent dans la ville où se trouve l’usine du même nom.\n\nhttps://www.
+ allocine.fr/film/fichefilm_gen_cfilm=1000031766.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000031766.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

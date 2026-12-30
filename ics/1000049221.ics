@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000049221-2027-03-03@realalion.github.io
-DTSTAMP:20261230T071543Z
+DTSTAMP:20261230T125142Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:🎬 Instinct de famille — sortie ciné
-DESCRIPTION:Comédie\n\nJulie et Christel souhaitent avoir un enfant. Lorsq
- ue Julie demande à deux de ses anciens compagnons d'être donneur\, un d
- îner fait resurgir blessures\, jalousies et espoirs. Un huis clos intens
- e sur la famille\, la filiation et la rédemption.\n\nhttps://www.allocin
- e.fr/film/fichefilm_gen_cfilm=1000049221.html
+DESCRIPTION:Comédie\n\nJulie invite ses deux anciens compagnons à dîner 
+ pour leur présenter celle avec qui elle partage désormais sa vie. Elle 
+ a une annonce à faire : les deux femmes souhaitent avoir un enfant. Entr
+ e les anciens amours\, sa fille majeure et l’arrivée inattendue de sa 
+ mère\, les…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=100004
+ 9221.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000049221.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
