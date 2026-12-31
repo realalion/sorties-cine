@@ -1045,9 +1045,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000015811@realalion.github.io
-DTSTAMP:20261112T072128Z
+DTSTAMP:20261231T130723Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
+LAST-MODIFIED:20261231T130723Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -1056,9 +1056,8 @@ DESCRIPTION:Comédie · 1h45min\n\nDe Jesse Eisenberg\n\nLorsque Mona Fried
  man décroche un petit rôle dans un théâtre de quartier\, cette femme 
  au foyer discrète et effacée découvre un espace où\, pour la premièr
  e fois\, elle peut exister pleinement. Elle se prend au jeu avec une inte
- nsité inattendue\, jusqu’à transformer ce petit rôle…\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015811.html\n\nSo
- rtie officielle au cinéma en France.
+ nsité inattendue.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_
+ gen_cfilm=1000015811.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015811.h
  tml
 CATEGORIES:Comédie
@@ -1106,6 +1105,28 @@ DESCRIPTION:Expérimental\, Thriller · 1h30min\n\nDe Edouard Pradel De Lam
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052052.h
  tml
 CATEGORIES:Expérimental,Thriller
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sortie-cine-1000028878@realalion.github.io
+DTSTAMP:20261231T130723Z
+CREATED:20261231T130723Z
+LAST-MODIFIED:20261231T130723Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🎬 White Flowers and Fruits
+DESCRIPTION:Drame\, Fantastique · 1h50min\n\nDe Yukari Sakamoto\n\nAnna\, 
+ adolescente sensible aux phénomènes surnaturels\, peine à trouver sa p
+ lace dans son pensionnat catholique\, contrairement à Rika\, sa brillant
+ e et très populaire camarade de chambre. Quand celle-ci met fin à ses j
+ ours\, elle provoque le désarroi dans l’école.\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000028878.html\n\nSortie offic
+ ielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028878.h
+ tml
+CATEGORIES:Drame,Fantastique
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1431,16 +1452,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000041618@realalion.github.io
-DTSTAMP:20261210T205420Z
+DTSTAMP:20261231T130723Z
 CREATED:20261210T205420Z
-LAST-MODIFIED:20261210T205420Z
+LAST-MODIFIED:20261231T130723Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:🎬 Africa blanca
-DESCRIPTION:Drame · 1h39min\n\nDe Azlarabe Alaoui\n\nAlloCiné : https://w
- ww.allocine.fr/film/fichefilm_gen_cfilm=1000041618.html\n\nSortie officie
- lle au cinéma en France.
+DESCRIPTION:Drame · 1h39min\n\nDe Azlarabe Alaoui\n\nAu Sénégal\, Ousman
+ e\, un jeune garçon atteint d’albinisme\, vit sous la menace de croyan
+ ces et de superstitions qui mettent sa vie en danger. Pour le protéger e
+ t lui offrir un avenir\, sa mère\, Aïchata\, prend une décision qui va
+  bouleverser leur existence : tout quitter pour…\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000041618.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041618.h
  tml
 CATEGORIES:Drame
@@ -4655,20 +4680,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013719@realalion.github.io
-DTSTAMP:20261231T071740Z
+DTSTAMP:20261231T130723Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261231T071740Z
+LAST-MODIFIED:20261231T130723Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Tu me diras
-DESCRIPTION:Drame · 1h41min\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kabou
- l. Tous les Occidentaux quittent le pays après l'arrivée des Talibans. 
- Michael Le Guen\, sous-officier du Raid\, en charge de la sécurité de l
- 'Ambassade de France\, décide de rester pour sauver Marwa\, la fille de 
- 11 ans de ses amis Afghans qui viennent d'être…\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kaboul. Tous les
+  Occidentaux quittent le pays après l'arrivée des Talibans. Michael Le 
+ Guen\, sous-officier du Raid\, en charge de la sécurité de l'Ambassade 
+ de France\, décide de rester pour sauver Marwa\, la fille de 11 ans de s
+ es amis Afghans qui viennent d'être…\n\nAlloCiné : https://www.alloci
+ ne.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie officielle au ci
+ néma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.h
  tml
 CATEGORIES:Drame
@@ -4677,20 +4702,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000017999@realalion.github.io
-DTSTAMP:20261231T071740Z
+DTSTAMP:20261231T130723Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261231T071740Z
+LAST-MODIFIED:20261231T130723Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Voilà\, c’est fini
-DESCRIPTION:Comédie dramatique\, Romance · 1h41min\n\nDe Gustave Kervern\
- n\nÎle Maurice. Une histoire d’amour nait entre Pierre\, employé d’
- hôtel\, et Louise\, touriste française. Il lui montre une autre facette
-  de son pays. Mais le départ de Louise approche et Pierre se tend à l
- ’idée de rester sur cette île qu’il veut quitter à tout prix.\n\nA
- lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.ht
- ml\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\, Romance\n\nDe Gustave Kervern\n\nÎle Mau
+ rice. Une histoire d’amour nait entre Pierre\, employé d’hôtel\, et
+  Louise\, touriste française. Il lui montre une autre facette de son pay
+ s. Mais le départ de Louise approche et Pierre se tend à l’idée de r
+ ester sur cette île qu’il veut quitter à tout prix.\n\nAlloCiné : ht
+ tps://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.html\n\nSortie 
+ officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.h
  tml
 CATEGORIES:Comédie dramatique,Romance

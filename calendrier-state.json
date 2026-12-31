@@ -948,7 +948,7 @@
   },
   "1000013719": {
    "created": "20261123T161812Z",
-   "modified": "20261231T071740Z",
+   "modified": "20261231T130723Z",
    "sequence": 0,
    "fields": {
     "title": "Tu me diras",
@@ -956,7 +956,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": "1h41min",
+    "duration": null,
     "directors": [
      "Radu Mihaileanu"
     ],
@@ -1265,7 +1265,7 @@
   },
   "1000015811": {
    "created": "20261112T072128Z",
-   "modified": "20261112T072128Z",
+   "modified": "20261231T130723Z",
    "sequence": 0,
    "fields": {
     "title": "Mona",
@@ -1278,7 +1278,7 @@
      "Jesse Eisenberg"
     ],
     "cast": [],
-    "synopsis": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois, elle peut exister pleinement. Elle se prend au jeu avec une intensité inattendue, jusqu’à transformer ce petit rôle…",
+    "synopsis": "Lorsque Mona Friedman décroche un petit rôle dans un théâtre de quartier, cette femme au foyer discrète et effacée découvre un espace où, pour la première fois, elle peut exister pleinement. Elle se prend au jeu avec une intensité inattendue.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000015811.html"
    },
    "inFeed": true
@@ -1581,7 +1581,7 @@
   },
   "1000017999": {
    "created": "20261123T161812Z",
-   "modified": "20261231T071740Z",
+   "modified": "20261231T130723Z",
    "sequence": 0,
    "fields": {
     "title": "Voilà, c’est fini",
@@ -1590,7 +1590,7 @@
      "Comédie dramatique",
      "Romance"
     ],
-    "duration": "1h41min",
+    "duration": null,
     "directors": [
      "Gustave Kervern"
     ],
@@ -3760,6 +3760,27 @@
    },
    "inFeed": false,
    "removedOn": "2026-12-03"
+  },
+  "1000028878": {
+   "created": "20261231T130723Z",
+   "modified": "20261231T130723Z",
+   "sequence": 0,
+   "fields": {
+    "title": "White Flowers and Fruits",
+    "releaseDate": "2027-01-13",
+    "genres": [
+     "Drame",
+     "Fantastique"
+    ],
+    "duration": "1h50min",
+    "directors": [
+     "Yukari Sakamoto"
+    ],
+    "cast": [],
+    "synopsis": "Anna, adolescente sensible aux phénomènes surnaturels, peine à trouver sa place dans son pensionnat catholique, contrairement à Rika, sa brillante et très populaire camarade de chambre. Quand celle-ci met fin à ses jours, elle provoque le désarroi dans l’école.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028878.html"
+   },
+   "inFeed": true
   },
   "1000028959": {
    "created": "20261105T061113Z",
@@ -6301,7 +6322,7 @@
   },
   "1000041618": {
    "created": "20261210T205420Z",
-   "modified": "20261210T205420Z",
+   "modified": "20261231T130723Z",
    "sequence": 0,
    "fields": {
     "title": "Africa blanca",
@@ -6314,7 +6335,7 @@
      "Azlarabe Alaoui"
     ],
     "cast": [],
-    "synopsis": "",
+    "synopsis": "Au Sénégal, Ousmane, un jeune garçon atteint d’albinisme, vit sous la menace de croyances et de superstitions qui mettent sa vie en danger. Pour le protéger et lui offrir un avenir, sa mère, Aïchata, prend une décision qui va bouleverser leur existence : tout quitter pour…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000041618.html"
    },
    "inFeed": true
