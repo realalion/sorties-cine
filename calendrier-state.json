@@ -385,7 +385,7 @@
   },
   "1000006479": {
    "created": "20261123T161812Z",
-   "modified": "20261226T114159Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Les femmes de la station",
@@ -393,7 +393,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h52min",
     "directors": [
      "Sara Ishaq"
     ],
@@ -948,7 +948,7 @@
   },
   "1000013719": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Tu me diras",
@@ -956,7 +956,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Radu Mihaileanu"
     ],
@@ -1581,7 +1581,7 @@
   },
   "1000017999": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Voilà, c’est fini",
@@ -1590,7 +1590,7 @@
      "Comédie dramatique",
      "Romance"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Gustave Kervern"
     ],
@@ -2292,7 +2292,7 @@
   },
   "1000022451": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Le Lierre - Hiedra",
@@ -2300,7 +2300,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h35min",
     "directors": [
      "Ana Cristina Barragán"
     ],
@@ -2349,7 +2349,8 @@
     "synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022460.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "1000022734": {
    "created": "20261028T055256Z",
@@ -2663,7 +2664,7 @@
   },
   "1000023777": {
    "created": "20261123T161812Z",
-   "modified": "20261123T161812Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Slayground",
@@ -2673,7 +2674,7 @@
      "Epouvante-horreur",
      "Thriller"
     ],
-    "duration": null,
+    "duration": "2h10min",
     "directors": [
      "Jeremy Saulnier"
     ],
@@ -2895,7 +2896,8 @@
     "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024810.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "1000024812": {
    "created": "20261218T071914Z",
@@ -3714,7 +3716,8 @@
     "synopsis": "Ils ont une vingtaine d’années et veulent devenir acteurs. Pendant deux ans, seize apprentie.s comédien.nes ont joué, ri et douté ensemble. Maintenant ils préparent leur dernier spectacle avant de se lancer dans l’inconnu, rêvant du même destin que leurs prédécesseurs.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "1000028451": {
    "created": "20261008T064216Z",
@@ -3838,7 +3841,7 @@
   },
   "1000029498": {
    "created": "20261105T061113Z",
-   "modified": "20261110T132839Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Tabloïd",
@@ -3851,7 +3854,7 @@
      "Danny Boyle"
     ],
     "cast": [],
-    "synopsis": "Londres, 1969. Le magnat Rupert Murdoch rachète un tabloïd en perte de vitesse et recrute le jeune rédacteur en chef Larry Lamb pour en faire le quotidien le plus lu du pays.​ Avec une équipe de journalistes aussi talentueux qu'indésirables, ils vont déclencher une révolution…",
+    "synopsis": "Londres, 1969. Le magnat Rupert Murdoch rachète un tabloïd en perte de vitesse et recrute le jeune rédacteur en chef Larry Lamb pour en faire le quotidien le plus lu du pays.​",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.html"
    },
    "inFeed": true
@@ -7284,7 +7287,8 @@
     "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agresser et dérober leur camion. Anna, une jeune chercheuse universitaire, et Sofiane, son compagnon…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047461.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "1000047506": {
    "created": "20261123T161812Z",
@@ -8030,7 +8034,8 @@
     "synopsis": "Simon, ingénieur cognitif chez Forbin, géant du numérique, découvre que la technologie qu’il vient de concevoir permettra à l’entreprise de contrôler les cerveaux des êtres humains via leurs smartphones. Sabotant ce projet, il est poursuivi par Forbin et ses hommes.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "1000050930": {
    "created": "20261008T064216Z",
@@ -8332,7 +8337,7 @@
   },
   "1000052461": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Bakri 48 (Je suis plus fort qu'Israël)",
@@ -8340,7 +8345,7 @@
     "genres": [
      "Documentaire"
     ],
-    "duration": null,
+    "duration": "1h30min",
     "directors": [
      "Roland Nurier"
     ],
@@ -8470,7 +8475,8 @@
     "synopsis": "Sylvain est un agriculteur qui considère le bio comme un retour en arrière.En nous immergeant dans son quotidien, celui d’un homme confronté aux transformations de son métier, le film cherche à le comprendre.Il raconte non sans poésie la complexité et les contradictions du…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053016.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "1000053284": {
    "created": "20261123T161812Z",
@@ -8495,7 +8501,7 @@
   },
   "1000053446": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Noise",
@@ -8504,7 +8510,7 @@
      "Fantastique",
      "Policier"
     ],
-    "duration": null,
+    "duration": "1h40min",
     "directors": [
      "Jérémy Laval"
     ],
@@ -8704,7 +8710,7 @@
   },
   "1000054824": {
    "created": "20261123T161812Z",
-   "modified": "20261208T072352Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Marianne",
@@ -8712,7 +8718,7 @@
     "genres": [
      "Comédie dramatique"
     ],
-    "duration": null,
+    "duration": "1h25min",
     "directors": [
      "Bruno François-Boucher"
     ],
@@ -9859,7 +9865,8 @@
     "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "272218": {
    "created": "20261008T064216Z",
@@ -9966,7 +9973,8 @@
     "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=275256.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "2767": {
    "created": "20261204T055802Z",
@@ -10718,7 +10726,8 @@
     "synopsis": "Mexico, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans, il apprend que son père est malade. Trente ans plus tard, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=309190.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "310037": {
    "created": "20261123T161812Z",
@@ -10960,7 +10969,7 @@
   },
   "313042": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20261231T071740Z",
    "sequence": 0,
    "fields": {
     "title": "Art College 1994",
@@ -10969,7 +10978,7 @@
      "Animation",
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h58min",
     "directors": [
      "Liu Jian"
     ],
@@ -11513,7 +11522,8 @@
     "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=319971.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "320020": {
    "created": "20261123T161812Z",
@@ -11709,7 +11719,8 @@
     "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html"
    },
-   "inFeed": true
+   "inFeed": false,
+   "removedOn": "2026-12-31"
   },
   "324511": {
    "created": "20261123T161812Z",
@@ -11940,7 +11951,7 @@
   },
   "326225": {
    "created": "20261123T161812Z",
-   "modified": "20261230T125142Z",
+   "modified": "20261231T071740Z",
    "sequence": 1,
    "fields": {
     "title": "Winter of the Crow",
@@ -11948,7 +11959,7 @@
     "genres": [
      "Thriller"
     ],
-    "duration": "1h52min",
+    "duration": null,
     "directors": [
      "Kasia Adamik"
     ],
@@ -12479,6 +12490,26 @@
     "cast": [],
     "synopsis": "Quand Saga rentre au village après une longue absence, il découvre que son père a épousé Nogma, sa fiancée. Selon les coutumes, cette union n’a rien d’anormal. Saga aurait dû l’accepter et il n’y aurait pas eu de drame. Or il refuse cette situation, car son amour pour Nogma…",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=6211.html"
+   },
+   "inFeed": true
+  },
+  "62397": {
+   "created": "20261231T071740Z",
+   "modified": "20261231T071740Z",
+   "sequence": 0,
+   "fields": {
+    "title": "Killer of Sheep",
+    "releaseDate": "2027-03-10",
+    "genres": [
+     "Drame"
+    ],
+    "duration": "1h20min",
+    "directors": [
+     "Charles Burnett"
+    ],
+    "cast": [],
+    "synopsis": "Los Angeles, quartier de Watts. Stan travaille à l’abattoir la journée et rentre épuisé soir après soir. Tandis que son mariage s’essouffle dans cette routine aliénante, Stan se démène pour rapporter un peu plus d’argent à sa famille.",
+    "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=62397.html"
    },
    "inFeed": true
   },

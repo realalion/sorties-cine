@@ -33,241 +33,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:sortie-cine-269068@realalion.github.io
-DTSTAMP:20261216T011309Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261216T011309Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Avengers: Doomsday
-DESCRIPTION:Action\, Aventure · 2h31min\n\nDe Joe Russo\, Anthony Russo\n\
- nCe nouveau chapitre de la saga Avengers réunit pour la première fois s
- ur grand écran les X-Men\, les Quatre Fantastiques et les Avengers. Le f
- ilm allie une envergure spectaculaire à une histoire de personnages inti
- me\, drôle et chargée d'émotion.\n\nAlloCiné : https://www.allocine.f
- r/film/fichefilm_gen_cfilm=269068.html\n\nSortie officielle au cinéma en
-  France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=269068.html
-CATEGORIES:Action,Aventure
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-319971@realalion.github.io
-DTSTAMP:20261028T055256Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261028T055256Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Carmen\, l’oiseau rebelle
-DESCRIPTION:Animation · 1h30min\n\nDe Sébastien Laudenbach\n\nDans les ru
- elles de Séville\, Salva\, Belén et leur bande de gamins des rues vont 
- affronter tous les dangers pour éloigner la menace qui plane sur Carmen\
- , jeune femme libre et flamboyante. Le destin de Carmen\, oiseau rebelle\
- , est entre leurs mains.\n\nAlloCiné : https://www.allocine.fr/film/fich
- efilm_gen_cfilm=319971.html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=319971.html
-CATEGORIES:Animation
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000028361@realalion.github.io
-DTSTAMP:20261211T215851Z
-CREATED:20261008T064216Z
-LAST-MODIFIED:20261211T215851Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Classe Libre
-DESCRIPTION:Documentaire · 1h33min\n\nDe Ambroise Sabbagh\n\nIls ont une v
- ingtaine d’années et veulent devenir acteurs. Pendant deux ans\, seize
-  apprentie.s comédien.nes ont joué\, ri et douté ensemble. Maintenant 
- ils préparent leur dernier spectacle avant de se lancer dans l’inconnu
- \, rêvant du même destin que leurs prédécesseurs.\n\nAlloCiné : http
- s://www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.html\n\nSortie of
- ficielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028361.h
- tml
-CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-324508@realalion.github.io
-DTSTAMP:20261211T215851Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261211T215851Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Dune : Troisième partie
-DESCRIPTION:Action\, Aventure\, Science Fiction · 2h31min\n\nDe Denis Vill
- eneuve\n\nPrès de vingt ans après avoir pris le contrôle de l’Empire
- \, Paul Atréides règne désormais en empereur impitoyable. Alors que d
- ’anciens alliés refont surface et que la trahison rôde à chaque inst
- ant\, Paul doit affronter les conséquences de la brutalité de son règn
- e.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=324508
- .html\n\nSortie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=324508.html
-CATEGORIES:Action,Aventure,Science Fiction
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000022460@realalion.github.io
-DTSTAMP:20261211T215851Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261211T215851Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Je vois des immeubles tomber comme la foudre
-DESCRIPTION:Comédie dramatique · 1h49min\n\nDe Clio Barnard\n\nCinq amis.
-  Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor 
- ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours en
- semble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans e
- t sont rattrapés par le quotidien.\n\nAlloCiné : https://www.allocine.f
- r/film/fichefilm_gen_cfilm=1000022460.html\n\nSortie officielle au ciném
- a en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022460.h
- tml
-CATEGORIES:Comédie dramatique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000024810@realalion.github.io
-DTSTAMP:20261015T054330Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261015T054330Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 La Bola Negra
-DESCRIPTION:Drame · 2h40min\n\nDe Javier Calvo\, Javier Ambrossi\n\nEspagn
- e 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisibl
- e de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps 
- pour révéler ce qui les unit.\n\nAlloCiné : https://www.allocine.fr/fi
- lm/fichefilm_gen_cfilm=1000024810.html\n\nSortie officielle au cinéma en
-  France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024810.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000050663@realalion.github.io
-DTSTAMP:20261211T215851Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261211T215851Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Le Facteur Humain
-DESCRIPTION:Science Fiction\, Thriller · 1h04min\n\nDe Nicolas Saada\n\nSi
- mon\, ingénieur cognitif chez Forbin\, géant du numérique\, découvre 
- que la technologie qu’il vient de concevoir permettra à l’entreprise
-  de contrôler les cerveaux des êtres humains via leurs smartphones. Sab
- otant ce projet\, il est poursuivi par Forbin et ses hommes.\n\nAlloCiné
-  : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.html\n\nSo
- rtie officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050663.h
- tml
-CATEGORIES:Science Fiction,Thriller
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000053016@realalion.github.io
-DTSTAMP:20261022T054313Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261022T054313Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Là où l'herbe est plus verte
-DESCRIPTION:Documentaire\n\nDe Coco Tassel\n\nSylvain est un agriculteur qu
- i considère le bio comme un retour en arrière.En nous immergeant dans s
- on quotidien\, celui d’un homme confronté aux transformations de son m
- étier\, le film cherche à le comprendre.Il raconte non sans poésie la 
- complexité et les contradictions du…\n\nAlloCiné : https://www.alloci
- ne.fr/film/fichefilm_gen_cfilm=1000053016.html\n\nSortie officielle au ci
- néma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053016.h
- tml
-CATEGORIES:Documentaire
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-275256@realalion.github.io
-DTSTAMP:20261211T215851Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261211T215851Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Léo\, le chant des océans
-DESCRIPTION:Animation\, Famille · 1h31min\n\nDe Reza Memari\, Steven Majau
- ry\, Pavel Hrubos\n\nLéo\, jeune baleine à bosse\, rêve de trouver sa 
- voix pour suivre la destinée de son père\, dont le chant magique proté
- geait autrefois les fonds marins. Quand le redoutable Léviathan se réve
- ille\, seul Léo a le pouvoir de l’arrêter.\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=275256.html\n\nSortie officielle au
-  cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=275256.html
-CATEGORIES:Animation,Famille
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-1000047461@realalion.github.io
-DTSTAMP:20261015T054330Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261015T054330Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Route Algéricaine
-DESCRIPTION:Drame · 1h48min\n\nDe Rabah Ameur-Zaïmeche\n\nSlimane\, un vi
- eux routier fatigué et malade\, et Smaïn\, son rippeur\, ont pour missi
- on de convoyer une cargaison au fin fond du Sahara algérien. En route\, 
- ils se font violemment agresser et dérober leur camion. Anna\, une jeune
-  chercheuse universitaire\, et Sofiane\, son compagnon…\n\nAlloCiné : 
- https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047461.html\n\nSorti
- e officielle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000047461.h
- tml
-CATEGORIES:Drame
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sortie-cine-309190@realalion.github.io
-DTSTAMP:20261109T135445Z
-CREATED:20261015T054330Z
-LAST-MODIFIED:20261109T135445Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🎬 Six mois dans la maison rose et bleue
-DESCRIPTION:Comédie dramatique · 1h44min\n\nDe Bruno Santamaría Razo\n\n
- Mexico\, début des années 90. Bruno grandit dans une famille joyeuse et
-  insouciante. Le jour de ses onze ans\, il apprend que son père est mala
- de. Trente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces 
- six mois dans la maison rose et bleue de son enfance.\n\nAlloCiné : http
- s://www.allocine.fr/film/fichefilm_gen_cfilm=309190.html\n\nSortie offici
- elle au cinéma en France.
-URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=309190.html
-CATEGORIES:Comédie dramatique
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sortie-cine-1000004507@realalion.github.io
 DTSTAMP:20261121T071935Z
 CREATED:20261022T054313Z
@@ -926,9 +691,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000029498@realalion.github.io
-DTSTAMP:20261110T132839Z
+DTSTAMP:20261231T071740Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261110T132839Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -936,10 +701,8 @@ SUMMARY:🎬 Tabloïd
 DESCRIPTION:Drame · 1h56min\n\nDe Danny Boyle\n\nLondres\, 1969. Le magnat
   Rupert Murdoch rachète un tabloïd en perte de vitesse et recrute le je
  une rédacteur en chef Larry Lamb pour en faire le quotidien le plus lu d
- u pays.​ Avec une équipe de journalistes aussi talentueux qu'indésira
- bles\, ils vont déclencher une révolution…\n\nAlloCiné : https://www
- .allocine.fr/film/fichefilm_gen_cfilm=1000029498.html\n\nSortie officiell
- e au cinéma en France.
+ u pays.​\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfil
+ m=1000029498.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000029498.h
  tml
 CATEGORIES:Drame
@@ -2754,17 +2517,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000023777@realalion.github.io
-DTSTAMP:20261123T161812Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261123T161812Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:🎬 Slayground
-DESCRIPTION:Action\, Epouvante-horreur\, Thriller\n\nDe Jeremy Saulnier\n\n
- La fuite d'un fugitif durant la fête d'Halloween.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000023777.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Action\, Epouvante-horreur\, Thriller · 2h10min\n\nDe Jeremy S
+ aulnier\n\nLa fuite d'un fugitif durant la fête d'Halloween.\n\nAlloCin
+ é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023777.html\n\n
+ Sortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000023777.h
  tml
 CATEGORIES:Action,Epouvante-horreur,Thriller
@@ -4000,6 +3763,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:sortie-cine-62397@realalion.github.io
+DTSTAMP:20261231T071740Z
+CREATED:20261231T071740Z
+LAST-MODIFIED:20261231T071740Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎬 Killer of Sheep
+DESCRIPTION:Drame · 1h20min\n\nDe Charles Burnett\n\nLos Angeles\, quartie
+ r de Watts. Stan travaille à l’abattoir la journée et rentre épuisé
+  soir après soir. Tandis que son mariage s’essouffle dans cette routin
+ e aliénante\, Stan se démène pour rapporter un peu plus d’argent à 
+ sa famille.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfi
+ lm=62397.html\n\nSortie officielle au cinéma en France.
+URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=62397.html
+CATEGORIES:Drame
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:sortie-cine-294813@realalion.github.io
 DTSTAMP:20261123T161812Z
 CREATED:20261012T073847Z
@@ -4274,20 +4057,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-313042@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Art College 1994
-DESCRIPTION:Animation\, Drame\n\nDe Liu Jian\n\nCampus de l'Académie des A
- rts de Chine\, 1994. Dans un contexte d'ouverture du pays au monde occide
- ntal\, un groupe d'étudiants découvre peu à peu la vie d'adulte où am
- ours et amitiés se confrontent aux grands idéaux et ambitions personnel
- les. Perdus entre tradition et…\n\nAlloCiné : https://www.allocine.fr/
- film/fichefilm_gen_cfilm=313042.html\n\nSortie officielle au cinéma en F
- rance.
+DESCRIPTION:Animation\, Drame · 1h58min\n\nDe Liu Jian\n\nCampus de l'Acad
+ émie des Arts de Chine\, 1994. Dans un contexte d'ouverture du pays au m
+ onde occidental\, un groupe d'étudiants découvre peu à peu la vie d'ad
+ ulte où amours et amitiés se confrontent aux grands idéaux et ambition
+ s personnelles. Perdus entre tradition et…\n\nAlloCiné : https://www.a
+ llocine.fr/film/fichefilm_gen_cfilm=313042.html\n\nSortie officielle au c
+ inéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=313042.html
 CATEGORIES:Animation,Drame
 TRANSP:TRANSPARENT
@@ -4295,18 +4078,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000052461@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Bakri 48 (Je suis plus fort qu'Israël)
-DESCRIPTION:Documentaire\n\nDe Roland Nurier\n\nFilm-hommage à Mohammad Ba
- kri. Acteur-réalisateur palestinien d'Israél. Portrait en 3 chapitres d
- 'un homme marqué à jamais par la tragédie de son peuple.\n\nAlloCiné 
- : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052461.html\n\nSor
- tie officielle au cinéma en France.
+DESCRIPTION:Documentaire · 1h30min\n\nDe Roland Nurier\n\nFilm-hommage à 
+ Mohammad Bakri. Acteur-réalisateur palestinien d'Israél. Portrait en 3 
+ chapitres d'un homme marqué à jamais par la tragédie de son peuple.\n\
+ nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052461.
+ html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000052461.h
  tml
 CATEGORIES:Documentaire
@@ -4377,19 +4160,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000022451@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Le Lierre - Hiedra
-DESCRIPTION:Drame\n\nDe Ana Cristina Barragán\n\nÀ 31 ans\, Azucena déci
- de de rechercher le fils qu'elle a abandonné lorsqu'elle est tombée enc
- einte à 13 ans. Julio\, son fils de 18 ans\, en est à sa dernière ann
- ée à l'orphelinat et tous deux semblent avoir le même âge.\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022451.html\n\n
- Sortie officielle au cinéma en France.
+DESCRIPTION:Drame · 1h35min\n\nDe Ana Cristina Barragán\n\nÀ 31 ans\, Az
+ ucena décide de rechercher le fils qu'elle a abandonné lorsqu'elle est 
+ tombée enceinte à 13 ans. Julio\, son fils de 18 ans\, en est à sa der
+ nière année à l'orphelinat et tous deux semblent avoir le même âge.\
+ n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=100002245
+ 1.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022451.h
  tml
 CATEGORIES:Drame
@@ -4464,20 +4247,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000006479@realalion.github.io
-DTSTAMP:20261226T114159Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261226T114159Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Les femmes de la station
-DESCRIPTION:Drame\n\nDe Sara Ishaq\n\nAu Yémen\, Layal gère une station-s
- ervice exclusivement réservée aux femmes\, un havre de paix dans un pay
- s déchiré par la guerre. Les règles y sont simples : pas d’hommes\, 
- pas d’armes\, pas de politique. Quand son tout jeune frère est mobilis
- é\, Layal doit renouer avec sa sœur.…\n\nAlloCiné : https://www.allo
- cine.fr/film/fichefilm_gen_cfilm=1000006479.html\n\nSortie officielle au 
- cinéma en France.
+DESCRIPTION:Drame · 1h52min\n\nDe Sara Ishaq\n\nAu Yémen\, Layal gère un
+ e station-service exclusivement réservée aux femmes\, un havre de paix 
+ dans un pays déchiré par la guerre. Les règles y sont simples : pas d
+ ’hommes\, pas d’armes\, pas de politique. Quand son tout jeune frère
+  est mobilisé\, Layal doit renouer avec sa sœur.…\n\nAlloCiné : http
+ s://www.allocine.fr/film/fichefilm_gen_cfilm=1000006479.html\n\nSortie of
+ ficielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000006479.h
  tml
 CATEGORIES:Drame
@@ -4486,18 +4269,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000054824@realalion.github.io
-DTSTAMP:20261208T072352Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261208T072352Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Marianne
-DESCRIPTION:Comédie dramatique\n\nDe Bruno François-Boucher\n\nDans la Fr
- ance rurale du XIX ème siècle\, une jeune femme devient le centre d’u
- n jeu de passions\, de jalousies et de désirs inavoués.\n\nAlloCiné : 
- https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.html\n\nSorti
- e officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique · 1h25min\n\nDe Bruno François-Boucher\n\
+ nDans la France rurale du XIX ème siècle\, une jeune femme devient le c
+ entre d’un jeu de passions\, de jalousies et de désirs inavoués.\n\nA
+ lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.ht
+ ml\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000054824.h
  tml
 CATEGORIES:Comédie dramatique
@@ -4506,19 +4289,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000053446@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Noise
-DESCRIPTION:Fantastique\, Policier\n\nDe Jérémy Laval\n\nRendu sourd par 
- un accident\, Vincent se rend compte qu'il peut entendre les pensées des
-  gens. Il va alors utiliser cet étrange pouvoir pour enquêter sur la di
- sparition d'une jeune femme.\n\nAlloCiné : https://www.allocine.fr/film/
- fichefilm_gen_cfilm=1000053446.html\n\nSortie officielle au cinéma en Fr
- ance.
+DESCRIPTION:Fantastique\, Policier · 1h40min\n\nDe Jérémy Laval\n\nRendu
+  sourd par un accident\, Vincent se rend compte qu'il peut entendre les p
+ ensées des gens. Il va alors utiliser cet étrange pouvoir pour enquête
+ r sur la disparition d'une jeune femme.\n\nAlloCiné : https://www.alloci
+ ne.fr/film/fichefilm_gen_cfilm=1000053446.html\n\nSortie officielle au ci
+ néma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000053446.h
  tml
 CATEGORIES:Fantastique,Policier
@@ -4872,20 +4655,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013719@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Tu me diras
-DESCRIPTION:Drame\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kaboul. Tous les
-  Occidentaux quittent le pays après l'arrivée des Talibans. Michael Le 
- Guen\, sous-officier du Raid\, en charge de la sécurité de l'Ambassade 
- de France\, décide de rester pour sauver Marwa\, la fille de 11 ans de s
- es amis Afghans qui viennent d'être…\n\nAlloCiné : https://www.alloci
- ne.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie officielle au ci
- néma en France.
+DESCRIPTION:Drame · 1h41min\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kabou
+ l. Tous les Occidentaux quittent le pays après l'arrivée des Talibans. 
+ Michael Le Guen\, sous-officier du Raid\, en charge de la sécurité de l
+ 'Ambassade de France\, décide de rester pour sauver Marwa\, la fille de 
+ 11 ans de ses amis Afghans qui viennent d'être…\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.h
  tml
 CATEGORIES:Drame
@@ -4894,20 +4677,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000017999@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Voilà\, c’est fini
-DESCRIPTION:Comédie dramatique\, Romance\n\nDe Gustave Kervern\n\nÎle Mau
- rice. Une histoire d’amour nait entre Pierre\, employé d’hôtel\, et
-  Louise\, touriste française. Il lui montre une autre facette de son pay
- s. Mais le départ de Louise approche et Pierre se tend à l’idée de r
- ester sur cette île qu’il veut quitter à tout prix.\n\nAlloCiné : ht
- tps://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.html\n\nSortie 
- officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\, Romance · 1h41min\n\nDe Gustave Kervern\
+ n\nÎle Maurice. Une histoire d’amour nait entre Pierre\, employé d’
+ hôtel\, et Louise\, touriste française. Il lui montre une autre facette
+  de son pays. Mais le départ de Louise approche et Pierre se tend à l
+ ’idée de rester sur cette île qu’il veut quitter à tout prix.\n\nA
+ lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.ht
+ ml\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.h
  tml
 CATEGORIES:Comédie dramatique,Romance
@@ -6090,20 +5873,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-326225@realalion.github.io
-DTSTAMP:20261230T125142Z
+DTSTAMP:20261231T071740Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261230T125142Z
+LAST-MODIFIED:20261231T071740Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:🎬 Winter of the Crow
-DESCRIPTION:Thriller · 1h52min\n\nDe Kasia Adamik\n\nDécembre 1981. Arriv
- ée à Varsovie pour donner une conférence\, Joan Andrews\, éminente pr
- ofesseure britannique\, découvre une ville calme en apparence. Mais au p
- etit matin\, tout bascule : la loi martiale est décrétée. Téléphones
-  coupés\, frontières fermées\, chars dans les rues...…\n\nAlloCiné 
- : https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie 
- officielle au cinéma en France.
+DESCRIPTION:Thriller\n\nDe Kasia Adamik\n\nDécembre 1981. Arrivée à Vars
+ ovie pour donner une conférence\, Joan Andrews\, éminente professeure b
+ ritannique\, découvre une ville calme en apparence. Mais au petit matin\
+ , tout bascule : la loi martiale est décrétée. Téléphones coupés\, 
+ frontières fermées\, chars dans les rues...…\n\nAlloCiné : https://w
+ ww.allocine.fr/film/fichefilm_gen_cfilm=326225.html\n\nSortie officielle 
+ au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=326225.html
 CATEGORIES:Thriller
 TRANSP:TRANSPARENT

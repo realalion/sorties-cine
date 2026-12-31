@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sorties Cine France//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sortie-cine-62397-2027-03-10@realalion.github.io
+DTSTAMP:20261231T071740Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:🎬 Killer of Sheep — sortie ciné
+DESCRIPTION:Drame · 1h20min\n\nLos Angeles\, quartier de Watts. Stan trava
+ ille à l’abattoir la journée et rentre épuisé soir après soir. Tan
+ dis que son mariage s’essouffle dans cette routine aliénante\, Stan se
+  démène pour rapporter un peu plus d’argent à sa famille.\n\nhttps:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=62397.html
+URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=62397.html
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎬 Sortie au cinéma aujourd’hui
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
