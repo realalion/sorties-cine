@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000022734-2027-01-06@realalion.github.io
-DTSTAMP:20261231T130723Z
+DTSTAMP:20270101T071525Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 Mouse — sortie ciné
-DESCRIPTION:Drame · 2h00min\n\nDeux meilleures amies Minnie et Callie voie
- nt leur relation être bouleversée à la veille de leur dernière année
-  d'études.\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=100002273
- 4.html
+DESCRIPTION:Drame · 2h00min\n\nInséparables depuis l’enfance\, Callie e
+ t Minnie profitent de l’été avant d’entamer leur dernière année d
+ e lycée. Mais un drame inattendu vient bouleverser leur destin et pousse
+  Minnie à se rapprocher de la mère de Callie.\n\nhttps://www.allocine.f
+ r/film/fichefilm_gen_cfilm=1000022734.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

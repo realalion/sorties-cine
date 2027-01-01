@@ -498,20 +498,18 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000028959@realalion.github.io
-DTSTAMP:20261105T061113Z
+DTSTAMP:20270101T071525Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261105T061113Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 Gagne ton ciel
-DESCRIPTION:Thriller · 1h56min\n\nDe Mathieu Denis\n\nÀ l’aube de ses 5
- 0 ans\, Nacer Belkacem peut être satisfait de sa vie : père de famille 
- aimant\, époux attentionné et bienveillant\, travail stable\, implicati
- on dans sa communauté et jolie petite maison de banlieue. Au contact des
-  riches parents d'élèves de l'école où vont ses…\n\nAlloCiné : htt
- ps://www.allocine.fr/film/fichefilm_gen_cfilm=1000028959.html\n\nSortie o
- fficielle au cinéma en France.
+DESCRIPTION:Thriller · 1h56min\n\nDe Mathieu Denis\n\nAu bord du gouffre a
+ près avoir fait des investissements risqués\, un père de famille sans 
+ histoire élabore un plan désespéré pour se sortir la tête de l’eau
+ .\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028
+ 959.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028959.h
  tml
 CATEGORIES:Thriller
@@ -542,9 +540,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000037196@realalion.github.io
-DTSTAMP:20261230T071543Z
+DTSTAMP:20270101T071525Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261230T071543Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -553,9 +551,9 @@ DESCRIPTION:Drame · 1h31min\n\nDe Walter Thompson-Hernández\n\nDu haut de
   ses douze ans\, Lil Ant trans­forme son quar­tier popu­laire\, situé
   sous un cou­loir aérien de l’aéroport de Los Angeles\, en une mytho
  ­lo­gie vivante où les siens deviennent des dieux et le ciel un bal­l
- et inces­sant de départs. En quête d’un lien avec son père\,…\n\n
- AlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037196.h
- tml\n\nSortie officielle au cinéma en France.
+ et inces­sant de départs.\n\nAlloCiné : https://www.allocine.fr/film/f
+ ichefilm_gen_cfilm=1000037196.html\n\nSortie officielle au cinéma en Fra
+ nce.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037196.h
  tml
 CATEGORIES:Drame
@@ -564,9 +562,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000045262@realalion.github.io
-DTSTAMP:20261105T061113Z
+DTSTAMP:20270101T071525Z
 CREATED:20261105T061113Z
-LAST-MODIFIED:20261105T061113Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
@@ -574,10 +572,9 @@ SUMMARY:🎬 La Conscience politique
 DESCRIPTION:Documentaire · 1h11min\n\nDe Léolo Victor-Pujebet\n\nLa Consc
  ience Politique identifie et répond à la violence de nos institutions 
  à travers l'œuvre du philosophe Geoffroy de Lagasnerie. Ce film est une
-  invitation à la lutte\, pensée aux côtés d’Assa Traoré\, Edouard 
- Louis\, Didier Eribon et d'autres alliés\, engagés pour ouvrir la…\n\
- nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045262.
- html\n\nSortie officielle au cinéma en France.
+  invitation à la lutte pour ouvrir la voie à une émancipation collecti
+ ve.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10000
+ 45262.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045262.h
  tml
 CATEGORIES:Documentaire
@@ -650,18 +647,19 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000022734@realalion.github.io
-DTSTAMP:20261208T164353Z
+DTSTAMP:20270101T071525Z
 CREATED:20261028T055256Z
-LAST-MODIFIED:20261208T164353Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 Mouse
-DESCRIPTION:Drame · 2h00min\n\nDe Alex Thompson\, Kelly O'Sullivan\n\nDeux
-  meilleures amies Minnie et Callie voient leur relation être bouleversé
- e à la veille de leur dernière année d'études.\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame · 2h00min\n\nDe Alex Thompson\, Kelly O'Sullivan\n\nIns
+ éparables depuis l’enfance\, Callie et Minnie profitent de l’été a
+ vant d’entamer leur dernière année de lycée. Mais un drame inattendu
+  vient bouleverser leur destin et pousse Minnie à se rapprocher de la m
+ ère de Callie.\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen
+ _cfilm=1000022734.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.h
  tml
 CATEGORIES:Drame
@@ -900,21 +898,22 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-327810@realalion.github.io
-DTSTAMP:20261112T072128Z
+DTSTAMP:20270101T071525Z
 CREATED:20261112T072128Z
-LAST-MODIFIED:20261112T072128Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Gibier
-DESCRIPTION:Thriller · 1h38min\n\nDe Abel Ferry\n\nDe jeunes activistes in
- filtrent un abattoir qu’ils soupçonnent de maltraitance animale. Alors
-  qu'ils récupèrent leurs caméras dissimulées quelques jours plus tôt
- \, ils sont surpris par les vigiles. Le patron et ses complices se lancen
- t à leur poursuite…\n\nAlloCiné : https://www.allocine.fr/film/fichef
- ilm_gen_cfilm=327810.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Epouvante-horreur\, Thriller · 1h43min\n\nDe Abel Ferry\n\nDe 
+ jeunes activistes infiltrent un abattoir qu’ils soupçonnent de maltrai
+ tance animale. Alors qu'ils récupèrent leurs caméras dissimulées quel
+ ques jours plus tôt\, ils sont surpris par les vigiles. Le patron et ses
+  complices se lancent à leur poursuite…\n\nAlloCiné : https://www.all
+ ocine.fr/film/fichefilm_gen_cfilm=327810.html\n\nSortie officielle au cin
+ éma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=327810.html
-CATEGORIES:Thriller
+CATEGORIES:Epouvante-horreur,Thriller
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4496,20 +4495,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000028340@realalion.github.io
-DTSTAMP:20261222T124244Z
+DTSTAMP:20270101T071525Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261222T124244Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Disaster
-DESCRIPTION:Drame\, Policier\n\nDe Yutaro Seki\, Hirase Kentaro\n\nAu Japon
- \, des morts inexpliquées frappent des personnes sans lien apparent. Cha
- rgée de l’enquête\, l’inspectrice Domoto assemble peu à peu les pi
- èces d’un puzzle qui semble mener à un tueur en série aux multiples 
- visages. Mais comment traquer un homme dont l’identité ne cesse…\n\n
- AlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.h
- tml\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\, Policier · 2h08min\n\nDe Yutaro Seki\, Hirase Kentaro\
+ n\nAu Japon\, des morts inexpliquées frappent des personnes sans lien ap
+ parent. Chargée de l’enquête\, l’inspectrice Domoto assemble peu à
+  peu les pièces d’un puzzle qui semble mener à un tueur en série aux
+  multiples visages. Mais comment traquer un homme dont l’identité ne c
+ esse…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1
+ 000028340.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.h
  tml
 CATEGORIES:Drame,Policier
@@ -4576,16 +4575,16 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000050200@realalion.github.io
-DTSTAMP:20261217T072328Z
+DTSTAMP:20270101T071525Z
 CREATED:20261215T081924Z
-LAST-MODIFIED:20261217T072328Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Les Carnets de l'Apothicaire : Le Trésor de la dame disparue
-DESCRIPTION:Animation\, Drame\, Policier\n\nDe Norihiro Naganuma\n\nAlloCin
- é : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.html\n\n
- Sortie officielle au cinéma en France.
+DESCRIPTION:Animation\, Drame\, Policier · 1h19min\n\nDe Norihiro Naganuma
+ \n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=10000502
+ 00.html\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000050200.h
  tml
 CATEGORIES:Animation,Drame,Policier
@@ -4680,20 +4679,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013719@realalion.github.io
-DTSTAMP:20261231T130723Z
+DTSTAMP:20270101T071525Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261231T130723Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Tu me diras
-DESCRIPTION:Drame\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kaboul. Tous les
-  Occidentaux quittent le pays après l'arrivée des Talibans. Michael Le 
- Guen\, sous-officier du Raid\, en charge de la sécurité de l'Ambassade 
- de France\, décide de rester pour sauver Marwa\, la fille de 11 ans de s
- es amis Afghans qui viennent d'être…\n\nAlloCiné : https://www.alloci
- ne.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie officielle au ci
- néma en France.
+DESCRIPTION:Drame · 1h41min\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kabou
+ l. Tous les Occidentaux quittent le pays après l'arrivée des Talibans. 
+ Michael Le Guen\, sous-officier du Raid\, en charge de la sécurité de l
+ 'Ambassade de France\, décide de rester pour sauver Marwa\, la fille de 
+ 11 ans de ses amis Afghans qui viennent d'être…\n\nAlloCiné : https:/
+ /www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie offic
+ ielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.h
  tml
 CATEGORIES:Drame
@@ -4702,20 +4701,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000017999@realalion.github.io
-DTSTAMP:20261231T130723Z
+DTSTAMP:20270101T071525Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261231T130723Z
+LAST-MODIFIED:20270101T071525Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Voilà\, c’est fini
-DESCRIPTION:Comédie dramatique\, Romance\n\nDe Gustave Kervern\n\nÎle Mau
- rice. Une histoire d’amour nait entre Pierre\, employé d’hôtel\, et
-  Louise\, touriste française. Il lui montre une autre facette de son pay
- s. Mais le départ de Louise approche et Pierre se tend à l’idée de r
- ester sur cette île qu’il veut quitter à tout prix.\n\nAlloCiné : ht
- tps://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.html\n\nSortie 
- officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\, Romance · 1h41min\n\nDe Gustave Kervern\
+ n\nÎle Maurice. Une histoire d’amour nait entre Pierre\, employé d’
+ hôtel\, et Louise\, touriste française. Il lui montre une autre facette
+  de son pays. Mais le départ de Louise approche et Pierre se tend à l
+ ’idée de rester sur cette île qu’il veut quitter à tout prix.\n\nA
+ lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.ht
+ ml\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.h
  tml
 CATEGORIES:Comédie dramatique,Romance

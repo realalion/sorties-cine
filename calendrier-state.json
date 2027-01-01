@@ -948,7 +948,7 @@
   },
   "1000013719": {
    "created": "20261123T161812Z",
-   "modified": "20261231T130723Z",
+   "modified": "20270101T071525Z",
    "sequence": 0,
    "fields": {
     "title": "Tu me diras",
@@ -956,7 +956,7 @@
     "genres": [
      "Drame"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Radu Mihaileanu"
     ],
@@ -1581,7 +1581,7 @@
   },
   "1000017999": {
    "created": "20261123T161812Z",
-   "modified": "20261231T130723Z",
+   "modified": "20270101T071525Z",
    "sequence": 0,
    "fields": {
     "title": "Voilà, c’est fini",
@@ -1590,7 +1590,7 @@
      "Comédie dramatique",
      "Romance"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Gustave Kervern"
     ],
@@ -2354,7 +2354,7 @@
   },
   "1000022734": {
    "created": "20261028T055256Z",
-   "modified": "20261208T164353Z",
+   "modified": "20270101T071525Z",
    "sequence": 1,
    "fields": {
     "title": "Mouse",
@@ -2368,7 +2368,7 @@
      "Kelly O'Sullivan"
     ],
     "cast": [],
-    "synopsis": "Deux meilleures amies Minnie et Callie voient leur relation être bouleversée à la veille de leur dernière année d'études.",
+    "synopsis": "Inséparables depuis l’enfance, Callie et Minnie profitent de l’été avant d’entamer leur dernière année de lycée. Mais un drame inattendu vient bouleverser leur destin et pousse Minnie à se rapprocher de la mère de Callie.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000022734.html"
    },
    "inFeed": true
@@ -3658,7 +3658,7 @@
   },
   "1000028340": {
    "created": "20261123T161812Z",
-   "modified": "20261222T124244Z",
+   "modified": "20270101T071525Z",
    "sequence": 1,
    "fields": {
     "title": "Disaster",
@@ -3667,7 +3667,7 @@
      "Drame",
      "Policier"
     ],
-    "duration": null,
+    "duration": "2h08min",
     "directors": [
      "Yutaro Seki",
      "Hirase Kentaro"
@@ -3784,7 +3784,7 @@
   },
   "1000028959": {
    "created": "20261105T061113Z",
-   "modified": "20261105T061113Z",
+   "modified": "20270101T071525Z",
    "sequence": 0,
    "fields": {
     "title": "Gagne ton ciel",
@@ -3797,7 +3797,7 @@
      "Mathieu Denis"
     ],
     "cast": [],
-    "synopsis": "À l’aube de ses 50 ans, Nacer Belkacem peut être satisfait de sa vie : père de famille aimant, époux attentionné et bienveillant, travail stable, implication dans sa communauté et jolie petite maison de banlieue. Au contact des riches parents d'élèves de l'école où vont ses…",
+    "synopsis": "Au bord du gouffre après avoir fait des investissements risqués, un père de famille sans histoire élabore un plan désespéré pour se sortir la tête de l’eau.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028959.html"
    },
    "inFeed": true
@@ -5447,7 +5447,7 @@
   },
   "1000037196": {
    "created": "20261105T061113Z",
-   "modified": "20261230T071543Z",
+   "modified": "20270101T071525Z",
    "sequence": 0,
    "fields": {
     "title": "If I Go",
@@ -5460,7 +5460,7 @@
      "Walter Thompson-Hernández"
     ],
     "cast": [],
-    "synopsis": "Du haut de ses douze ans, Lil Ant trans­forme son quar­tier popu­laire, situé sous un cou­loir aérien de l’aéroport de Los Angeles, en une mytho­lo­gie vivante où les siens deviennent des dieux et le ciel un bal­let inces­sant de départs. En quête d’un lien avec son père,…",
+    "synopsis": "Du haut de ses douze ans, Lil Ant trans­forme son quar­tier popu­laire, situé sous un cou­loir aérien de l’aéroport de Los Angeles, en une mytho­lo­gie vivante où les siens deviennent des dieux et le ciel un bal­let inces­sant de départs.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000037196.html"
    },
    "inFeed": true
@@ -7004,7 +7004,7 @@
   },
   "1000045262": {
    "created": "20261105T061113Z",
-   "modified": "20261105T061113Z",
+   "modified": "20270101T071525Z",
    "sequence": 0,
    "fields": {
     "title": "La Conscience politique",
@@ -7017,7 +7017,7 @@
      "Léolo Victor-Pujebet"
     ],
     "cast": [],
-    "synopsis": "La Conscience Politique identifie et répond à la violence de nos institutions à travers l'œuvre du philosophe Geoffroy de Lagasnerie. Ce film est une invitation à la lutte, pensée aux côtés d’Assa Traoré, Edouard Louis, Didier Eribon et d'autres alliés, engagés pour ouvrir la…",
+    "synopsis": "La Conscience Politique identifie et répond à la violence de nos institutions à travers l'œuvre du philosophe Geoffroy de Lagasnerie. Ce film est une invitation à la lutte pour ouvrir la voie à une émancipation collective.",
     "allocineUrl": "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000045262.html"
    },
    "inFeed": true
@@ -7975,7 +7975,7 @@
   },
   "1000050200": {
    "created": "20261215T081924Z",
-   "modified": "20261217T072328Z",
+   "modified": "20270101T071525Z",
    "sequence": 1,
    "fields": {
     "title": "Les Carnets de l'Apothicaire : Le Trésor de la dame disparue",
@@ -7985,7 +7985,7 @@
      "Drame",
      "Policier"
     ],
-    "duration": null,
+    "duration": "1h19min",
     "directors": [
      "Norihiro Naganuma"
     ],
@@ -12207,15 +12207,16 @@
   },
   "327810": {
    "created": "20261112T072128Z",
-   "modified": "20261112T072128Z",
+   "modified": "20270101T071525Z",
    "sequence": 0,
    "fields": {
     "title": "Gibier",
     "releaseDate": "2027-01-13",
     "genres": [
+     "Epouvante-horreur",
      "Thriller"
     ],
-    "duration": "1h38min",
+    "duration": "1h43min",
     "directors": [
      "Abel Ferry"
     ],

@@ -5,15 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-327810-2027-01-13@realalion.github.io
-DTSTAMP:20261231T130723Z
+DTSTAMP:20270101T071525Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎬 Gibier — sortie ciné
-DESCRIPTION:Thriller · 1h38min\n\nDe jeunes activistes infiltrent un abatt
- oir qu’ils soupçonnent de maltraitance animale. Alors qu'ils récupèr
- ent leurs caméras dissimulées quelques jours plus tôt\, ils sont surpr
- is par les vigiles. Le patron et ses complices se lancent à leur poursui
- te…\n\nhttps://www.allocine.fr/film/fichefilm_gen_cfilm=327810.html
+DESCRIPTION:Epouvante-horreur\, Thriller · 1h43min\n\nDe jeunes activistes
+  infiltrent un abattoir qu’ils soupçonnent de maltraitance animale. Al
+ ors qu'ils récupèrent leurs caméras dissimulées quelques jours plus t
+ ôt\, ils sont surpris par les vigiles. Le patron et ses complices se lan
+ cent à leur poursuite…\n\nhttps://www.allocine.fr/film/fichefilm_gen_c
+ film=327810.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=327810.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

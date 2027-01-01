@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sortie-cine-1000028959-2027-01-06@realalion.github.io
-DTSTAMP:20261231T130723Z
+DTSTAMP:20270101T071525Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🎬 Gagne ton ciel — sortie ciné
-DESCRIPTION:Thriller · 1h56min\n\nÀ l’aube de ses 50 ans\, Nacer Belkac
- em peut être satisfait de sa vie : père de famille aimant\, époux atte
- ntionné et bienveillant\, travail stable\, implication dans sa communaut
- é et jolie petite maison de banlieue. Au contact des riches parents d'é
- lèves de l'école où vont ses…\n\nhttps://www.allocine.fr/film/fichef
- ilm_gen_cfilm=1000028959.html
+DESCRIPTION:Thriller · 1h56min\n\nAu bord du gouffre après avoir fait des
+  investissements risqués\, un père de famille sans histoire élabore un
+  plan désespéré pour se sortir la tête de l’eau.\n\nhttps://www.all
+ ocine.fr/film/fichefilm_gen_cfilm=1000028959.html
 URL:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028959.html
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
