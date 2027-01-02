@@ -1581,7 +1581,7 @@
   },
   "1000017999": {
    "created": "20261123T161812Z",
-   "modified": "20270101T134016Z",
+   "modified": "20270102T072140Z",
    "sequence": 0,
    "fields": {
     "title": "Voilà, c’est fini",
@@ -1590,7 +1590,7 @@
      "Comédie dramatique",
      "Romance"
     ],
-    "duration": null,
+    "duration": "1h41min",
     "directors": [
      "Gustave Kervern"
     ],
@@ -3658,7 +3658,7 @@
   },
   "1000028340": {
    "created": "20261123T161812Z",
-   "modified": "20270101T134016Z",
+   "modified": "20270102T072140Z",
    "sequence": 1,
    "fields": {
     "title": "Disaster",
@@ -3667,7 +3667,7 @@
      "Drame",
      "Policier"
     ],
-    "duration": null,
+    "duration": "2h08min",
     "directors": [
      "Yutaro Seki",
      "Hirase Kentaro"
