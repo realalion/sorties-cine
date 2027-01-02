@@ -4080,20 +4080,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-313042@realalion.github.io
-DTSTAMP:20261231T071740Z
+DTSTAMP:20270102T121524Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20261231T071740Z
+LAST-MODIFIED:20270102T121524Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🎬 Art College 1994
-DESCRIPTION:Animation\, Drame · 1h58min\n\nDe Liu Jian\n\nCampus de l'Acad
- émie des Arts de Chine\, 1994. Dans un contexte d'ouverture du pays au m
- onde occidental\, un groupe d'étudiants découvre peu à peu la vie d'ad
- ulte où amours et amitiés se confrontent aux grands idéaux et ambition
- s personnelles. Perdus entre tradition et…\n\nAlloCiné : https://www.a
- llocine.fr/film/fichefilm_gen_cfilm=313042.html\n\nSortie officielle au c
- inéma en France.
+DESCRIPTION:Animation\, Drame\n\nDe Liu Jian\n\nCampus de l'Académie des A
+ rts de Chine\, 1994. Dans un contexte d'ouverture du pays au monde occide
+ ntal\, un groupe d'étudiants découvre peu à peu la vie d'adulte où am
+ ours et amitiés se confrontent aux grands idéaux et ambitions personnel
+ les. Perdus entre tradition et…\n\nAlloCiné : https://www.allocine.fr/
+ film/fichefilm_gen_cfilm=313042.html\n\nSortie officielle au cinéma en F
+ rance.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=313042.html
 CATEGORIES:Animation,Drame
 TRANSP:TRANSPARENT
@@ -4494,20 +4494,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000028340@realalion.github.io
-DTSTAMP:20270102T072140Z
+DTSTAMP:20270102T121524Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20270102T072140Z
+LAST-MODIFIED:20270102T121524Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Disaster
-DESCRIPTION:Drame\, Policier · 2h08min\n\nDe Yutaro Seki\, Hirase Kentaro\
- n\nAu Japon\, des morts inexpliquées frappent des personnes sans lien ap
- parent. Chargée de l’enquête\, l’inspectrice Domoto assemble peu à
-  peu les pièces d’un puzzle qui semble mener à un tueur en série aux
-  multiples visages. Mais comment traquer un homme dont l’identité ne c
- esse…\n\nAlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1
- 000028340.html\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Drame\, Policier\n\nDe Yutaro Seki\, Hirase Kentaro\n\nAu Japon
+ \, des morts inexpliquées frappent des personnes sans lien apparent. Cha
+ rgée de l’enquête\, l’inspectrice Domoto assemble peu à peu les pi
+ èces d’un puzzle qui semble mener à un tueur en série aux multiples 
+ visages. Mais comment traquer un homme dont l’identité ne cesse…\n\n
+ AlloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.h
+ tml\n\nSortie officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000028340.h
  tml
 CATEGORIES:Drame,Policier
@@ -4678,20 +4678,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000013719@realalion.github.io
-DTSTAMP:20270101T071525Z
+DTSTAMP:20270102T121524Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20270101T071525Z
+LAST-MODIFIED:20270102T121524Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Tu me diras
-DESCRIPTION:Drame · 1h41min\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kabou
- l. Tous les Occidentaux quittent le pays après l'arrivée des Talibans. 
- Michael Le Guen\, sous-officier du Raid\, en charge de la sécurité de l
- 'Ambassade de France\, décide de rester pour sauver Marwa\, la fille de 
- 11 ans de ses amis Afghans qui viennent d'être…\n\nAlloCiné : https:/
- /www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie offic
- ielle au cinéma en France.
+DESCRIPTION:Drame\n\nDe Radu Mihaileanu\n\nAoût 2021\, à Kaboul. Tous les
+  Occidentaux quittent le pays après l'arrivée des Talibans. Michael Le 
+ Guen\, sous-officier du Raid\, en charge de la sécurité de l'Ambassade 
+ de France\, décide de rester pour sauver Marwa\, la fille de 11 ans de s
+ es amis Afghans qui viennent d'être…\n\nAlloCiné : https://www.alloci
+ ne.fr/film/fichefilm_gen_cfilm=1000013719.html\n\nSortie officielle au ci
+ néma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000013719.h
  tml
 CATEGORIES:Drame
@@ -4700,20 +4700,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sortie-cine-1000017999@realalion.github.io
-DTSTAMP:20270102T072140Z
+DTSTAMP:20270102T121524Z
 CREATED:20261123T161812Z
-LAST-MODIFIED:20270102T072140Z
+LAST-MODIFIED:20270102T121524Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:🎬 Voilà\, c’est fini
-DESCRIPTION:Comédie dramatique\, Romance · 1h41min\n\nDe Gustave Kervern\
- n\nÎle Maurice. Une histoire d’amour nait entre Pierre\, employé d’
- hôtel\, et Louise\, touriste française. Il lui montre une autre facette
-  de son pays. Mais le départ de Louise approche et Pierre se tend à l
- ’idée de rester sur cette île qu’il veut quitter à tout prix.\n\nA
- lloCiné : https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.ht
- ml\n\nSortie officielle au cinéma en France.
+DESCRIPTION:Comédie dramatique\, Romance\n\nDe Gustave Kervern\n\nÎle Mau
+ rice. Une histoire d’amour nait entre Pierre\, employé d’hôtel\, et
+  Louise\, touriste française. Il lui montre une autre facette de son pay
+ s. Mais le départ de Louise approche et Pierre se tend à l’idée de r
+ ester sur cette île qu’il veut quitter à tout prix.\n\nAlloCiné : ht
+ tps://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.html\n\nSortie 
+ officielle au cinéma en France.
 URL;VALUE=URI:https://www.allocine.fr/film/fichefilm_gen_cfilm=1000017999.h
  tml
 CATEGORIES:Comédie dramatique,Romance
